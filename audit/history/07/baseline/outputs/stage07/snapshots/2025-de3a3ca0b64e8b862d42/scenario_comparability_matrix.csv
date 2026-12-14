@@ -1,0 +1,41 @@
+﻿case_id,scenario_id,variant_id,baseline_id,status,actual_tkm,limit,demand,comparison
+KERRY-TW-25,S0,S0/baseline,S0-original,PARTIAL,,已核算部分；參照未核算台帳,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S1,S1/low,S0-original,NOT CALCULATED,,KERRY 未證實道路柴油用途及里程,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S1,S1/mid,S0-original,NOT CALCULATED,,KERRY 未證實道路柴油用途及里程,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S1,S1/high,S0-original,NOT CALCULATED,,KERRY 未證實道路柴油用途及里程,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S2,S2/low,S0-original,NOT CALCULATED,,KERRY 缺逐票、逐趟、分段與容量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S2,S2/mid,S0-original,NOT CALCULATED,,KERRY 缺逐票、逐趟、分段與容量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S2,S2/high,S0-original,NOT CALCULATED,,KERRY 缺逐票、逐趟、分段與容量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S3,S3/low,S0-original,NOT CALCULATED,,KERRY 缺已核對的道路車公里、車型及充電條件,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S3,S3/mid,S0-original,NOT CALCULATED,,KERRY 缺已核對的道路車公里、車型及充電條件,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S3,S3/high,S0-original,NOT CALCULATED,,KERRY 缺已核對的道路車公里、車型及充電條件,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S4,S4/low,S0-original,EXPLORATORY,,REP 按非充電適用子表，KERRY 按披露年度淨購電；受益分配沿用裝卸重量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S4,S4/mid,S0-original,EXPLORATORY,,REP 按非充電適用子表，KERRY 按披露年度淨購電；受益分配沿用裝卸重量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S4,S4/high,S0-original,EXPLORATORY,,REP 按非充電適用子表，KERRY 按披露年度淨購電；受益分配沿用裝卸重量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S5,S5/low,S0-original,NOT CALCULATED,,KERRY 缺冷媒物種、盤存、移轉及回收,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S5,S5/mid,S0-original,NOT CALCULATED,,KERRY 缺冷媒物種、盤存、移轉及回收,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S5,S5/high,S0-original,NOT CALCULATED,,KERRY 缺冷媒物種、盤存、移轉及回收,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S6,S6/low,S0-original,NOT CALCULATED,,KERRY 僅 S4 有同界活動可試算，缺第二項可組合措施,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S6,S6/mid,S0-original,NOT CALCULATED,,KERRY 僅 S4 有同界活動可試算，缺第二項可組合措施,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S6,S6/high,S0-original,NOT CALCULATED,,KERRY 僅 S4 有同界活動可試算，缺第二項可組合措施,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S0,S0/baseline,S0-original,PARTIAL,11014819.580623906,已核算部分；參照未核算台帳,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S1,S1/low,S0-original,EXPLORATORY,11014819.580623906,固定自營需求及車公里；維修與駕駛改善幅度待實測,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S1,S1/mid,S0-original,EXPLORATORY,11014819.580623906,固定自營需求及車公里；維修與駕駛改善幅度待實測,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S1,S1/high,S0-original,EXPLORATORY,11014819.580623906,固定自營需求及車公里；維修與駕駛改善幅度待實測,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S2,S2/low,S0-original,EXPLORATORY,11014819.580623906,同車同日同路線雙趟整併；客戶時窗及裝卸工時待驗證；顯示實現幅度,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S2,S2/mid,S0-original,EXPLORATORY,11014819.580623906,同車同日同路線雙趟整併；客戶時窗及裝卸工時待驗證；顯示實現幅度,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S2,S2/high,S0-original,EXPLORATORY,11014819.580623906,同車同日同路線雙趟整併；客戶時窗及裝卸工時待驗證；顯示實現幅度,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S3,S3/low,S0-original,EXPLORATORY,11014819.580623906,假設合適額定負載及補能；另核續航、時段、配電及資本財；不改貨物需求,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S3,S3/mid,S0-original,EXPLORATORY,11014819.580623906,假設合適額定負載及補能；另核續航、時段、配電及資本財；不改貨物需求,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S3,S3/high,S0-original,EXPLORATORY,11014819.580623906,假設合適額定負載及補能；另核續航、時段、配電及資本財；不改貨物需求,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S4,S4/low,S0-original,EXPLORATORY,11014819.580623906,REP 按非充電適用子表，KERRY 按披露年度淨購電；受益分配沿用裝卸重量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S4,S4/mid,S0-original,EXPLORATORY,11014819.580623906,REP 按非充電適用子表，KERRY 按披露年度淨購電；受益分配沿用裝卸重量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S4,S4/high,S0-original,EXPLORATORY,11014819.580623906,REP 按非充電適用子表，KERRY 按披露年度淨購電；受益分配沿用裝卸重量,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S5,S5/low,S0-original,EXPLORATORY,11014819.580623906,同物種與設備；降低逸散會減少等量補充；不把正常充填當逸散,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S5,S5/mid,S0-original,EXPLORATORY,11014819.580623906,同物種與設備；降低逸散會減少等量補充；不把正常充填當逸散,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S5,S5/high,S0-original,EXPLORATORY,11014819.580623906,同物種與設備；降低逸散會減少等量補充；不把正常充填當逸散,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S6,S6/low,S0-original,EXPLORATORY,11014819.580623906,先整併，再分車公里及燃料，柴油效率只套剩餘；場站節能排除充電；最後核漏損,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S6,S6/mid,S0-original,EXPLORATORY,11014819.580623906,先整併，再分車公里及燃料，柴油效率只套剩餘；場站節能排除充電；最後核漏損,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S6,S6/high,S0-original,EXPLORATORY,11014819.580623906,先整併，再分車公里及燃料，柴油效率只套剩餘；場站節能排除充電；最後核漏損,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+KERRY-TW-25,S7,S7/mid,S0-original,NOT CALCULATED,,物料量試算；適用處理係數、處理商、組成及分配憑證待補,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總
+REP-TW-25,S7,S7/mid,S0-original,NOT CALCULATED,,物料量試算；適用處理係數、處理商、組成及分配憑證待補,S0 已履行需求／自營固定 tkm；KERRY 年度條件式母體,同案同界部分結果；不同核算視角不得加總

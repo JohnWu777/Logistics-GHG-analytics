@@ -1,0 +1,25 @@
+case_id,pool_name,quantity,unit,reason,kgco2e,status
+KERRY-TW-25,carrier,,tkm,G01-G03/G07/G14: no operating ledger,,UNKNOWN
+KERRY-TW-25,diesel,14161910.0,L,G05: CH4 and N2O,,NOT_CALCULATED
+KERRY-TW-25,electricity,45558823.0,kWh,G06: tariff / upstream unknown,,NOT_CALCULATED
+KERRY-TW-25,gasoline,42905.0,L,"G05: F16 vehicle use, CH4 and N2O",,NOT_CALCULATED
+KERRY-TW-25,other indirect categories 3-6,,,significance and ownership review pending,,UNKNOWN
+KERRY-TW-25,packaging,,kg,G01-G03/G07/G14: no operating ledger,,UNKNOWN
+KERRY-TW-25,refrigerant,,kg,G01-G03/G07/G14: no operating ledger,,UNKNOWN
+KERRY-TW-25,sanitary and wash discharge,,m3,G09: actual discharge unknown,,UNKNOWN
+KERRY-TW-25,tyres / other vehicle classes,,item,"G08: fitment, service hours and wear unknown",,UNKNOWN
+KERRY-TW-25,waste_incinerated,1430.04,t,G10: F30/F32 HOLD,,NOT_CALCULATED
+KERRY-TW-25,waste_landfilled,28.41,t,G10: F30/F32 HOLD,,NOT_CALCULATED
+KERRY-TW-25,wastewater_discharge_proxy,134090.0,m3,"G09: proxy, treatment missing",,NOT_CALCULATED
+REP-TW-25,box,771.5606213699864,kg,G07-G10: no matched process factor,,NOT_CALCULATED
+REP-TW-25,charging subset,32708.57104,kWh,G04: no EV beneficiary,,NOT_CALCULATED
+REP-TW-25,electricity,615348.3531219999,kWh,"G06: tariff unknown, F28 HOLD",,NOT_CALCULATED
+REP-TW-25,film,7310.320000000015,kg,G07-G10: no matched process factor,,NOT_CALCULATED
+REP-TW-25,oil,1950.0,L,G07-G10: no matched process factor,,NOT_CALCULATED
+REP-TW-25,other indirect categories 3-6,,,significance and ownership review pending,,UNKNOWN
+REP-TW-25,other_unspecified,599460.9609786305,kg,G07-G10: no matched process factor,,NOT_CALCULATED
+REP-TW-25,pallet,99325.0,cycle,G07-G10: no matched process factor,,NOT_CALCULATED
+REP-TW-25,sanitary and wash discharge,,m3,G09: actual discharge unknown,,UNKNOWN
+REP-TW-25,tyres / other vehicle classes,,item,"G08: fitment, service hours and wear unknown",,UNKNOWN
+REP-TW-25,unsorted_waste,208842.85179999954,kg,G07-G10: no matched process factor,,NOT_CALCULATED
+REP-TW-25,wash_water_in,136.09999999999656,m3,G07-G10: no matched process factor,,NOT_CALCULATED

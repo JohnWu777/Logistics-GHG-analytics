@@ -1,0 +1,11 @@
+phase,status,local_artifact
+07A,PASS,requirements-stage07.txt and environment.json
+07B,CONDITIONAL,scenario_results.csv and track_a_track_b_scenario_reconciliation.csv
+07C,CONDITIONAL,waste_scenario_results.csv and waste_extended_baseline_bridge.csv
+07D,CONDITIONAL,sensitivity_analysis.csv and monte_carlo_summary.csv
+07E,CONDITIONAL,abatement_cost_analysis.csv and mitigation_priority_matrix.csv
+07F,PASS,standards_reference_index.csv and formula_display_registry.csv
+07G,CONDITIONAL,dashboard/app.py and dashboard_interaction_test_results.csv
+07H,CONDITIONAL,digital_twin_event_manifest.csv and digital_twin_test_results.csv
+07I,CONDITIONAL,reports/Stage07-Gate-D.md
+07J,CONDITIONAL,local work and private branch; GitHub plan rules endpoints unavailable

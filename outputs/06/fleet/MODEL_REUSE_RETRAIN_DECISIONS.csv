@@ -1,0 +1,15 @@
+file,purpose,decision,basis,final
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/grouped_vehicle-M0.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/grouped_vehicle-M1.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/grouped_vehicle-M2.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/grouped_vehicle-M3.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/grouped_vehicle-M4.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/temporal-M0.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/temporal-M1.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/temporal-M2.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/temporal-M3.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06E/models/temporal-M4.joblib,actual,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06F/models/quantile-p05.joblib,actual_interval,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06F/models/quantile-p50.joblib,actual_interval,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06F/models/quantile-p95.joblib,actual_interval,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE
+outputs/stage06/snapshots/2025-e931b852fdcabb46d332/06G/isolation_forest.joblib,post_trip,REVALIDATE,"S06 verified, inputs & purpose unchanged, predictions or audit scores revalidated",REUSE

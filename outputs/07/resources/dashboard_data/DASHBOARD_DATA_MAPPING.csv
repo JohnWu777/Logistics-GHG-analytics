@@ -1,0 +1,15 @@
+slot,component,decision,old,new,rule
+01,Overview,UPDATE,demo KPIs / fabricated trend,adapter/snapshot.json,"KPI, scope, top 5, monthly S0, annual download; no YoY. S0–S7 middle only"
+02,Methodology,KEEP,"design, workflow, historical model",task04/task03/formula_registry.csv,retain historical context only; block unmatched boundaries and synthetic tabs
+03,Inventory,UPDATE,Track A static 5285.370 / 73929.737,pool_basis.csv,"group by case, scope, gas. Sankey layers share flows; missing scope stays null. Isolated GWP calculator"
+03,Source/GWP bridge/quality,BLOCKED,old constants,task04/task03/ghg_gas_gwp_comparison.csv,"source detail, hot spots, legacy conversions need component acceptance"
+04,Service totals,UPDATE,legacy nested B1 B2 B3,task04/task03/transport_chain_annual.csv + cfp_annual.csv,"replace selector options by TOC road, engineering chain and N22 service, independently computed"
+04,Carrier and route,UPDATE,self only,task04/fleet_annual_summary.csv + carrier_matrix.csv,"switch activity only, weighted tkm and litres; synthetic contractor"
+04,Trace and material,UPDATE,sample placeholder,task04/task03/shipment_chain_sample.json + resource_efficiency_summary.csv,"48 synthetic sample chains only, activity_key, chain_id and sequence; repeated chain totals excluded"
+04,Legacy allocation and flow,BLOCKED,Track B historical flows,scenario_framework_reconciliation.csv,"no direct mapping, retain tab and refusal"
+04-2,Official references,KEEP,reference page,task04/task03/official_benchmark_comparison.csv,"historical only, no claim of same scope"
+05,Fleet ML,BLOCKED,placeholder,task04/model_metrics.csv + model_risk_summary.csv,read-only replay only; no live service
+06,Simulator,BLOCKED,"placeholder, no working slider in Make",scenario_results.csv + sensitivity_analysis.csv,static queries only. Do not equate Streamlit and Make
+07,Twin,BLOCKED,placeholder,task04/task03/shipment_chain_sample.json,no verified Make animation or event API
+08,Audit,BLOCKED,placeholder,dashboard_manifest.csv,requires component acceptance
+future,Additional analytics,PROPOSE,no original page,management_priority_matrix.csv,do not implement without approval

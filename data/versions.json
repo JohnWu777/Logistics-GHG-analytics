@@ -1,0 +1,22 @@
+{
+  "release": "2025.1",
+  "year": 2025,
+  "default_profile": "P1",
+  "profiles": ["P0", "P1", "P2"],
+  "cases": ["KERRY-TW-25", "REP-TW-25"],
+  "frameworks": ["ISO14064_1", "ISO14083", "ISO14067"],
+  "registry": "data/registry.json",
+  "official": {
+    "activities": "snapshot/data/reference/public_activity_data.csv",
+    "sources": "methods/SOURCE_REGISTRY.csv",
+    "formulas": "transport/FORMULA_REGISTER.csv",
+    "annual": "revision/CROSS_FRAMEWORK_IMPACT_MATRIX.csv",
+    "scopes": "revision/SCOPE_RESULTS.csv",
+    "transport": "revision/CATEGORY_RESULTS.csv",
+    "service": "revision/LIFECYCLE_RESULTS.csv",
+    "fleet": "fleet/dashboard_data/cluster_carbon_profiles.csv",
+    "models": "fleet/dashboard_data/model_registry.csv",
+    "scenarios": "scenarios/SCENARIO_REGISTRY.csv",
+    "risk": "risk/JOINT_MONTE_CARLO_SUMMARY.csv"
+  }
+}

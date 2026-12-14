@@ -1,0 +1,7 @@
+display,accounting_framework,unit,rule,source,limits
+組織,ISO14064_1,tCO₂e,營運控制，Scope 1–3 分項,total scope gas trace,已知 PARTIAL
+Road TOC,ISO14083,kgCO₂e/tkm,道路作業類別，空返入分子，實載 tkm,cat energy,非獨立標準
+HOC,ISO14083,kgCO₂e/t,場站 / 出站處理重量,cat energycheck,未分配不自動納入
+Transport Chain,ISO14083,kgCO₂e/tkm,N18 N19 N20 按 TCE 組成,cat total check,工程距離，SFD/DAF 未驗證
+Partial CFP,ISO14067,kgCO₂e/tkm,服務契約與生命週期獨立審查，N22 N23,pcr life total,僅 REP 零擔歷史 PCR
+Taiwan PCR,REFERENCE,N/A,22-009 v3.0 歷史方法,methodology/task01/PCR_APPLICABILITY_REPORT.md,無現行資格聲明

@@ -1,0 +1,11 @@
+{
+  "version": "T03-2025-v1",
+  "base": "9a68894fc69033c6b62d80c1019c4d7700a49eeb",
+  "manifest": "releases/task03/2025-v1/TASK03_RELEASE_MANIFEST.csv",
+  "manifest_sha256": "23559008bce1438aede128374e43f96c18a61f52b9d9e61b24ab411642323c8b",
+  "dashboard_index": "releases/task03/2025-v1/dashboard_data/dataset_index.json",
+  "local_zip": "releases/task03/Dashboard_Data_T03_2025-v1.zip",
+  "zip_sha256": "fba0006357c6702e6c4b6eeb94abe3873446e929852c777fd52929e90b959898",
+  "status": "CONDITIONAL",
+  "service_entry": "REP only; KERRY NOT_CALCULATED"
+}

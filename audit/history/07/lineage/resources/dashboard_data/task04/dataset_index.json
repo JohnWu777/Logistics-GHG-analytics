@@ -1,0 +1,791 @@
+{
+  "version": "T04-2025-v1",
+  "year": 2025,
+  "mode": "static replay",
+  "datasets": [
+    {
+      "path": "DATA_CONTRACT.md",
+      "sha256": "21cfd9adbe8f5b4c73de71cf3d1e19338e3772fa129bf0e7a7a1df9bed65564a",
+      "bytes": 1214,
+      "version": "T04-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "FIGMA_MAKE_DATA_HANDOFF.md",
+      "sha256": "f37986ad6b810252cef64e3fb7b261beb1ae41b3ab8f951f37d73a1f379d3199",
+      "bytes": 1103,
+      "version": "T04-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "MODEL_APPLICABILITY_REPORT.md",
+      "sha256": "84a6102b64a5d9f8414534448430b64c45839c00f3f17965b53de237c0dd43fa",
+      "bytes": 767,
+      "version": "T04-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "MODEL_CARDS.md",
+      "sha256": "d747bbe8df27b551b41d07afdb2f3b5cb45a60118bd03529392fa55b5cd92abc",
+      "bytes": 1204,
+      "version": "T04-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "MODEL_INPUT_CONTRACT.json",
+      "sha256": "d87134fa459514656312d634d3659a72ddd822eba983a80191080a898b87145d",
+      "bytes": 1140,
+      "version": "T04-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "MODEL_OUTPUT_CONTRACT.json",
+      "sha256": "5cc9d81b0a3c199fcfac4490a76e114c052c253a66cbe13b8cfce75e8110f261",
+      "bytes": 625,
+      "version": "T04-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "anomaly_audit_sample.csv",
+      "sha256": "0ab4bfaeeb4d93195a3edcca4d2afaf5ea69b1a2a0253a9baf7efca6fa65a1a2",
+      "bytes": 52222,
+      "version": "T04-2025-v1",
+      "rows": 160
+    },
+    {
+      "path": "anomaly_confusion_matrix.csv",
+      "sha256": "bd7c48a253b55a29e8c9c5589af42d5c0492a3b5e86878b24674af3da8b3bcdf",
+      "bytes": 80,
+      "version": "T04-2025-v1",
+      "rows": 2
+    },
+    {
+      "path": "anomaly_curve_points.csv",
+      "sha256": "6769aa7a6a5974da42fca886e5823f2195a85b639b416a0d46433647733201c8",
+      "bytes": 103791,
+      "version": "T04-2025-v1",
+      "rows": 2106
+    },
+    {
+      "path": "anomaly_groups.csv",
+      "sha256": "4a340065fdffa1de41ad9ba44b51917c15ac7b8446e2f1b5ab3743550eac646c",
+      "bytes": 6082,
+      "version": "T04-2025-v1",
+      "rows": 130
+    },
+    {
+      "path": "anomaly_model_metrics.csv",
+      "sha256": "b725ac712bc6e2b4aece96d3cb9b5fb8a3231514304b82ba38dc30d6d1ecc5fc",
+      "bytes": 320,
+      "version": "T04-2025-v1",
+      "rows": 2
+    },
+    {
+      "path": "anomaly_precision_at_k.csv",
+      "sha256": "ea5b691287ace79c4ca00dd9d7c4a7ca047f9999f9dfb953942d757c15f7cac8",
+      "bytes": 242,
+      "version": "T04-2025-v1",
+      "rows": 8
+    },
+    {
+      "path": "carbon_hotspots.csv",
+      "sha256": "c30275383f7f9094e29ebf76af60ecea19ec4e26a91fbb86d5f2a248a2ac7fe9",
+      "bytes": 4786,
+      "version": "T04-2025-v1",
+      "rows": 63
+    },
+    {
+      "path": "cluster_assignments.csv",
+      "sha256": "16d03225962c7a8ee77e12dba1b93e50c0956a04cdcf8bd518586ba38897fd5d",
+      "bytes": 3458,
+      "version": "T04-2025-v1",
+      "rows": 120
+    },
+    {
+      "path": "cluster_carbon_profiles.csv",
+      "sha256": "3da6f4155bbea68e626ac2f39fce49e493a87e3b663dcf0fc4ae2a57bc156a41",
+      "bytes": 1494,
+      "version": "T04-2025-v1",
+      "rows": 3
+    },
+    {
+      "path": "cluster_profiles.csv",
+      "sha256": "327b57dda4e0abe658a0399a8fc122c2a432e299af3764a11cb423f30834dac8",
+      "bytes": 49082,
+      "version": "T04-2025-v1",
+      "rows": 161
+    },
+    {
+      "path": "clustering_evaluation.csv",
+      "sha256": "2de77dbd879bd103959dde1c3ad6d1fa2522aeadb71fe15dbcdcf900853fd923",
+      "bytes": 2972,
+      "version": "T04-2025-v1",
+      "rows": 14
+    },
+    {
+      "path": "clustering_stability.csv",
+      "sha256": "c8eac924d59507ec75fa9de7cbe3808d18df81c9ab517876242f2ec764817348",
+      "bytes": 24043,
+      "version": "T04-2025-v1",
+      "rows": 182
+    },
+    {
+      "path": "fleet_annual_summary.csv",
+      "sha256": "6b7d969992a24dda5aa05f1e4e6b93d93fef5b532ead1086e6d8edfb84eb609c",
+      "bytes": 894,
+      "version": "T04-2025-v1",
+      "rows": 2
+    },
+    {
+      "path": "fleet_cross_filter_data.csv",
+      "sha256": "5fe35edc3d774606cd220e267f1c2bac33fda53f259b5a88043c580b928a59f6",
+      "bytes": 778525,
+      "version": "T04-2025-v1",
+      "rows": 2583
+    },
+    {
+      "path": "fleet_efficiency_metrics.csv",
+      "sha256": "05d247903afff4d1205ae5665206cbf9769b8d056d6695c5fd22e5ea0981c925",
+      "bytes": 49007,
+      "version": "T04-2025-v1",
+      "rows": 155
+    },
+    {
+      "path": "fleet_monthly_summary.csv",
+      "sha256": "40e955515742907862715352b2d526e9cde71c219d69cdf8340696806ccdd4ce",
+      "bytes": 7768,
+      "version": "T04-2025-v1",
+      "rows": 24
+    },
+    {
+      "path": "fleet_route_summary.csv",
+      "sha256": "8668a9e258cef2d09a893c97df6e608fd61225d7585f49f81ec3bd6f89e01eef",
+      "bytes": 33005,
+      "version": "T04-2025-v1",
+      "rows": 108
+    },
+    {
+      "path": "fleet_vehicle_type_summary.csv",
+      "sha256": "94b75847d32ef05b6ab41a3640f652b7d1902dcb565c0bcd301f3c4f7809a5d5",
+      "bytes": 2164,
+      "version": "T04-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "gwp_recast_scope.csv",
+      "sha256": "24cef3545f872db58bc25b0ff8df8ec70b013e88cba4b49acf6a105b0afd5ea8",
+      "bytes": 307,
+      "version": "T04-2025-v1",
+      "rows": 4
+    },
+    {
+      "path": "metric_registry.csv",
+      "sha256": "d0e1dfd0787a3c92ccbcd57cebf1b5d272b2bb2a41dbd2f50ff9a69f315f7a01",
+      "bytes": 18277,
+      "version": "T04-2025-v1",
+      "rows": 269
+    },
+    {
+      "path": "model_applicability_registry.csv",
+      "sha256": "2b33d2b0208f1d48602aedcfc7dfad49f413d4b716c189e57341682234ccf294",
+      "bytes": 577,
+      "version": "T04-2025-v1",
+      "rows": 7
+    },
+    {
+      "path": "model_error_groups.csv",
+      "sha256": "09d7ca70f801c2fea0bfa57f5e4dd744963400bd342162961ed907598d5a3188",
+      "bytes": 114946,
+      "version": "T04-2025-v1",
+      "rows": 1008
+    },
+    {
+      "path": "model_feature_importance.csv",
+      "sha256": "9419a9fd476cd4d577802e44dca77d551f66e090a62ef53d63b47d54521c9379",
+      "bytes": 1636,
+      "version": "T04-2025-v1",
+      "rows": 10
+    },
+    {
+      "path": "model_metrics.csv",
+      "sha256": "4cf4302143806af7bcc41bee91c7a34e820bbe3bef701531f7bd5202598da845",
+      "bytes": 3641,
+      "version": "T04-2025-v1",
+      "rows": 28
+    },
+    {
+      "path": "model_prediction_sample.csv",
+      "sha256": "1370ccb0e2d8d8116d132ba7b5aab37c22df7ab375626d03f6fc0d18d92e2ee1",
+      "bytes": 202746,
+      "version": "T04-2025-v1",
+      "rows": 840
+    },
+    {
+      "path": "model_registry.csv",
+      "sha256": "9886acf4cf3cdc95cb9ff19b2af35c73a79eb302ca2f510f184b3980bf7376b2",
+      "bytes": 2798,
+      "version": "T04-2025-v1",
+      "rows": 19
+    },
+    {
+      "path": "normal_rate_coefficients.csv",
+      "sha256": "f749c7efbd1bd904468943685721bc9947b36dc11a099dc39991a3929597a2c4",
+      "bytes": 818,
+      "version": "T04-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "partial_dependence_data.csv",
+      "sha256": "f6496625e60046d672d50fa00e58b8b28997cb36f3f38f7172cabf581af9aaa3",
+      "bytes": 897,
+      "version": "T04-2025-v1",
+      "rows": 5
+    },
+    {
+      "path": "pca_explained_variance.csv",
+      "sha256": "5e953ac100953935e856731a9bd725ebe49cd832e401f4fdae1a59f2e8e4c1dd",
+      "bytes": 975,
+      "version": "T04-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "pca_loadings.csv",
+      "sha256": "9baf8b16d5dc3b1861bbf03ecec1163013d0386b8aa174b66a261111e1f99c19",
+      "bytes": 1267,
+      "version": "T04-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "pca_scores.csv",
+      "sha256": "4627dad6934f822a00f26e8896cfb40295747e0d01a53a8b0be9ff2cb60361d8",
+      "bytes": 13582,
+      "version": "T04-2025-v1",
+      "rows": 120
+    },
+    {
+      "path": "pdp_scope_decisions.csv",
+      "sha256": "3ebe1d023bcb19a11090efa2429e60acd3a83864309f21905e71ebb998e36e4f",
+      "bytes": 1927,
+      "version": "T04-2025-v1",
+      "rows": 10
+    },
+    {
+      "path": "prediction_interval_metrics.csv",
+      "sha256": "4fb18dc602fa7cb9deea5e025a14be31edb59c40d77820c4c04e9930a4e2a288",
+      "bytes": 49743,
+      "version": "T04-2025-v1",
+      "rows": 208
+    },
+    {
+      "path": "prediction_interval_sample.csv",
+      "sha256": "c9a0edbfd6ecd2e388619d20133cca82d27cc95dfd88ea49d5894e6275af06ca",
+      "bytes": 104544,
+      "version": "T04-2025-v1",
+      "rows": 480
+    },
+    {
+      "path": "quantile_calibration_summary.json",
+      "sha256": "3bcbb0581b444cedcfc40935917804667ba7e234f6f5c2a753b7e1851ecf56f8",
+      "bytes": 1583,
+      "version": "T04-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "regression_coefficients.csv",
+      "sha256": "ff91a93e618c40f785bc7f054de2d5ab83636add2c03c0f122ae8a1fe4f23c98",
+      "bytes": 22317,
+      "version": "T04-2025-v1",
+      "rows": 142
+    },
+    {
+      "path": "task03/FIGMA_MAKE_DATA_HANDOFF.md",
+      "sha256": "83181fd9da55fe10a21ae59a3e1b9f82a4614057356c054fd23eea3c369ff168",
+      "bytes": 2398,
+      "version": "T03-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "task03/accounting_framework_summary.csv",
+      "sha256": "ba18e2a09238c7ca274288cbc28100478c882accd11bf0083b64cb5145847465",
+      "bytes": 502,
+      "version": "T03-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "task03/additional_factors.csv",
+      "sha256": "0e84f20a7bf62c576fc46a82281f8a18a4f422b5b5477504aede6bf31b76ba67",
+      "bytes": 756,
+      "version": "T03-2025-v1",
+      "rows": 4
+    },
+    {
+      "path": "task03/allocation_reconciliation.csv",
+      "sha256": "2799a6ea3d69bb1879f4e7885bdd5e67361c847a210674ac49c411283323bca7",
+      "bytes": 3155,
+      "version": "T03-2025-v1",
+      "rows": 25
+    },
+    {
+      "path": "task03/boundary_exclusions.csv",
+      "sha256": "ee771b99d81cff34118fef17bf16eaf1d0e76648aee5bb61be4486c01095280a",
+      "bytes": 1300,
+      "version": "T03-2025-v1",
+      "rows": 12
+    },
+    {
+      "path": "task03/case_registry.csv",
+      "sha256": "baf7e5fa4c461c1617c157f295c1120b5ef6503fe7c0861e57a5d38d6ebfe20e",
+      "bytes": 167,
+      "version": "T03-2025-v1",
+      "rows": 2
+    },
+    {
+      "path": "task03/cfp_annual.csv",
+      "sha256": "3072f465657d3cfed485bb552dcb92797ca646a3f7556526604b29c971201d46",
+      "bytes": 239,
+      "version": "T03-2025-v1",
+      "rows": 1
+    },
+    {
+      "path": "task03/cfp_functional_units.csv",
+      "sha256": "254b65aa6993f991e468f55c3303414ea2bd97a6490c60815815d9969d898081",
+      "bytes": 238,
+      "version": "T03-2025-v1",
+      "rows": 1
+    },
+    {
+      "path": "task03/cfp_lifecycle_stages.csv",
+      "sha256": "0511a8193392271808a6522c2854d52d0b5e15e4fea1ec2face2dccf6bb764cb",
+      "bytes": 182,
+      "version": "T03-2025-v1",
+      "rows": 3
+    },
+    {
+      "path": "task03/cfp_month_site.csv",
+      "sha256": "f407408399508643c7f143b98ca65799f29b4c6e4f81f5aa52b3b0c4cc41fc82",
+      "bytes": 221370,
+      "version": "T03-2025-v1",
+      "rows": 2731
+    },
+    {
+      "path": "task03/cfp_process_coverage.csv",
+      "sha256": "b31d4705a50791a64fcde8309048fa87033a6491040782037c1936e22018e64d",
+      "bytes": 591,
+      "version": "T03-2025-v1",
+      "rows": 10
+    },
+    {
+      "path": "task03/cfp_process_summary.csv",
+      "sha256": "d10f6696811a547464d95c39d9fe895940fc2e8662377d3e29111cd7b2d69222",
+      "bytes": 2474,
+      "version": "T03-2025-v1",
+      "rows": 38
+    },
+    {
+      "path": "task03/company_activity.csv",
+      "sha256": "7eeeaaa141767e6e2747a6d0768a5aadd77ad9b87809d7b150a878e429c71dbf",
+      "bytes": 534,
+      "version": "T03-2025-v1",
+      "rows": 8
+    },
+    {
+      "path": "task03/dashboard_data_contract.md",
+      "sha256": "6540900a5d67eb77a2ada9c06d4fc01842607e6b33c2a29b3f15acb4e7e7d927",
+      "bytes": 1668,
+      "version": "T03-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "task03/dashboard_data_dictionary.csv",
+      "sha256": "66902f76f694b700c3c0b471490bfd05b150cf940269887c92c1fee0b5711455",
+      "bytes": 65933,
+      "version": "T03-2025-v1",
+      "rows": 532
+    },
+    {
+      "path": "task03/dashboard_manifest.csv",
+      "sha256": "14938883368e573842752b7b4fe8fc7cc0aa1731adc2185441901f2e0db182e4",
+      "bytes": 7503,
+      "version": "T03-2025-v1",
+      "rows": 68
+    },
+    {
+      "path": "task03/dashboard_metric_registry.csv",
+      "sha256": "39613f2360d5a6f4f7c0ea280ff2ee2f85da6b57c05da24c8156031a8a3f6491",
+      "bytes": 65482,
+      "version": "T03-2025-v1",
+      "rows": 210
+    },
+    {
+      "path": "task03/data_gap_register.csv",
+      "sha256": "53b6b824005962c52f339dacada4cbabe00b89b4cc2ee33ec90c0ad24480b3cd",
+      "bytes": 2075,
+      "version": "T03-2025-v1",
+      "rows": 16
+    },
+    {
+      "path": "task03/data_quality_summary.csv",
+      "sha256": "f57e6bad3be785d0c24b0b06fa240eb3338ea6ea4707f58b8a8dba8369424b45",
+      "bytes": 171,
+      "version": "T03-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "task03/dataset_index.json",
+      "sha256": "7b771ee20642b7b6dc4564653c06114ba39e9c96157503dd17e0fa84ccb45f1c",
+      "bytes": 14212,
+      "version": "T03-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "task03/dimensions.json",
+      "sha256": "0178219844a20fe07b6631ec6ca61a47b35e60c51707806f85d2d945d275d1ab",
+      "bytes": 6157,
+      "version": "T03-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "task03/emission_factor_registry.csv",
+      "sha256": "336d3928f1cef6b17dd5c3c5a71457e259500dd8cfdd1250502e4ddba020f382",
+      "bytes": 3893,
+      "version": "T03-2025-v1",
+      "rows": 36
+    },
+    {
+      "path": "task03/energy_stage_summary.csv",
+      "sha256": "40f1d6bd7b23e7d6c48528bc3d258a51dc5b19fa86ccb2e21ac0d6aaea9854bd",
+      "bytes": 853,
+      "version": "T03-2025-v1",
+      "rows": 14
+    },
+    {
+      "path": "task03/fleet_register.csv",
+      "sha256": "26c001fce021b9074aab23b1c02c6cc5f5268b9cc09bacbd34ce4627329deb97",
+      "bytes": 7651,
+      "version": "T03-2025-v1",
+      "rows": 160
+    },
+    {
+      "path": "task03/formula_registry.csv",
+      "sha256": "c3c934339e159f12342a7734d321d650984293142e1d2325f5daa711a60a721f",
+      "bytes": 12171,
+      "version": "T03-2025-v1",
+      "rows": 26
+    },
+    {
+      "path": "task03/framework_reconciliation.csv",
+      "sha256": "77e17f0e662ced12a1d3d558e96d60d9c7054fb78303abef0ebbebe64c45af7c",
+      "bytes": 4708,
+      "version": "T03-2025-v1",
+      "rows": 31
+    },
+    {
+      "path": "task03/gate_summary.csv",
+      "sha256": "2dc3bcf3e0ef38f4219a9c407cdf7084d7d5e059643fd06de13dcb26a8eee1f5",
+      "bytes": 239,
+      "version": "T03-2025-v1",
+      "rows": 5
+    },
+    {
+      "path": "task03/ghg_gas_gwp_comparison.csv",
+      "sha256": "0f4359595d9f0f8fe199d94d7b15648565ee12f646e49e967ae5bb9e84b0f945",
+      "bytes": 1912,
+      "version": "T03-2025-v1",
+      "rows": 19
+    },
+    {
+      "path": "task03/ghg_gas_summary.csv",
+      "sha256": "ac51f4ca260e39c886b8befa1d970eb638320f4a40870def55958773409f756f",
+      "bytes": 8729,
+      "version": "T03-2025-v1",
+      "rows": 113
+    },
+    {
+      "path": "task03/ghg_inventory_annual.csv",
+      "sha256": "6d84fde6cdb84fac884b7f66bd634fae27ed1d3dd83398b29e3cbb0bf81ba415",
+      "bytes": 211,
+      "version": "T03-2025-v1",
+      "rows": 2
+    },
+    {
+      "path": "task03/ghg_inventory_by_facility.csv",
+      "sha256": "b3804e730f4f69631c7642532f4d5ef4bfae00c45378dc6d038e0bba18601688",
+      "bytes": 530,
+      "version": "T03-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "task03/ghg_inventory_by_gas.csv",
+      "sha256": "63fdb37c54c4234a983c28dd43c84b5e216015c0b5de07d4d8a5204765838be8",
+      "bytes": 766,
+      "version": "T03-2025-v1",
+      "rows": 9
+    },
+    {
+      "path": "task03/ghg_inventory_by_scope.csv",
+      "sha256": "adbb1a83d383874d70074cdeecef1812764f5b3d7f1fff1a0957db6607429d8d",
+      "bytes": 525,
+      "version": "T03-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "task03/ghg_inventory_by_source.csv",
+      "sha256": "1deeed4173ab0b9a6d238469d1032e4bd7a6d78ad3c84b1d2541790d82ed2124",
+      "bytes": 2427,
+      "version": "T03-2025-v1",
+      "rows": 29
+    },
+    {
+      "path": "task03/ghg_inventory_by_vehicle_type.csv",
+      "sha256": "57c2dee858631c98d57932266baa28c9c0253689dad4abdf121b481cc377a1c6",
+      "bytes": 383,
+      "version": "T03-2025-v1",
+      "rows": 4
+    },
+    {
+      "path": "task03/ghg_inventory_monthly.csv",
+      "sha256": "aa9b4fffb5ebe468febfea63c31c8f8f1674e5d6d9ecc79d9bd6fdcce79ee7f1",
+      "bytes": 1019,
+      "version": "T03-2025-v1",
+      "rows": 12
+    },
+    {
+      "path": "task03/ghg_month_site_pool.csv",
+      "sha256": "0489a0b9b5d84d45b427c4fc0076e3178bbd5ee1657d274d88a2bfa65243f4ff",
+      "bytes": 314841,
+      "version": "T03-2025-v1",
+      "rows": 3451
+    },
+    {
+      "path": "task03/hotspots.csv",
+      "sha256": "7f7092a8e491d84dad3aa2d05d2aec387c742d5afc8e771c815cb4b22e942d72",
+      "bytes": 6750,
+      "version": "T03-2025-v1",
+      "rows": 63
+    },
+    {
+      "path": "task03/hub_summary.csv",
+      "sha256": "16e6038a9042aeae5eeb461c54bad8a3ff76dc7c8850a305c9ceba17409587af",
+      "bytes": 5439,
+      "version": "T03-2025-v1",
+      "rows": 72
+    },
+    {
+      "path": "task03/legacy_totals.csv",
+      "sha256": "083f518e03d5dad130df7eed3ce758bea4be8efb45249be010441564a762a0ff",
+      "bytes": 251,
+      "version": "T03-2025-v1",
+      "rows": 3
+    },
+    {
+      "path": "task03/maintenance_material_summary.csv",
+      "sha256": "a63fc42a5a4b99c38ba1341356f67da9ed1fedda01702bf7350c4e944ed29fc1",
+      "bytes": 14452,
+      "version": "T03-2025-v1",
+      "rows": 215
+    },
+    {
+      "path": "task03/mass_balance_comparison.csv",
+      "sha256": "417f933e6ad1107027a31f4b12e3c138d21f53bd5966c8d3faac703f1f4639a5",
+      "bytes": 876,
+      "version": "T03-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "task03/official_benchmark_comparison.csv",
+      "sha256": "c9eaa130a557a2fc29a046661c72f953ba46c78622e5e07b48b21122912ad130",
+      "bytes": 1013,
+      "version": "T03-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "task03/organization_bridge.csv",
+      "sha256": "09d60cfa21ba61a4869d9aca20376dc1a5559ba31a88584131978baba566ba12",
+      "bytes": 149,
+      "version": "T03-2025-v1",
+      "rows": 2
+    },
+    {
+      "path": "task03/packaging_material_summary.csv",
+      "sha256": "fe3f70a9b001cefae610d1278ea03b38bb688fe3fd69caa1a8f36408f6464eec",
+      "bytes": 32732,
+      "version": "T03-2025-v1",
+      "rows": 648
+    },
+    {
+      "path": "task03/pallet_reuse_summary.csv",
+      "sha256": "6d1d473c19905f5485778626d418b852d51af82c482c925f17aa1fd2b0301279",
+      "bytes": 3995,
+      "version": "T03-2025-v1",
+      "rows": 72
+    },
+    {
+      "path": "task03/power_summary.csv",
+      "sha256": "8a3b54b74557a66b8507cc131ea71af4244bfe0339cecb6f90e35c398bcb9e1a",
+      "bytes": 40245,
+      "version": "T03-2025-v1",
+      "rows": 504
+    },
+    {
+      "path": "task03/quality_uncertainty.csv",
+      "sha256": "43cdb07ad26de3e1a9709832f47617781074db8471378d825096e7b5b62add6e",
+      "bytes": 2262,
+      "version": "T03-2025-v1",
+      "rows": 31
+    },
+    {
+      "path": "task03/scenario_baseline_inputs.csv",
+      "sha256": "fc91f51f7a670cb4532adc5949d3131850c9ae3cf71dc21496ed329588d31572",
+      "bytes": 1573,
+      "version": "T03-2025-v1",
+      "rows": 32
+    },
+    {
+      "path": "task03/scenario_parameter_registry.json",
+      "sha256": "9abb5fee1ad4b9d16828c6e14491b81377d26e6ef76ecf023784cb1fad991859",
+      "bytes": 5330,
+      "version": "T03-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "task03/shipment_chain_sample.json",
+      "sha256": "867a647153cbcae9a78b26cb98b0cc51716922f1c82adba1c939b93e166dd075",
+      "bytes": 43822,
+      "version": "T03-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "task03/source_registry.csv",
+      "sha256": "98d2b8ab37757e9c6c686b83d0eb50a8ab9ee9fdf36fb4898bb09235e68819ec",
+      "bytes": 7468,
+      "version": "T03-2025-v1",
+      "rows": 46
+    },
+    {
+      "path": "task03/synthetic_parameters.csv",
+      "sha256": "cf6098de526d2e79127ee3a2a23a99a2817e5a929735a6f389bcddc75a1d448d",
+      "bytes": 2077,
+      "version": "T03-2025-v1",
+      "rows": 21
+    },
+    {
+      "path": "task03/transport_activity_kpis.csv",
+      "sha256": "2a14fbb1f9fd3e8179783c773badead7fcfb4e14314eafebb6069e55d70124c0",
+      "bytes": 425,
+      "version": "T03-2025-v1",
+      "rows": 1
+    },
+    {
+      "path": "task03/transport_by_operator.csv",
+      "sha256": "6ca912bbaa20578962e14186198ba5c43ca6c2dc654a9b5185ff06b309c843a2",
+      "bytes": 2225,
+      "version": "T03-2025-v1",
+      "rows": 7
+    },
+    {
+      "path": "task03/transport_by_route.csv",
+      "sha256": "30fbbcd003320b0783fd4eb2666acb9d036471835fc5dd62bf2a5e5b97b686c7",
+      "bytes": 15636,
+      "version": "T03-2025-v1",
+      "rows": 54
+    },
+    {
+      "path": "task03/transport_by_vehicle_type.csv",
+      "sha256": "0439cd7e87b3af3fb289febd128f3ddecb9d548963d24c716f28b8218eefcbd6",
+      "bytes": 1005,
+      "version": "T03-2025-v1",
+      "rows": 3
+    },
+    {
+      "path": "task03/transport_chain_annual.csv",
+      "sha256": "37de55f03c9077dfb1aae1332d2ec76fee07f4c3dcdc82ede655ec7b9516b17d",
+      "bytes": 371,
+      "version": "T03-2025-v1",
+      "rows": 1
+    },
+    {
+      "path": "task03/transport_energy_stages.csv",
+      "sha256": "3772e276f12dfbb5ccc033036edc9751498e0513d3e0e1807d2373a696d21189",
+      "bytes": 290,
+      "version": "T03-2025-v1",
+      "rows": 2
+    },
+    {
+      "path": "task03/transport_fleet_cross.csv",
+      "sha256": "4be851c600f33337b2397fcb717e5cd152103c1808c2a0fb93d7a609fd65e1a5",
+      "bytes": 2864065,
+      "version": "T03-2025-v1",
+      "rows": 10105
+    },
+    {
+      "path": "task03/transport_hoc_summary.csv",
+      "sha256": "c64508124d303387f48d6af4345a2986752c06100959853daccd270f80863300",
+      "bytes": 969,
+      "version": "T03-2025-v1",
+      "rows": 6
+    },
+    {
+      "path": "task03/transport_monthly.csv",
+      "sha256": "6f6ea5325dcf89f15b09f26a49b3c7e77e8c702ff89d0379591a71207f001905",
+      "bytes": 1402,
+      "version": "T03-2025-v1",
+      "rows": 12
+    },
+    {
+      "path": "task03/transport_physical_monthly.csv",
+      "sha256": "ae294e58f730e4d4aca3a09ad9c3e3a8e0e6936fe63d649e76989a658d5e588b",
+      "bytes": 69211,
+      "version": "T03-2025-v1",
+      "rows": 1008
+    },
+    {
+      "path": "task03/transport_toc_summary.csv",
+      "sha256": "a5f5890e722b53db978dc1033391d65ee7bb9f1c97b65f30176aefa1603c96c8",
+      "bytes": 3264,
+      "version": "T03-2025-v1",
+      "rows": 19
+    },
+    {
+      "path": "task03/uncalculated_sources.csv",
+      "sha256": "066d7a7dc0fef32cbdc608899a07c5829be0c1ef6a48736a34703d0625cf7ca7",
+      "bytes": 2917,
+      "version": "T03-2025-v1",
+      "rows": 34
+    },
+    {
+      "path": "task03/waste_flow_sankey.json",
+      "sha256": "f4409e30d76067bd1cefe92c1b8f1e955376ae842d95b60a93e26de69e194e36",
+      "bytes": 1171,
+      "version": "T03-2025-v1",
+      "rows": null
+    },
+    {
+      "path": "task03/waste_material_summary.csv",
+      "sha256": "1e9f3df5ae7f9c35e2e5122075ab04414162caffa1248b253a8fc7bf6daa0c2d",
+      "bytes": 66586,
+      "version": "T03-2025-v1",
+      "rows": 712
+    },
+    {
+      "path": "task03/waste_treatment_summary.csv",
+      "sha256": "8832a94efdc8e72dfa78ceeedfc97b53752518c0f9269c9a46e9833cbebcbd08",
+      "bytes": 37235,
+      "version": "T03-2025-v1",
+      "rows": 359
+    },
+    {
+      "path": "task03/water_wastewater_summary.csv",
+      "sha256": "aa3c7ca0d2c328659d21b1d8ebf81359a1323abc7b6f05aa8538a32aaacc33af",
+      "bytes": 16057,
+      "version": "T03-2025-v1",
+      "rows": 216
+    },
+    {
+      "path": "tce_month_category.csv",
+      "sha256": "d8a575386b33d257b4080265e28ad83bf6bbfd42522705924bf97c56d89f3959",
+      "bytes": 29137,
+      "version": "T04-2025-v1",
+      "rows": 278
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+factor_id,value,unit,task01_status,use_limit,gwp_handling
+F01,74100,kg CO2/TJ,CONDITIONAL,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用,原氣體質量；非CO2以指定版本GWP轉換一次
+F02,3.9,kg CH4/TJ,CONDITIONAL,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用,原氣體質量；非CO2以指定版本GWP轉換一次
+F03,3.9,kg N2O/TJ,CONDITIONAL,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用,原氣體質量；非CO2以指定版本GWP轉換一次
+F10,0.466,kgCO2e/kWh,CONDITIONAL,依電價及契約核對；全體平均只供參考,已含，勿再乘
+F15,0.677,kgCO2e/L,CONDITIONAL,階段與資料年度需查核；與TTW配對前排除重疊,已含；版本待資料庫明細核定
+F16,0.6078,kgCO2e/L,CONDITIONAL,階段與資料年度需查核；與TTW配對前排除重疊,已含；版本待資料庫明細核定
+F28,0.0973,kgCO2e/kWh,HOLD,先取得系統圖，核對發電、燃料與線損重疊,已含，勿再乘
+F29,0.131,kgCO2e/tkm,HOLD,2014同名版0.235；取得同車種、分母、空返及能源鏈涵蓋資料,已含，勿再乘
+F30,340,kgCO2e/t,HOLD,須配對實際處理廠、種類、回收及能源抵減口徑,已含，勿再乘
+F31,1.1,kgCO2e/m2,HOLD,取得紙板面積、材質與供應商；重量不能直接代入,已含，勿再乘
+F32,,kgCO2e/t,HOLD,污泥處理係數不能替代，需處理商及邊界,已含，勿再乘

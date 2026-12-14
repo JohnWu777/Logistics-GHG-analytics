@@ -1,0 +1,33 @@
+source_id,title,edition,authority,locator,adoption,evidence,limitation
+ISO64,ISO 14064-1,2018-12 Ed.2，2024 確認，修訂中,規範性標準,Abstract / General information,營運控制、六類別與重大間接排放,OFFICIAL_CATALOG_VERIFIED / FULL_TEXT_UNVERIFIED,官方摘要；未取得授權全文
+ISO67,ISO 14067,2018-08 Ed.1，2024 確認，修訂中,規範性標準,Abstract / General information,定義功能單位、系統邊界與部分 CFP,OFFICIAL_CATALOG_VERIFIED / FULL_TEXT_UNVERIFIED,官方摘要，無完整符合性結論
+ISO83,ISO 14083,2023-03 Ed.1,規範性標準,Abstract / General information,按路段、運具與節點追蹤能源鏈,OFFICIAL_CATALOG_VERIFIED / FULL_TEXT_UNVERIFIED,官方摘要；未逐條查核
+CORP,GHG Protocol Corporate Standard,2004 Revised；2013 氣體修正,實務指引或資料,選營運控制；將租賃控制證據留檔,選營運控制；將租賃控制證據留檔,HTTP_CAPTURE,原版與更新公告；草案不採用
+S2,GHG Protocol Scope 2 Guidance,2015,實務指引或資料,電表電價與憑證分欄；僅具合格工具才核定市場法,電表電價與憑證分欄；僅具合格工具才核定市場法,HTTP_CAPTURE,適用市場須評估雙重報告；電價本身不足
+S3,Corporate Value Chain (Scope 3) Standard,2011,實務指引或資料,按付款方、服務與生命週期確認類別,按付款方、服務與生命週期確認類別,HTTP_CAPTURE,同一活動去重；未涵蓋類別須審查
+LAW-A,溫室氣體排放量盤查登錄及查驗管理辦法,114-12-19 修正,法定,適用對象及盤查報告規定,核對事業公告及生效時間，再做法定對照,HTTP_CAPTURE,未取得個別管制編號及列管場址，不判定該企業義務
+LAW-B,自願性產品碳足跡核定標示及管理辦法,114-03-19,法定,第2–5條,僅核對研究與標籤的比較條件,HTTP_CAPTURE,作品集未申請標示
+PCR3,公路貨運服務 PCR 22-009,v3.0 核准 2022-06-30,方案規則,封面；§2.1.3、§4.2.2–4.2.3 及分配規則,獨立保留 PCR 與分段模型的分母；檢查包材、保養、廢棄,RECHECKED_ARCHIVE_2026-12-08,核對§2、§4與即時 PCRstatus 查詢：3.0、2022/06/30、無有效期限；完整授權符合性未審
+GLEC,GLEC Framework,3.3，2026-10,實務指引或資料,發行頁與 PDF 17–22、29–31、40–41,現行方法情境，與2025原申報版分開,PUBLIC_ATTACHMENT_REVIEWED,發行頁核對；無法證明企業採用
+AR5,IPCC WGI AR5,2013 ch.8，100年,實務指引或資料,WGI Ch.8,敏感度版，保留甲烷來源,HTTPError,研究版本與法定版本個別覆核
+AR6,IPCC WGI AR6,2021 ch.7，100年,實務指引或資料,WGI Ch.7 Table 7.15,以 GWP100 對原氣體一次換算,官方表格已核，無本機原件,公司聲明 AR6，未更新者用 AR5；各物種底稿仍缺
+GWP-GHG,GHG Protocol GWP values,2024-08 表 p.2,實務指引或資料,PDF p.2,CH4、N2O 與常見 HFC 核對；混配按質量比例,HTTP_CAPTURE,需先取得設備銘牌與成分
+FUEL,環境部溫室氣體排放係數,113-02-05 環部授氣字第1139101231號,實務指引或資料,PDF 1、附表一及附表三,以低位熱值與公告換算常數配對,HTTP_CAPTURE,PDF 2–4 及 Fguide 示例頁36、40
+GRID,能源署電力排碳係數,114年度,實務指引或資料,PDF 1 注1–3,0.466、0.471 分戶；0.467 公用售電業平均,RECHECKED_ARCHIVE_2026-12-08,PDF 1；無電費單僅可做情境
+OFFROAD,IPCC 2006 Guidelines Volume 2,2006 ch.3 table 3.3.1,實務指引或資料,Table 3.3.1,通用工業機具研究情境,官方表格已核，無本機原件,地域及引擎不匹配時停用
+CFPDB,環境部碳足跡排放係數,2026-12-08 擷取，來源年另列,實務指引或資料,分頁0及1000；同名版本按公告年分離,分頁0及1000；同名版本按公告年分離,HTTP_CAPTURE,資料庫摘要未載完整 LCA 細目或 GWP
+K25,2025年永續報告書,2025,實務指引或資料,PDF 3、5、9、12、32、40–42、48、66、99、101,公司公開之彙總資料；年度列及跨版差異見活動資料表,HTTP_CAPTURE,公司公開之彙總資料；年度列及跨版差異見活動資料表
+KA25,114年度年報,2025,實務指引或資料,PDF 29（印刷55–56）；最近二年度盤查及確信,年報文字不能取代2025年簽署意見書,HTTP_CAPTURE,年報文字不能取代2025年簽署意見書
+Kenergy,能源耗用與溫室氣體,多年度,實務指引或資料,官網選單52；盤查聲明連結,網站可異動,HTTP_CAPTURE,網站可異動
+SGS24,溫室氣體查驗意見書 TW25/00397GG,2024,實務指引或資料,PDF 1–2及4起邊界附件,經修改之查驗意見；僅適用2024年,HTTP_CAPTURE,經修改之查驗意見；僅適用2024年
+PCRstatus,已核准產品類別規則（公路貨運服務查詢）,查詢日現況,實務指引或資料,篩選公路貨運服務，22-009之有效期限欄,入口為GET，雜湊對應已送出查詢的HTML快照；舊版另列,RECHECKED_ARCHIVE_2026-12-08,入口為GET，雜湊對應已送出查詢的HTML快照；舊版另列
+Fguide,溫室氣體排放量盤查作業指引（運輸業）114.07版,114.07版,實務指引或資料,PDF 36、40；固定柴油、車用汽柴油示例,示例熱值與2025均化熱值不同,HTTP_CAPTURE,示例熱值與2025均化熱值不同
+GRIDhist,2025 非生產性質行業能源查核年報,2023–24歷史值,實務指引或資料,PDF 14 電力排碳係數,歷史年度比較，不跨年替代,HTTP_CAPTURE,歷史年度比較，不跨年替代
+ROAD,114年汽車貨運調查 摘要分析,2025,實務指引或資料,PDF 3 摘要與附表,產業推估依據，無公司或逐票辨識,HTTP_CAPTURE,產業推估依據，無公司或逐票辨識
+WTTnext,碳足跡排放係數（燃料未燃燒）,資料年2022／公告年2025,實務指引或資料,資料集28176；CSV offset=1000、limit=1000；柴油／車用汽油(未燃燒，2022),上游係數版本須揭露；不與整套燃料生命週期係數重疊,HTTP_CAPTURE,上游係數版本須揭露；不與整套燃料生命週期係數重疊
+TWSE,上市公司永續發展ESG資訊－溫室氣體排放,114年度,實務指引或資料,t187ap46_L_1；2608；出表1151207,公司申報；三範疇取得驗證欄均為否,HTTP_CAPTURE,公司申報；三範疇取得驗證欄均為否
+ISO40,ISO 14040:2006,Ed.2 + Amd 1:2020,規範性標準,Abstract / Amendments,生命週期目標、範圍、清冊、衝擊評估及解釋,OFFICIAL_CATALOG_VERIFIED / FULL_TEXT_UNVERIFIED,適用性需依案例與申請目的判定
+ISO44,ISO 14044:2006,Ed.1 + Amd 1:2017 + Amd 2:2020,規範性標準,Abstract / Amendments,分配、資料品質、限制、審查及報告,OFFICIAL_CATALOG_VERIFIED / FULL_TEXT_UNVERIFIED,適用性需依案例與申請目的判定
+CLIMATE,氣候變遷因應法,2023-02-15 修正,法定,§21、§37 登錄與自願標示,§21、§37 登錄與自願標示,HTTP_CAPTURE,適用性需依案例與申請目的判定
+SITES,事業應盤查登錄及查驗溫室氣體排放量之排放源,以公告附表及適用年度為準,法定,公告事項、附表與營運場址逐項比對,公告事項、附表與營運場址逐項比對,HTTP_CAPTURE,適用性需依案例與申請目的判定
+EXPAND,事業應盤查登錄溫室氣體排放量之排放源,環部氣字第1149102438號,法定,公告附表及 Fguide 表1-1,指定汽車運輸業營業車輛合計200輛以上,公告頁與運輸業指引核對,須核實營業車數與法人，盤查登錄與強制查驗分開

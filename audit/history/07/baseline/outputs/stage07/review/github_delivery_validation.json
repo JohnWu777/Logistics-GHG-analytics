@@ -1,0 +1,13 @@
+{
+  "repository": "JohnWu777/domestic-logistics-carbon-analytics",
+  "private": true,
+  "target_branch": "stage-07-decarbonization-dashboard",
+  "base_commit": "52bfa674adbd0376c949c8d337256848f022d53a",
+  "authenticated_account": "JohnWu777",
+  "push_permission": true,
+  "author_and_committer_noreply_authorized": true,
+  "effective_branch_rules_api": "403 unavailable on current repository plan",
+  "repository_rulesets_api": "403 unavailable on current repository plan",
+  "branch_protection_api": "403 unavailable on current repository plan",
+  "preflight_test_commit_removal_claim": false
+}

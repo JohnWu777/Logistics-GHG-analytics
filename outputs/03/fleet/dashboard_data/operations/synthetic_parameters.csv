@@ -1,0 +1,22 @@
+setting,seed,source_id,value,unit,scope,limitation
+seed,261213,DESIGN03,261213,integer,MD5 lower64 modulo 1000000 divided by 1000000,stable keyed phase
+power,261213,GRID,low voltage power,tariff,six controlled public utility meters,synthetic supply contract
+base,261213,DESIGN03,35/40/15/10,percent,lighting/hvac/operational storage/other,no independent warehouse
+handling,261213,DESIGN03,45/55,percent,loading/sorting,not measured
+pack,261213,DESIGN03,42-48,percent,remaining mass B flute board per station-day,kraft balances combined 65 percent
+other_pack,261213,DESIGN03,14/6/7/5/3,percent,PE/PP/wood/cushion/tape,single issue to service
+pallet,261213,EPAL03,25,kg,one board unit,asset
+turns,261213,DESIGN03,100/300,turns,pooled repair/retire at throughput thresholds,station-local no transfers
+legacy_light,261212,T02,13,L,original 16000 km events retained,original phase
+medium,261213,B67,15.15,L,15000 mi mileage proxy,oil pan plus filter no calendar
+heavy,261213,ISX,43.5,L,30000 mi mileage proxy,normal duty assumption
+oil_density,261213,RIMULA,0.881,kg/L,engine oil only,physical proxy
+wheels,261213,DESIGN03,4/6/10,items,light medium heavy,full set replacement
+tyre_life,261213,DESIGN03,65000/85000/100000,km,light medium heavy,design wear limits
+tyre_mass,261213,DESIGN03,15/35/50,kg/item,worn light medium heavy,proxy only
+hydraulic,261213,FORK,4/2000/40,L_per_h/h/L,diesel proxy hours and maintenance,not actual meter
+disposal,261213,DESIGN03,90/0.86/0.6,percent/kg_per_L/kg,used oil recovery/hydraulic density/filter dry mass,no recycling credit
+waste,261213,DESIGN03,30/12/8/5/42/3,percent,paper recycle/plastic recycle/plastic burn/wood reuse/general burn/inert landfill,replace T02 unsorted treatment only
+haul,261213,DESIGN03,10-40,km,one-way independent six-ton pickups with empty return,synthetic route per facility material and treatment
+water,261213,DESIGN03,30/80,L,per active vehicle plus 8 staff daily and per site daily cleaning,simulated headcount and washing
+discharge,261213,DESIGN03,90/80/85,percent,domestic/wash/floor,no measured pollution data

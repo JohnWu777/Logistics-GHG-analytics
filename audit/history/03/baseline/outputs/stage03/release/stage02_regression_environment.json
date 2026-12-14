@@ -1,0 +1,42 @@
+{
+  "architecture": "arm64",
+  "command": [
+    "scripts/run_stage02.sh"
+  ],
+  "dependencies": "Python standard library only",
+  "exit_code": 0,
+  "finished_utc": "2026-12-08T13:59:28.768990+00:00",
+  "input_origin_main": "938a72ec238cf21bc359e75a66c85cf9d8d7b881",
+  "interpreter": "<project>/.venv/bin/python",
+  "macos": "14.6.1",
+  "os": "Darwin",
+  "packages": {
+    "pip": "26.3"
+  },
+  "pre_methodology_stage01_checks": {
+    "full_originals_status": "INCOMPLETE: K23 and other original snapshots unavailable locally",
+    "partial_originals_option_exit": 1,
+    "reference": "outputs/stage02/stage01_validation.txt",
+    "repaired_checkout_exit": 0
+  },
+  "python_version": "3.15.2",
+  "repair_commit": "6b795eb8f9892625b4e66964882f8d3cf07d9b97",
+  "sqlite": "3.54.1",
+  "started_utc": "2026-12-08T13:59:28.635900+00:00",
+  "steps": [
+    {
+      "argv": [
+        "<project>/.venv/bin/python",
+        "tests/test_stage02_methodology.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "<project>/.venv/bin/python",
+        "tests/test_stage02_schema.py"
+      ],
+      "exit_code": 0
+    }
+  ]
+}

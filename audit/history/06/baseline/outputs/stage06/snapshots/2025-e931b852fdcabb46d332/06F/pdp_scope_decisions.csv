@@ -1,0 +1,11 @@
+feature,decision,reason,case_id,activity_year,data_classification,source_version
+planned_km,excluded,constant on central empirical support,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+vehicle_type,excluded,"categorical/calendrical or coupled with payload, capacity, routing and dispatch",REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+age_years,shown,central observed support within fixed route and vehicle type,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+planned_order_t,excluded,"categorical/calendrical or coupled with payload, capacity, routing and dispatch",REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+planned_route,excluded,"categorical/calendrical or coupled with payload, capacity, routing and dispatch",REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+home_id,excluded,"categorical/calendrical or coupled with payload, capacity, routing and dispatch",REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+planned_order_capacity_ratio,excluded,"categorical/calendrical or coupled with payload, capacity, routing and dispatch",REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+planned_stops,excluded,constant on central empirical support,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+planned_empty_return,excluded,"categorical/calendrical or coupled with payload, capacity, routing and dispatch",REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+record_date,excluded,"categorical/calendrical or coupled with payload, capacity, routing and dispatch",REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc

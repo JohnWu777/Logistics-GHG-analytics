@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#153745">
+<text x="24.00" y="35.00" text-anchor="start" font-size="23" font-weight="700">代表性模擬物流網｜SYNTHETIC · 範疇結構</text>
+<text x="24.00" y="62.00" text-anchor="start" font-size="15" font-weight="400">REP-TW-25　2025　BASELINE 已核算來源</text>
+<text x="85.00" y="91.00" text-anchor="start" font-size="13" font-weight="400">tCO₂e</text>
+<path d="M85 340.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="344.00" text-anchor="end" font-size="12" font-weight="400">0</text>
+<path d="M85 280.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="284.50" text-anchor="end" font-size="12" font-weight="400">1,108</text>
+<path d="M85 221.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="225.00" text-anchor="end" font-size="12" font-weight="400">2,216</text>
+<path d="M85 161.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="165.50" text-anchor="end" font-size="12" font-weight="400">3,324</text>
+<path d="M85 102.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="106.00" text-anchor="end" font-size="12" font-weight="400">4,431</text>
+<rect x="138.90" y="127.50" width="148.87" height="212.50" fill="#287775"/>
+<text x="213.33" y="364.00" text-anchor="middle" font-size="12" font-weight="400">Scope 1</text>
+<text x="213.33" y="120.50" text-anchor="middle" font-size="12" font-weight="400">3,956.68</text>
+<rect x="395.57" y="324.60" width="148.87" height="15.40" fill="#287775"/>
+<text x="470.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">Scope 2</text>
+<text x="470.00" y="317.60" text-anchor="middle" font-size="12" font-weight="400">286.75</text>
+<rect x="652.23" y="284.04" width="148.87" height="55.96" fill="#287775"/>
+<text x="726.67" y="364.00" text-anchor="middle" font-size="12" font-weight="400">Scope 3</text>
+<text x="726.67" y="277.04" text-anchor="middle" font-size="12" font-weight="400">1,041.94</text>
+</g></svg>

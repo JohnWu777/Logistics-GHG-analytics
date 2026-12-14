@@ -1,0 +1,14 @@
+dimension,official,study,status
+功能單位,每公斤公里,實載噸公里，可單位換算,COMPARABLE
+年度,核准 2026，盤查期間未知,2025,NOT COMPARABLE
+服務品項,常溫貨運,限縮自營常溫公路,PARTIALLY COMPARABLE
+距離口徑,未揭露,實際分段,NOT COMPARABLE
+零擔／整車,組合未揭露,共載；契約類別未知,NOT COMPARABLE
+場站,林口、大雅、新市,六個合成場站,NOT COMPARABLE
+自營與委外,歸屬未知,自營分母,NOT COMPARABLE
+空返,權重未知,同任務 tkm,NOT COMPARABLE
+能源生命週期,有階段占比,已核算燃料與電力上游,PARTIALLY COMPARABLE
+包材及廢棄物,有廢棄階段,待補係數,NOT COMPARABLE
+係數與 GWP,底稿未知,封存係數及 GWP,NOT COMPARABLE
+分配方法,底稿未知,區段及站月分配,NOT COMPARABLE
+資料真實性,核准企業服務,REP 合成；KERRY 無分母,NOT COMPARABLE

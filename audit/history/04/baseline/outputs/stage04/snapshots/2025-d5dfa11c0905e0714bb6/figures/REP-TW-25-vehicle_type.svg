@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#153745">
+<text x="24.00" y="35.00" text-anchor="start" font-size="23" font-weight="700">車型歸屬排放（自營燃燒與柴油上游）</text>
+<text x="24.00" y="62.00" text-anchor="start" font-size="15" font-weight="400">REP-TW-25　2025　模擬案例；車輛依車籍站歸屬</text>
+<text x="85.00" y="91.00" text-anchor="start" font-size="13" font-weight="400">tCO₂e</text>
+<path d="M85 340.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="344.00" text-anchor="end" font-size="12" font-weight="400">0</text>
+<path d="M85 280.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="284.50" text-anchor="end" font-size="12" font-weight="400">807</text>
+<path d="M85 221.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="225.00" text-anchor="end" font-size="12" font-weight="400">1,614</text>
+<path d="M85 161.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="165.50" text-anchor="end" font-size="12" font-weight="400">2,421</text>
+<path d="M85 102.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="106.00" text-anchor="end" font-size="12" font-weight="400">3,228</text>
+<rect x="138.90" y="321.40" width="148.87" height="18.60" fill="#287775"/>
+<text x="213.33" y="364.00" text-anchor="middle" font-size="12" font-weight="400">heavy</text>
+<text x="213.33" y="314.40" text-anchor="middle" font-size="12" font-weight="400">252.23</text>
+<rect x="395.57" y="254.26" width="148.87" height="85.74" fill="#287775"/>
+<text x="470.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">light</text>
+<text x="470.00" y="247.26" text-anchor="middle" font-size="12" font-weight="400">1,162.97</text>
+<rect x="652.23" y="127.50" width="148.87" height="212.50" fill="#287775"/>
+<text x="726.67" y="364.00" text-anchor="middle" font-size="12" font-weight="400">medium</text>
+<text x="726.67" y="120.50" text-anchor="middle" font-size="12" font-weight="400">2,882.22</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#153745">
+<text x="24.00" y="35.00" text-anchor="start" font-size="23" font-weight="700">同一批柴油的 CO₂ 計量</text>
+<text x="24.00" y="62.00" text-anchor="start" font-size="15" font-weight="400">REP-TW-25　2025　道路、固定及非道路柴油</text>
+<text x="85.00" y="91.00" text-anchor="start" font-size="13" font-weight="400">t CO₂</text>
+<path d="M85 340.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="344.00" text-anchor="end" font-size="12" font-weight="400">0</text>
+<path d="M85 280.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="284.50" text-anchor="end" font-size="12" font-weight="400">1,079</text>
+<path d="M85 221.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="225.00" text-anchor="end" font-size="12" font-weight="400">2,158</text>
+<path d="M85 161.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="165.50" text-anchor="end" font-size="12" font-weight="400">3,237</text>
+<path d="M85 102.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="106.00" text-anchor="end" font-size="12" font-weight="400">4,316</text>
+<rect x="165.85" y="127.50" width="223.30" height="212.50" fill="#287775"/>
+<text x="277.50" y="364.00" text-anchor="middle" font-size="12" font-weight="400">排放係數法</text>
+<text x="277.50" y="120.50" text-anchor="middle" font-size="12" font-weight="400">3,853.69</text>
+<rect x="550.85" y="129.92" width="223.30" height="210.08" fill="#287775"/>
+<text x="662.50" y="364.00" text-anchor="middle" font-size="12" font-weight="400">碳質量平衡法</text>
+<text x="662.50" y="122.92" text-anchor="middle" font-size="12" font-weight="400">3,809.90</text>
+</g></svg>

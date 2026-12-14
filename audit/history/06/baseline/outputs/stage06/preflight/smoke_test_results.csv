@@ -1,0 +1,22 @@
+method,status,wall_seconds,cpu_seconds,process_peak_rss_mib,evidence
+"Pandas, DuckDB and Parquet I/O",PASS,0.22753,0.076449,129.05,"96 rows, 2 columns; Pandas/PyArrow and DuckDB write/read round-trip"
+StandardScaler,PASS,0.003177,0.002277,224.06,"shape=(72, 4); column means=0, standard deviations=1"
+PCA,PASS,0.000575,0.000443,224.11,"shape=(72, 2); explained variance sum=0.612238"
+K-means,PASS,0.004191,0.002025,224.41,3 clusters; inertia=155.672506
+Multiple Linear Regression,PASS,0.001112,0.000561,224.47,24 finite predictions; sample mean=0.068497
+Ridge Regression,PASS,0.000575,0.000549,224.52,24 finite predictions; sample mean=0.062247
+Random Forest Regression,PASS,0.006435,0.00599,224.62,24 finite predictions; sample mean=0.230881
+XGBoost Regression,PASS,0.039895,0.022361,229.36,24 finite predictions; sample mean=-0.012369
+Quantile Regression,PASS,0.009215,0.004975,230.84,24 finite predictions; sample mean=0.086942
+Isolation Forest,PASS,0.007633,0.007379,230.92,96 finite anomaly scores
+Residual Analysis,PASS,2.2e-05,2.1e-05,230.92,mean=-0.006817; RMSE=0.212691
+ROC-AUC,PASS,0.00135,0.000985,230.98,AUC=1.000000; API check on fixed-seed synthetic data
+Precision-Recall Curve,PASS,0.00028,0.000279,230.98,"94 points, 93 finite thresholds"
+Permutation Importance,PASS,0.007475,0.007474,231.02,4 features by 3 repeats; all scores finite
+Partial Dependence Plot,PASS,0.005734,0.00552,231.11,12 finite grid values and marginal predictions
+Matplotlib Chart Output,PASS,0.066346,0.055884,234.77,smoke_pdp.png; 19474 bytes
+Joblib Round-trip,PASS,0.003436,0.003294,234.88,29425 bytes; 24 predictions exactly identical
+Pytest,PASS,1.063215,0.004842,234.91,1 passed in 0.76s; child peak RSS 169.20 MiB; CPU 1.0112s
+SciPy,PASS,0.000461,0.000458,234.91,2 × 2 linear system solved
+Plotly,PASS,0.02865,0.021096,248.97,one trace serialized to JSON
+Threadpoolctl,PASS,0.000593,0.000592,248.97,openmp=1

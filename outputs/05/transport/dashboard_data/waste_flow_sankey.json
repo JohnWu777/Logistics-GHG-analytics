@@ -1,0 +1,62 @@
+{
+  "version": "T03-2025-v1",
+  "case_id": "REP-TW-25",
+  "unit": "kg",
+  "links": [
+    {
+      "source": "filter",
+      "target": "specialist",
+      "value": 181.80000000000004
+    },
+    {
+      "source": "general",
+      "target": "incinerate",
+      "value": 87713.99775599998
+    },
+    {
+      "source": "inert",
+      "target": "landfill",
+      "value": 6265.285554
+    },
+    {
+      "source": "paper",
+      "target": "recycle",
+      "value": 62652.85554
+    },
+    {
+      "source": "plastic",
+      "target": "incinerate",
+      "value": 16707.428143999998
+    },
+    {
+      "source": "plastic",
+      "target": "recycle",
+      "value": 25061.142216
+    },
+    {
+      "source": "retired_pallet",
+      "target": "reuse",
+      "value": 8225.0
+    },
+    {
+      "source": "used_engine_oil",
+      "target": "recycle",
+      "value": 3451.4937000000014
+    },
+    {
+      "source": "used_hydraulic_oil",
+      "target": "recycle",
+      "value": 557.28
+    },
+    {
+      "source": "used_tyre",
+      "target": "recycle",
+      "value": 12570.0
+    },
+    {
+      "source": "wood",
+      "target": "reuse",
+      "value": 10442.142590000003
+    }
+  ]
+}

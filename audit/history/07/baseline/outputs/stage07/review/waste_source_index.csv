@@ -1,0 +1,6 @@
+﻿source_id,url,applicability
+MOENV-CFPDB,https://cfp.moenv.gov.tw/CFP/WebPage/Index.aspx,同材質、同處理技術、地理與年份；各廠因子及盤查邊界需獨立核對
+MOENV-FAC_S_03,https://data.moenv.gov.tw/dataset/detail/FAC_S_03,焚化廠分年處理、發電、售電、灰渣；可核技術，缺案例處理商對應及排放分子
+MOENV-STAT_P_128,https://data.moenv.gov.tw/dataset/detail/STAT_P_128,全國各流向總量可做外部參照，欠兩案例個別廢物組成與目的地
+GHGP-CAT5,https://ghgprotocol.org/sites/default/files/standards/Scope3_Calculation_Guidance_0.pdf#page=72,第三方處理按物料與處理方法核算；處理商直接與購電排放，運輸另明列；回收替代效益獨立
+MOENV-PCR-CIRC,https://cfp.moenv.gov.tw/Carbon/WebPage/PCR_FileDownload.ashx?fid=52b69d1f-d6d4-43a3-b707-f9229c13c464&sid=f#page=9,循環包材服務 PCR，支援核對回收運輸、清洗、原料投入與處理；公路貨運適用 PCR 仍優先

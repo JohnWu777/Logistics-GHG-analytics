@@ -1,0 +1,17 @@
+{
+  "pytest": {
+    "tests": 98,
+    "PASS": 98,
+    "CONDITIONAL": 0,
+    "FAIL": 0
+  },
+  "stage04_readonly_checks": 33,
+  "historical_files": 476,
+  "replay_checks": 7,
+  "stage06_acceptance": "PASS",
+  "gate_a": "CONDITIONAL",
+  "gate_b": "CONDITIONAL",
+  "gate_c": "CONDITIONAL",
+  "gate_d_analysis_evidence": "PASS",
+  "gate_d_full": "CONDITIONAL"
+}

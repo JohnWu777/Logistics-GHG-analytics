@@ -1,0 +1,26 @@
+{
+  "versions": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "manifest_files": {
+    "03": 364,
+    "04": 44,
+    "05": 68
+  },
+  "file_count": 476,
+  "current_sha256": {
+    "03": "a94490335dedb713fe21b791fe8440c107fc54298c9a754247198075c048a31a",
+    "04": "77067d963f5ab0ceea6a78166bcc48bbd75d8f846ad716d9ad62d2668b2af452",
+    "05": "a1350c7646c9f71ac17f507fcb1098c3762c86e986e3ed653642d3ca08d15991"
+  },
+  "manifest_sha256": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+    "05": "447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795"
+  },
+  "stage05_read_only_verifier": "2025-c4241a1e1a20a333b9a8 release and 408 historical files PASS",
+  "stage05_pinned_contract": "c7e6bb24efa08551843708ce9c9f2f55e6ff778650486f3966655538b6410c79",
+  "status": "PASS"
+}

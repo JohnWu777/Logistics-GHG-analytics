@@ -1,0 +1,76 @@
+{
+  "phase": "06D",
+  "status": "PASS",
+  "inputs": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "input_current_sha256": {
+    "03": "a94490335dedb713fe21b791fe8440c107fc54298c9a754247198075c048a31a",
+    "04": "77067d963f5ab0ceea6a78166bcc48bbd75d8f846ad716d9ad62d2668b2af452",
+    "05": "a1350c7646c9f71ac17f507fcb1098c3762c86e986e3ed653642d3ca08d15991"
+  },
+  "input_manifest_sha256": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+    "05": "447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795"
+  },
+  "program_sha256": {
+    "src/analytics/common.py": "f0a579b56cc18bac92d6f9cc8e734245b67d57b84a8ac341c2483023648f9702",
+    "src/analytics/dataset_builder.py": "1cfaebd959c97e8bd12b739268ae9234accf377a4d8bdb997797a5211cd0a119",
+    "src/analytics/pca_clustering.py": "7efb7ab680640070d2e13069cd9d26afe1515175525b866c521cdd966b009791",
+    "src/analytics/visualization.py": "1eb8b2dfc3978bac807683e497252f4c463931d511c003f6cc94dba63551b361"
+  },
+  "previous_checkpoint_sha256": "717a18d9796902919900c1af31a943867146ecf88e3cac9d1de977baecfd1877",
+  "environment": {
+    "python_version": "3.12.16",
+    "packages": {
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "duckdb": "2.0.1",
+      "fonttools": "4.69.1",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.31.0",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "plotly": "7.2.0",
+      "pluggy": "1.7.0",
+      "pyarrow": "26.0.1",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "xgboost": "3.4.1"
+    },
+    "libomp_sha256": "7fe04d06d824817d39e4c99ec44e837fd6b5f0f75f2cc3e77a384c298f3f1709",
+    "seed": 20261209
+  },
+  "output_files": {
+    "cluster_decarbonization_candidates.csv": "a406f73cca0aa94700bcf17e83a26dde6bc330c5f7a87a9ae0eb933d8487bac0",
+    "cluster_profiles.csv": "32ffa723c6cc390c92c02e4c4d8ace1e1f294c39165e4e8f31c2cd57078118e4",
+    "clustering_evaluation.csv": "2de77dbd879bd103959dde1c3ad6d1fa2522aeadb71fe15dbcdcf900853fd923",
+    "clustering_feature_checks.csv": "0d382ad0451be3e5b6bccaacea435fd92849a974bd5a353ac7efd32d8e2e3dff",
+    "clustering_stability.csv": "c8eac924d59507ec75fa9de7cbe3808d18df81c9ab517876242f2ec764817348",
+    "clustering_summary.json": "5cdf35ff5166447e1303816644c5dcb38bfe30c9dccd52ad2cdd26b151bc14f4",
+    "figures/kmeans_evaluation.png": "33cb15a14ab88ca5f0210fdfaf1846ef04a8694fb5afcdc0d4868000ee86a263",
+    "figures/pca_biplot.png": "71beeeb67556bde6a6269e4e6e0f06568e27cb5ecf933435638240ab75670788",
+    "figures/pca_scree.png": "6c527b133e67e4c5da6f560016036500a712bf79f3a66fad2c85987080960ab7",
+    "pca_explained_variance.csv": "5e953ac100953935e856731a9bd725ebe49cd832e401f4fdae1a59f2e8e4c1dd",
+    "pca_loadings.csv": "9baf8b16d5dc3b1861bbf03ecec1163013d0386b8aa174b66a261111e1f99c19",
+    "resource_usage.json": "9530305951192052727f774c89bf92609411ad5c2a810adb6047ca240536e631",
+    "vehicle_cluster_assignments.csv": "78a777a664c15efb06adaf19439d5f29ad6abc3fa197ec176c72b1655094897c"
+  },
+  "datasets": {},
+  "completed_files": 13
+}

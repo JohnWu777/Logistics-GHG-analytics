@@ -1,0 +1,9 @@
+method,k,precision_at_k,hits
+isolation_forest,25,0.32,8
+isolation_forest,50,0.26,13
+isolation_forest,100,0.19,19
+isolation_forest,200,0.175,35
+residual_mad,25,0.64,16
+residual_mad,50,0.48,24
+residual_mad,100,0.29,29
+residual_mad,200,0.185,37

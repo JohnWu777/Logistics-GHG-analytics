@@ -1,0 +1,6 @@
+{
+  "evidence": "outputs/stage03/snapshots/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+  "processed": "data/processed/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+  "snapshot_sha256": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+  "synthetic": "data/synthetic/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc"
+}

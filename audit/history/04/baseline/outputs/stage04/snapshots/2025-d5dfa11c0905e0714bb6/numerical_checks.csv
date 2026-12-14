@@ -1,0 +1,6 @@
+﻿test,expected,actual,absolute_tolerance,status
+road_fuel,1264853.63443,1264853.63443,1e-05,PASS
+stationary_fuel,870.793428,870.793428,1e-05,PASS
+offroad_fuel,172623.4242,172623.4242,1e-05,PASS
+electricity_total,615348.353122,615348.353122,1e-05,PASS
+Q05 balance kg vs withheld truth,2.066403,2.066403,1e-07,PASS

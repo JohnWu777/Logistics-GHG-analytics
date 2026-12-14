@@ -1,0 +1,104 @@
+case_id,emission_source,dimension,score,reason,basis
+KERRY-TW-25,diesel,technology,3,燃料用途、電價或背景技術代理,Stage 04 既有維度
+KERRY-TW-25,diesel,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+KERRY-TW-25,diesel,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,diesel,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,diesel,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+KERRY-TW-25,diesel_wtt,technology,2,燃料用途、電價或背景技術代理,Stage 04 既有維度
+KERRY-TW-25,diesel_wtt,year,2,上游背景 2022，活動 2025,Stage 04 既有維度
+KERRY-TW-25,diesel_wtt,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,diesel_wtt,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,diesel_wtt,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+KERRY-TW-25,electricity,technology,3,燃料用途、電價或背景技術代理,Stage 04 既有維度
+KERRY-TW-25,electricity,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+KERRY-TW-25,electricity,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,electricity,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,electricity,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+KERRY-TW-25,gasoline,technology,3,燃料用途、電價或背景技術代理,Stage 04 既有維度
+KERRY-TW-25,gasoline,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+KERRY-TW-25,gasoline,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,gasoline,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,gasoline,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+KERRY-TW-25,gasoline_wtt,technology,2,燃料用途、電價或背景技術代理,Stage 04 既有維度
+KERRY-TW-25,gasoline_wtt,year,2,上游背景 2022，活動 2025,Stage 04 既有維度
+KERRY-TW-25,gasoline_wtt,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,gasoline_wtt,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,gasoline_wtt,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+KERRY-TW-25,natural_gas,technology,1,盤存物種或明示零值,Stage 04 既有維度
+KERRY-TW-25,natural_gas,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+KERRY-TW-25,natural_gas,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,natural_gas,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,natural_gas,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+KERRY-TW-25,purchased_electricity_wtt,technology,2,燃料用途、電價或背景技術代理,Stage 04 既有維度
+KERRY-TW-25,purchased_electricity_wtt,year,2,上游背景 2022，活動 2025,Stage 04 既有維度
+KERRY-TW-25,purchased_electricity_wtt,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,purchased_electricity_wtt,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,purchased_electricity_wtt,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+REP-TW-25,diesel_wtt,technology,2,燃料用途、電價或背景技術代理,Stage 04 既有維度
+REP-TW-25,diesel_wtt,year,2,上游背景 2022，活動 2025,Stage 04 既有維度
+REP-TW-25,diesel_wtt,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,diesel_wtt,completeness,1,限本模擬活動池，全月有逐筆來源,Stage 04 既有維度
+REP-TW-25,diesel_wtt,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,electricity,technology,3,燃料用途、電價或背景技術代理,Stage 04 既有維度
+REP-TW-25,electricity,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+REP-TW-25,electricity,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,electricity,completeness,1,限本模擬活動池，全月有逐筆來源,Stage 04 既有維度
+REP-TW-25,electricity,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,offroad,technology,2,燃料用途、電價或背景技術代理,Stage 04 既有維度
+REP-TW-25,offroad,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+REP-TW-25,offroad,geography,2,全球非道路預設,Stage 04 既有維度
+REP-TW-25,offroad,completeness,1,限本模擬活動池，全月有逐筆來源,Stage 04 既有維度
+REP-TW-25,offroad,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,purchased_electricity_wtt,technology,2,燃料用途、電價或背景技術代理,Stage 04 既有維度
+REP-TW-25,purchased_electricity_wtt,year,2,上游背景 2022，活動 2025,Stage 04 既有維度
+REP-TW-25,purchased_electricity_wtt,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,purchased_electricity_wtt,completeness,1,限本模擬活動池，全月有逐筆來源,Stage 04 既有維度
+REP-TW-25,purchased_electricity_wtt,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,refrigerant,technology,1,盤存物種或明示零值,Stage 04 既有維度
+REP-TW-25,refrigerant,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+REP-TW-25,refrigerant,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,refrigerant,completeness,1,限本模擬活動池，全月有逐筆來源,Stage 04 既有維度
+REP-TW-25,refrigerant,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,road,technology,2,燃料用途、電價或背景技術代理,Stage 04 既有維度
+REP-TW-25,road,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+REP-TW-25,road,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,road,completeness,1,限本模擬活動池，全月有逐筆來源,Stage 04 既有維度
+REP-TW-25,road,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,stationary,technology,2,燃料用途、電價或背景技術代理,Stage 04 既有維度
+REP-TW-25,stationary,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+REP-TW-25,stationary,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,stationary,completeness,1,限本模擬活動池，全月有逐筆來源,Stage 04 既有維度
+REP-TW-25,stationary,source,3,虛構台帳與設計參數,Stage 04 既有維度
+KERRY-TW-25,waste_incinerated,technology,3,欠設備／材料配對,Stage 04 既有維度
+KERRY-TW-25,waste_incinerated,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+KERRY-TW-25,waste_incinerated,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,waste_incinerated,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,waste_incinerated,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+KERRY-TW-25,waste_landfilled,technology,3,欠設備／材料配對,Stage 04 既有維度
+KERRY-TW-25,waste_landfilled,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+KERRY-TW-25,waste_landfilled,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+KERRY-TW-25,waste_landfilled,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+KERRY-TW-25,waste_landfilled,source,2,企業年度公開披露，欠底層憑證,Stage 04 既有維度
+REP-TW-25,contracted_road,technology,3,欠設備／材料配對,Stage 04 既有維度
+REP-TW-25,contracted_road,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+REP-TW-25,contracted_road,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,contracted_road,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+REP-TW-25,contracted_road,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,incineration_unspecified_facility,technology,3,欠設備／材料配對,Stage 04 既有維度
+REP-TW-25,incineration_unspecified_facility,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+REP-TW-25,incineration_unspecified_facility,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,incineration_unspecified_facility,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+REP-TW-25,incineration_unspecified_facility,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,packaging,technology,3,欠設備／材料配對,Stage 04 既有維度
+REP-TW-25,packaging,year,1,2025 活動；技術預設另見係數版本,Stage 04 既有維度
+REP-TW-25,packaging,geography,1,臺灣營運或設計邊界,Stage 04 既有維度
+REP-TW-25,packaging,completeness,3,缺匹配係數／受控母體,Stage 04 既有維度
+REP-TW-25,packaging,source,3,虛構台帳與設計參數,Stage 04 既有維度
+REP-TW-25,服務分配,activity_class,,封存合成實載及裝卸鍵可驗；場站處理量代理、充電鍵及委外能耗缺失,Stage 05 定性揭露
+REP-TW-25,服務分配,completeness,,封存合成實載及裝卸鍵可驗；場站處理量代理、充電鍵及委外能耗缺失,Stage 05 定性揭露
+REP-TW-25,服務分配,allocation,,封存合成實載及裝卸鍵可驗；場站處理量代理、充電鍵及委外能耗缺失,Stage 05 定性揭露
+REP-TW-25,服務分配,factor_match,,封存合成實載及裝卸鍵可驗；場站處理量代理、充電鍵及委外能耗缺失,Stage 05 定性揭露
+KERRY-TW-25,服務分配,activity_class,,企業年度公開量；缺同服務逐票及逐站分配,Stage 05 定性揭露
+KERRY-TW-25,服務分配,completeness,,企業年度公開量；缺同服務逐票及逐站分配,Stage 05 定性揭露
+KERRY-TW-25,服務分配,allocation,,企業年度公開量；缺同服務逐票及逐站分配,Stage 05 定性揭露
+KERRY-TW-25,服務分配,factor_match,,企業年度公開量；缺同服務逐票及逐站分配,Stage 05 定性揭露

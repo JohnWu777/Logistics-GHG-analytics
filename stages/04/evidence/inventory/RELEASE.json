@@ -1,0 +1,9 @@
+{
+  "version": "2025-v1",
+  "task": "02",
+  "base": "f0d9822fc8759da1e7398337b4d701b25e3caf3a",
+  "manifest": "releases/task02/2025-v1/TASK02_RELEASE_MANIFEST.csv",
+  "data_manifest_sha256": "f1b98a8cd8051bcb02fb519fa9480e2bde883e119f97d2eda62281a72af60664",
+  "validation": "releases/task02/2025-v1/TASK02_VALIDATION_REPORT.md",
+  "status": "CONDITIONAL"
+}

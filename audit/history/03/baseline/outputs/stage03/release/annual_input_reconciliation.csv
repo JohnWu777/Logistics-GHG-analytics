@@ -1,0 +1,7 @@
+observation_id,metric,quantity,unit,value_status,source_id,locator
+O003,diesel,14161910.0,L,OBSERVED,K25,40
+O006,gasoline,42905.0,L,OBSERVED,K25,40
+O009,electricity,45558823.0,kWh,OBSERVED,K25,40
+O068,waste_incinerated,1430.04,t,OBSERVED,K25,42
+O069,waste_landfilled,28.41,t,OBSERVED,K25,42
+O076,natural_gas,0.0,m3,ACTUAL_ZERO,K25,40

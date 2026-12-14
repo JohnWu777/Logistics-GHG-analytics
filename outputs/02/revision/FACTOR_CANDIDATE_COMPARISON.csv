@@ -1,0 +1,189 @@
+row_id,name,value,unit,kgCO2e_per_unit,normalized_denominator,issue_year,geo,boundary,grade,factor_id,decision_reason,case
+HIST-CFP row 3,聚丙烯(PP),2.01,公斤(kg),2.01,kg,2013,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 5,低密度聚乙烯(LDPE),1.9,公斤(kg),1.9,kg,2013,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 45,台灣自來水(2011),0.167,立方公尺(m3),0.167,m3,2013,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 55,牛皮紙,1.08,公斤(kg),1.08,kg,2013,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 57,電力碳足跡(2011),0.698,度(kwh),0.698,kWh,2013,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 58,電力排放係數(2011),0.536,度(kwh),0.536,kWh,2013,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 78,電力碳足跡(2012),0.69,度(kwh),0.69,kWh,2014,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 79,臺北自來水(2013),0.17,立方公尺(m3),0.17,m3,2014,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 110,"柴油(未燃燒,2012)",0.74,公升(L),0.74,L,2014,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 113,"車用汽油(未燃燒,2012)",0.65,公升(L),0.65,L,2014,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 119,廢棄物掩埋清理服務(南部科學工業園區-台南園區),7.07,公噸(mt),0.00707,kg,2014,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 120,廢棄物焚化清理服務(南部科學工業園區-台南園區),737.14,公噸(mt),0.73714,kg,2014,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 131,自用大貨車(柴油),0.2235,延噸公里(tkm),0.2235,延噸公里(tkm),2014,TW,類別4、9,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 136,營業大貨車(柴油),0.235,延噸公里(tkm),0.235,延噸公里(tkm),2014,TW,類別4、9,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 151,廢水處理排放服務(南部科學工業園區管理局-高雄園區),0.61,公噸(mt),0.00061,kg,2014,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 152,廢水處理排放服務(南部科學工業園區管理局-台南園區),0.77,公噸(mt),0.00077,kg,2014,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 157,電力碳足跡(2013),0.66,度(kwh),0.66,kWh,2015,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 159,"柴油(未燃燒,2013)",0.76,公升(L),0.76,L,2015,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 162,"車用汽油(未燃燒,2013)",0.69,公升(L),0.69,L,2015,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 173,高密度聚乙烯(HDPE),2.25,公斤(kg),2.25,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 174,發泡聚苯乙烯,1.96,公斤(kg),1.96,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 193,再生料-廢輪胎-橡膠片,0.06,公斤(kg),0.06,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 194,再生料-廢輪胎-橡膠粉,0.13,公斤(kg),0.13,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 201,再生料-廢照明光源-廢塑膠,0.33,公斤(kg),0.33,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 204,再生料-廢容器-PE廢塑膠片,0.2,公斤(kg),0.2,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 205,再生料-廢容器-PET廢塑膠片,0.35,公斤(kg),0.35,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 206,再生料-廢容器-PP廢塑膠片,0.32,公斤(kg),0.32,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 207,再生料-廢容器-PVC廢塑膠片,0.22,公斤(kg),0.22,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 208,再生料-廢容器-未發泡PS廢塑膠片,0.2,公斤(kg),0.2,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 211,再生料-廢塑膠容器-發泡PS廢塑膠粒,0.53,公斤(kg),0.53,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 214,再生料-廢容器-PE廢塑膠片(含容器廢棄階段),0.22,公斤(kg),0.22,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 215,再生料-廢容器-PET廢塑膠片(含容器廢棄階段),0.39,公斤(kg),0.39,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 216,再生料-廢容器-PP廢塑膠片(含容器廢棄階段),0.35,公斤(kg),0.35,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 217,再生料-廢容器-PVC廢塑膠片(含容器廢棄階段),0.24,公斤(kg),0.24,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 218,再生料-廢容器-未發泡PS廢塑膠片(含容器廢棄階段),0.22,公斤(kg),0.22,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 221,再生料-廢塑膠容器-發泡PS廢塑膠粒(含容器廢棄階段),0.66,公斤(kg),0.66,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 227,瓦楞芯紙(原紙),0.72,公斤(kg),0.72,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 304,再生料-廢電子電器暨廢資訊物品-廢塑膠,0.13,公斤(kg),0.13,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 311,再生料-廢電子電器暨廢資訊物品-廢潤滑油,0.1,公斤(kg),0.1,kg,2015,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 327,線性低密度聚乙烯(LLDPE),2.01,公斤(kg),2.01,kg,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 331,聚丙烯腈棉,4.76,公斤(kg),4.76,kg,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 336,電力碳足跡(2014),0.65,度(kwh),0.65,kWh,2016,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 338,"柴油(未燃燒,2014)",0.75,公升(L),0.75,L,2016,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 341,"車用汽油(未燃燒,2014)",0.67,公升(L),0.67,L,2016,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 361,污泥掩埋處理服務,0.3,公斤(kg),0.3,kg,2016,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 380,筆記型電腦包裝紙箱(三層一浪),0.53,個,0.53,個,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 381,筆記型電腦包裝紙箱(三層一浪),0.00205,公克(g),2.05,kg,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 416,OPP膠帶,0.385,平方公尺(m2),0.385,m2,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 417,OPP膠帶,0.648,卷,0.648,卷,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 418,PVC膠帶,1.62,平方公尺(m2),1.62,m2,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 419,PVC膠帶,0.935,卷,0.935,卷,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 428,"經典台灣啤酒(330 ml,紙箱24罐裝)",0.21,罐,0.21,罐,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 429,"經典台灣啤酒(330 ml,紙箱24罐裝)",5.14,箱,5.14,箱,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 430,"經典台灣啤酒(500 ml,紙箱24罐裝)",0.32,罐,0.32,罐,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 431,"經典台灣啤酒(500 ml,紙箱24罐裝)",7.64,箱,7.64,箱,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 435,"金牌台灣啤酒(330 ml,紙箱24罐裝)",0.22,罐,0.22,罐,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 436,"金牌台灣啤酒(330 ml,紙箱24罐裝)",5.3,箱,5.3,箱,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 437,"金牌台灣啤酒(500 ml,紙箱24罐裝)",0.33,罐,0.33,罐,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 438,"金牌台灣啤酒(500 ml ,紙箱24罐裝)",7.88,箱,7.88,箱,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 439,"金牌台灣啤酒(600 ml,紙箱12瓶裝)",0.4,瓶,0.4,瓶,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 440,"金牌台灣啤酒(600 ml,紙箱12瓶裝)",9.48,箱,9.48,箱,2016,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 472,電力碳足跡(2015),0.654,度(kwh),0.654,kWh,2017,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 474,"柴油(未燃燒,2015)",0.752,公升(L),0.752,L,2017,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 481,"車用汽油(未燃燒,2015)",0.671,公升(L),0.671,L,2017,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 516,聚乙烯醇,3.67,公斤(kg),3.67,kg,2017,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 529,未漂白牛皮紙袋和麻袋用紙,1.24,公斤(kg),1.24,kg,2017,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 552,"反應性黑色紡織染料(適用於浸染、連續染色&冷壓染色,紙箱包裝)",14.5,公斤(kg),14.5,kg,2017,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 553,"反應性黑色紡織染料(適用於印花染色,紙箱包裝)",12.9,公斤(kg),12.9,kg,2017,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 554,再生料-廢輪胎-再生碳黑,518,公噸(mt),0.518,kg,2017,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 555,再生料-廢輪胎-再生裂解油(未燃燒),310,公秉(kl),310,公秉(kl),2017,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 575,AB楞紙箱(3層2浪),1.19,平方公尺(m2),1.19,m2,2017,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 577,紙棧板,1.23,公斤(kg),1.23,kg,2017,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 586,廢棄物焚化處理服務(臺南市永康垃圾資源回收(焚化)廠),327,公噸(mt),0.327,kg,2017,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 587,廢棄物焚化處理服務(臺南市城西垃圾焚化廠),333,公噸(mt),0.333,kg,2017,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 673,廢(污)水處理服務(羅東地區水資源回收中心),0.3,立方公尺(m3),0.3,m3,2017,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 683,電力碳足跡(2016),0.66,度(kwh),0.66,kWh,2018,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 684,"柴油(未燃燒,2016)",0.735,公升(L),0.735,L,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 694,"車用汽油(未燃燒,2016)",0.656,公升(L),0.656,L,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 741,廢(污)水處理服務(中部科學工業園區台中園區污水處理廠),0.45,立方公尺(m3),0.45,m3,2018,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 742,廢(污)水處理服務(高雄市楠梓污水處理廠),0.4,立方公尺(m3),0.4,m3,2018,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 743,廢(污)水處理服務(中部科學工業園區管理局-虎尾園區),1.7,立方公尺(m3),1.7,m3,2018,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 759,廢(污)水處理服務(臺南市政府水利局柳營區水資源回收中心),0.5,立方公尺(m3),0.5,m3,2018,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 785,"柴油(未燃燒,韓國,2000)",0.0682,公斤(kg),0.0682,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 786,"煤(未燃燒,韓國,1999)",0.48,公斤(kg),0.48,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 787,"重質燃料油(未燃燒,韓國,1998)",0.325,公斤(kg),0.325,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 788,"汽油(未燃燒,韓國,2000)",0.0832,公斤(kg),0.0832,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 789,"液化天然氣(未燃燒,韓國,2006)",0.595,公斤(kg),0.595,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 790,"液化石油氣(未燃燒,韓國,2006)",0.394,公斤(kg),0.394,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 791,"液化石油氣(未燃燒,泰國,2008)",0.412,公斤(kg),0.412,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 792,"汽油(未燃燒,泰國,2005)",0.706,公斤(kg),0.706,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 793,"燃料油(未燃燒,泰國,2005)",0.305,公斤(kg),0.305,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 794,"柴油(未燃燒,泰國,2005)",0.328,公斤(kg),0.328,kg,2018,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 795,廢棄物焚化處理服務(苗栗縣垃圾焚化廠),340,公噸(mt),0.34,kg,2018,TW,類別5、10、12,L2,F30,見係數決策,REP screening / KERRY requires match
+HIST-CFP row 796,電力碳足跡(2017),0.694,度(kwh),0.694,kWh,2019,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 798,"車用汽油(未燃燒,2017)",0.658,公升(L),0.658,L,2019,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 799,"柴油(未燃燒,2017)",0.735,公升(L),0.735,L,2019,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 854,"潤滑油(未燃燒,2017)",1.05,公斤(kg),1.05,kg,2019,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 855,臺灣自來水(2017),0.299,立方公尺(m3),0.299,m3,2019,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 889,電力碳足跡(2018),0.642,度(kwh),0.642,kWh,2020,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 890,電力間接碳足跡(2018),0.109,度(kwh),0.109,kWh,2020,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 892,"燃料油未燃燒(蒸餘油/重油未燃燒,2018)",0.822,公升(L),0.822,L,2020,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 893,"柴油(未燃燒,2018)",0.724,公升(L),0.724,L,2020,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 899,"車用汽油(未燃燒,2018)",0.65,公升(L),0.65,L,2020,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 903,"天然氣(未燃燒,2018)",0.469,立方公尺(m3),0.469,m3,2020,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 905,"液化石油氣(未燃燒,2018)",0.491,公升(L),0.491,L,2020,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 907,"煤油(未燃燒,2018)",0.403,公升(L),0.403,L,2020,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 908,"潤滑油(未燃燒,2018)",1.02,公斤(kg),1.02,kg,2020,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 909,線性低密度聚乙烯(LLDPE),2.02,公斤(kg),2.02,kg,2020,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 915,發泡聚苯乙烯,2.31,公斤(kg),2.31,kg,2020,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 916,聚丙烯腈棉,4.36,公斤(kg),4.36,kg,2020,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 921,廢棄物焚化處理服務(岡山垃圾焚化廠),360,公噸(mt),0.36,kg,2020,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 952,廢(污)水處理服務(羅東地區水資源回收中心),0.34,立方公尺(m3),0.34,m3,2020,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 953,廢(污)水處理服務(科技部新竹科學工業園區管理局竹南園區污水處理廠),0.553,立方公尺(m3),0.553,m3,2020,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 954,廢(污)水處理服務(科技部南部科學園區高雄園區污水處理廠),0.3,立方公尺(m3),0.3,m3,2020,TW,類別5、10、12,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP row 959,OPP膠帶(0.04mm*48mm*35M),0.52,卷,0.52,卷,2020,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 960,PVC膠帶(0.17mm*48mm*12M),0.78,卷,0.78,卷,2020,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 961,OPP膠帶(0.043mm*48mm*80M),0.97,卷,0.97,卷,2020,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 962,PVC膠帶(0.13mm*18mm*16M),0.28,卷,0.28,卷,2020,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 968,電力碳足跡(2019),0.601,度(kwh),0.601,kWh,2021,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 969,電力間接碳足跡 (2019),0.0923,度(kwh),0.0923,kWh,2021,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 970,"液化石油氣(未燃燒,2019)",0.467,公升(L),0.467,L,2021,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 974,"煤油(未燃燒,2019)",0.413,公升(L),0.413,L,2021,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 976,"燃料油未燃燒(蒸餘油/重油未燃燒,2019)",0.832,公升(L),0.832,L,2021,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 977,"柴油(未燃燒,2019)",0.733,公升(L),0.733,L,2021,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 978,"車用汽油(未燃燒,2019)",0.66,公升(L),0.66,L,2021,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 981,"潤滑油(未燃燒,2019)",1.02,公斤(kg),1.02,kg,2021,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 986,"天然氣(未燃燒,2019)",0.451,立方公尺(m3),0.451,m3,2021,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 992,電力碳足跡(2020),0.59,度(kwh),0.59,kWh,2022,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 993,電力間接碳足跡(2020),0.0882,度(kwh),0.0882,kWh,2022,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 995,"燃料油未燃燒(蒸餘油/重油未燃燒,2020)",0.829,公升(L),0.829,L,2022,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP row 996,"柴油(未燃燒,2020)",0.73,公升(L),0.73,L,2022,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 2,"車用汽油(未燃燒,2020)",0.657,公升(L),0.657,L,2022,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 6,"天然氣(未燃燒,2020)",0.516,立方公尺(m3),0.516,m3,2022,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 8,"液化石油氣(未燃燒,2020)",0.467,公升(L),0.467,L,2022,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 10,"煤油(未燃燒,2020)",0.411,公升(L),0.411,L,2022,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 11,"潤滑油(未燃燒,2020)",1.09,公斤(kg),1.09,kg,2022,TW,類別3,L2,T35,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 59,營業大貨車(柴油),0.131,延噸公里(tkm),0.131,延噸公里(tkm),2022,TW,類別4、9,L2,F29,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 63,臺灣自來水(2020),0.233,立方公尺(m3),0.233,m3,2022,TW,類別3、8、10、11、13,L2,T36,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 64,臺北自來水(2020),0.0948,立方公尺(m3),0.0948,m3,2022,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 65,電力碳足跡(2021),0.606,度(kwh),0.606,kWh,2023,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 66,電力間接碳足跡(2021),0.0973,度(kwh),0.0973,kWh,2023,TW,類別3,L2,F28,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 68,"燃料油未燃燒(蒸餘油/重油未燃燒,2021)",0.764,公升(L),0.764,L,2023,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 69,"柴油(未燃燒,2021)",0.673,公升(L),0.673,L,2023,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 75,"車用汽油(未燃燒,2021)",0.604,公升(L),0.604,L,2023,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 78,"天然氣(未燃燒,2021)",0.519,立方公尺(m3),0.519,m3,2023,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 81,"液化石油氣(未燃燒,2021)",0.453,公升(L),0.453,L,2023,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 83,"煤油(未燃燒,2021)",0.353,公升(L),0.353,L,2023,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 84,"潤滑油(未燃燒,2021)",1.09,公斤(kg),1.09,kg,2023,TW,類別3,L2,T35,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 92,"雙層瓦楞紙箱(AB楞,釘箱)",1.69,平方公尺(m2),1.69,m2,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 93,"雙層瓦楞紙箱(AB楞,貼箱)",1.33,平方公尺(m2),1.33,m2,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 94,"雙層瓦楞紙箱(AB楞,加權平均)",1.46,平方公尺(m2),1.46,m2,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 95,"單層瓦楞紙箱(A楞,釘箱)",1.21,平方公尺(m2),1.21,m2,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 96,"單層瓦楞紙箱(A楞,貼箱)",1.11,平方公尺(m2),1.11,m2,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 97,"單層瓦楞紙箱(B楞,釘箱)",0.895,平方公尺(m2),0.895,m2,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 98,"單層瓦楞紙箱(B楞,貼箱)",1.03,平方公尺(m2),1.03,m2,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 99,單層瓦楞紙箱(加權平均),1.1,平方公尺(m2),1.1,m2,2023,TW,類別1,L2,F31,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 100,瓦楞紙板(AB楞),1.3,公斤(kg),1.3,kg,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 101,瓦楞紙板(A楞),1.06,公斤(kg),1.06,kg,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 102,瓦楞紙板(B楞),0.813,公斤(kg),0.813,kg,2023,TW,類別1,L2,T33,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 103,牛皮紙,1.22,公斤(kg),1.22,kg,2023,TW,類別1,L2,T34,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 104,瓦楞芯紙,0.988,公斤(kg),0.988,kg,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 107,紙棧板,1.01,公斤(kg),1.01,kg,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 108,聚丙烯(PP),1.95,公斤(kg),1.95,kg,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 109,高密度聚乙烯(HDPE),2.21,公斤(kg),2.21,kg,2023,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 113,電力碳足跡(2022),0.6058,度(kwh),0.6058,kWh,2025,TW,類別3、8、10、11、13,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 114,電力間接碳足跡(2022),0.1108,度(kwh),0.1108,kWh,2025,TW,類別3,L2,F28b,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 115,"燃料油未燃燒(蒸餘油/重油未燃燒,2022)",0.7687,公升(L),0.7687,L,2025,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 117,"潤滑油(未燃燒,2022)",1.09,公斤(kg),1.09,kg,2025,TW,類別3,L2,T35,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 118,"車用汽油(未燃燒,2022)",0.6078,公升(L),0.6078,L,2025,TW,類別3,L2,F16,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 121,"煤油(未燃燒,2022)",0.3575,公升(L),0.3575,L,2025,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 123,"柴油(未燃燒,2022)",0.677,公升(L),0.677,L,2025,TW,類別3,L2,F15,見係數決策,REP screening / KERRY requires match
+HIST-CFP-2 row 129,"液化石油氣(未燃燒,2022)",0.4559,公升(L),0.4559,L,2025,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 131,"天然氣(未燃燒,2022)",0.5313,立方公尺(m3),0.5313,m3,2025,TW,類別3,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 152,"鹽酸,32%(工業級,廢氣/廢液焚化回收法)",0.1412,公斤(kg),0.1412,kg,2025,TW,類別1,L2,,廠別與清運邊界未匹配,REP screening / KERRY requires match
+HIST-CFP-2 row 171,再生料-廢輪胎-橡膠片,0.0455,公斤(kg),0.0455,kg,2026,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+HIST-CFP-2 row 172,再生料-廢輪胎-橡膠粉,0.2397,公斤(kg),0.2397,kg,2026,TW,類別1,L2,,無同規格活動或非本期版本，樹脂及再生產物不得代成品或處理,REP screening / KERRY requires match
+Material use!D76,Plastics: LDPE and LLDPE (incl. forming),2965.0779,tonnes,2.9650779,kg,2025,UK,Material use,L4,U37,PE as LDPE/LLDPE formed film design,REP screening / KERRY requires match
+Material use!D78,Plastics: PP (incl. forming),2577.57172,tonnes,2.57757172,kg,2025,UK,Material use,L4,U38,formed PP,REP screening / KERRY requires match
+Material use!D34,Wood,269.50416,tonnes,0.26950416,kg,2025,UK,Material use,L4,U39,sawn dunnage; no pallet assembly,REP screening / KERRY requires match
+Material use!D73,Plastics: average plastic film,2916.50513,tonnes,2.91650513,kg,2025,UK,Material use,L4,U40,legacy film average only,REP screening / KERRY requires match
+Material use!D31,Mineral oil,1401,tonnes,1.401,kg,2025,UK,Material use,L4,U41,"virgin mineral hydraulic fluid, excludes additives",REP screening / KERRY requires match
+Material use!D33,Tyres,3335.5719,tonnes,3.3355719,kg,2025,UK,Material use,L4,U42,"discarded tyre mass only, no new tyre weight",REP screening / KERRY requires match
+Water treatment!D17,Water treatment,0.17088,cubic metres,0.17088,m3,2025,UK,Water treatment,L4,U43,public sewer return; no direct COD or extra sludge,REP screening / KERRY requires match
+Material use!G76,Plastics: LDPE and LLDPE (incl. forming),1097.90131,tonnes,1.09790131,kg,2025,UK,Material use,L4,U44,closed loop film functional trial required,REP screening / KERRY requires match
+Material use!G78,Plastics: PP (incl. forming),1312.57172,tonnes,1.31257172,kg,2025,UK,Material use,L4,U45,closed loop PP trial required,REP screening / KERRY requires match
+Material use!D75,Plastics: HDPE (incl. forming),3095.15524,tonnes,3.09515524,kg,2025,UK,Material use,L4,U46,formed HDPE alternate,REP screening / KERRY requires match
+Material use!D85,Paper and board: board,1199.72542,tonnes,1.19972542,kg,2025,UK,Material use,L4,U47,"board only, excludes converting",REP screening / KERRY requires match
+Material use!D79,Plastics: PS (incl. forming),4376.80391,tonnes,4.37680391,kg,2025,UK,Material use,L4,U48,PS not verified EPS or EPE,REP screening / KERRY requires match

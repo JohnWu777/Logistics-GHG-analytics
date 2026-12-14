@@ -1,0 +1,5 @@
+candidate,decision,reason,evidence
+F01–F28b 已用部分,INHERITED,按 Stage04 活動鍵繼承燃燒／逸散／發電／上游各氣體結果,Stage04/emission_factor_registry.csv
+F29,HOLD,承攬能耗未知；台灣車重分組、英國車隊組成與實際母體未匹配,https://www.iot.gov.tw/uploads/asset/data/66198008367376304acd4ead/TDF002.pdf
+UK DESNZ 2025,HOLD,GB 2022 車隊載重與技術，無台灣承攬車輛總重與適用能源鏈證明,https://assets.publishing.service.gov.uk/media/6846b0870392ed9b784c0187/2025-GHG-CF-methodology-paper.pdf
+F30/F31/F32,HOLD,廠別、材質及產品加工不符；無相容綜合處理因子,Stage04/factor_candidates.csv

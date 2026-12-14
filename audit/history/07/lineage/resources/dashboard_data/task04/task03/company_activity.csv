@@ -1,0 +1,9 @@
+case_id,period,metric,quantity,unit,data_class,source_id,locator
+KERRY-TW-25,2025,diesel,14161910.0,L,OBSERVED,K25,40
+KERRY-TW-25,2025,electricity,45558823.0,kWh,OBSERVED,K25,40
+KERRY-TW-25,2025,gasoline,42905.0,L,OBSERVED,K25,40
+KERRY-TW-25,2025,natural_gas,0.0,m3,OBSERVED,K25,40
+KERRY-TW-25,2025,waste_incinerated,1430.04,t,OBSERVED,K25,42
+KERRY-TW-25,2025,waste_landfilled,28.41,t,OBSERVED,K25,42
+KERRY-TW-25,2025,waste_total,1458.45,t,OBSERVED,K25,42
+KERRY-TW-25,2025,wastewater_discharge_proxy,134090.0,m3,ESTIMATED,K25,PDF p41

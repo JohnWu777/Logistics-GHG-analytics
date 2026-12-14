@@ -1,0 +1,4 @@
+case_id,scenario,amount,unit,nonCO2_kg,upstream_increment_kg,limit
+KERRY-TW-25,diesel,14161910,L,585125.34017787,,"all-road upper-use design, not inventory"
+KERRY-TW-25,gasoline,42905,L,3842.8379283881,26077.659,"all-road upper-use design, not inventory"
+REP-TW-25,F29,1477768.043741,tkm,,,"HOLD, boundary unknown, use diesel only"

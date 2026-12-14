@@ -1,0 +1,9 @@
+﻿parameter,low,middle,high,display_unit,evidence,version,classification
+fuel_efficiency,0.0,0.05,0.1,%,06H S1；道路柴油每公里耗用,Stage07-v1,ESTIMATED
+load_gain,0.0,0.04,0.08,pp,06H S2；載重率上限；只採相容整趟,Stage07-v1,ESTIMATED
+empty_reduction,0.0,0.02,0.04,pp,06H S2；空車率減少上限；保留回站,Stage07-v1,ESTIMATED
+ev_share,0.0,0.1,0.2,%,06H S3；限短程群組、同車日 ≤150 km 且回站的活動,Stage07-v1,ESTIMATED
+ev_kwh_per_km,0.4,0.85,1.5,kWh/km,06H S3；探索電表端用電，含充電損耗,Stage07-v1,ESTIMATED
+grid_factor,0.35,0.466,0.6,kgCO₂e/kWh,F10 基準；上下限為探索假設，F28b 不隨意調整,Stage07-v1,SCENARIO
+station_efficiency,0.0,0.075,0.15,%,06H S4；REP 適用子表，KERRY 年度淨購電上限 10%,Stage07-v1,ESTIMATED
+leak_reduction,0.0,0.125,0.25,%,06H S5；HFC-134a 逸散物料平衡,Stage07-v1,ESTIMATED

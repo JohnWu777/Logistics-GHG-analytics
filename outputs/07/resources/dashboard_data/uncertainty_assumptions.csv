@@ -1,0 +1,6 @@
+kind,parameter,distribution,dependence
+scenario,implementation,"Uniform(0,1)","shared S1/S3/S4/S5, Stage07 design; S2 fixed 0.04/0.02"
+scenario,ev_kwh_per_km,"Uniform(0.4,1.5)",independent meter demand; EV grid conditional
+activity,"2025 routes, hub and material balances",fixed,"same days, pairs, fixed allocations"
+factor,"AR5, F01-03, F15, F10",fixed,same factor in all months and frameworks; no empirical variance
+model,fuel models,excluded,no annual inference

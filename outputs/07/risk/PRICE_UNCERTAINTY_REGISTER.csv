@@ -1,0 +1,5 @@
+item,source,period,observations,days,unique_prices,sha256,min_price,mean_price,max_price,distribution,limit,release_version
+柴油歷史壓力測試,https://vipmbr.cpc.com.tw/mbwebs/showhistoryprice_oil.aspx,2025 TW,52,365,27,51770206c5d2862f873621b556ce977668d4cca66e174c166692ccc0b7eff2a2,24.5,26.4043835616438,29,依公告生效日延用至下次調價，含上年末銜接。日數為曝險權重，非獨立樣本,歷史價各自固定全年，與同一組活動交叉。兩碳口徑共用成本。未按加油日或契約加權，無價格機率推估,T05.3-2025-v1
+diesel,diesel,2025 TW,,,,,25.4,,25.4,確定性價格，不抽樣,無企業逐期契約及聯合分布證據,T05.3-2025-v1
+station,station,2025 TW,,,,,1.75,,7.03,確定性價格，不抽樣,無企業逐期契約及聯合分布證據,T05.3-2025-v1
+charging,charging,2025 TW,,,,,2.67,,12.47,確定性價格，不抽樣,無企業逐期契約及聯合分布證據,T05.3-2025-v1

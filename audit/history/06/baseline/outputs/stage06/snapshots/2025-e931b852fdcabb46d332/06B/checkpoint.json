@@ -1,0 +1,87 @@
+{
+  "phase": "06B",
+  "status": "PASS",
+  "inputs": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "input_current_sha256": {
+    "03": "a94490335dedb713fe21b791fe8440c107fc54298c9a754247198075c048a31a",
+    "04": "77067d963f5ab0ceea6a78166bcc48bbd75d8f846ad716d9ad62d2668b2af452",
+    "05": "a1350c7646c9f71ac17f507fcb1098c3762c86e986e3ed653642d3ca08d15991"
+  },
+  "input_manifest_sha256": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+    "05": "447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795"
+  },
+  "program_sha256": {
+    "src/analytics/common.py": "f0a579b56cc18bac92d6f9cc8e734245b67d57b84a8ac341c2483023648f9702",
+    "src/analytics/dataset_builder.py": "1cfaebd959c97e8bd12b739268ae9234accf377a4d8bdb997797a5211cd0a119",
+    "src/analytics/feature_engineering.py": "228943c827d8f5de7353bc7dae4fa3849d6890260574ae72e0a767b4d169a1a9"
+  },
+  "previous_checkpoint_sha256": null,
+  "environment": {
+    "python_version": "3.12.16",
+    "packages": {
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "duckdb": "2.0.1",
+      "fonttools": "4.69.1",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.31.0",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "plotly": "7.2.0",
+      "pluggy": "1.7.0",
+      "pyarrow": "26.0.1",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "xgboost": "3.4.1"
+    },
+    "libomp_sha256": "7fe04d06d824817d39e4c99ec44e837fd6b5f0f75f2cc3e77a384c298f3f1709",
+    "seed": 20261209
+  },
+  "output_files": {
+    "data_quality_summary.csv": "715f5eb11beb518adf4149372f6d269d6992f0a9d985f20adbf56a72fb5c2f4e",
+    "dataset_manifest.csv": "3b7ab1e27c40dc739fa3d455ad3247f68b9e3270d08e7668a62209a32585492c",
+    "etl_summary.json": "512991fcd075e5bba1b47400cc7332224a916160123e97744b1baab3cb7b7535",
+    "excluded_records.csv": "910c9d2e8a4ac0398ec510f9e1df61b38e6efa59e91419a078380872031fb415",
+    "feature_availability_matrix.csv": "77d8255fbd0884506d32676afa571df93758e43d46ca9204094ddfdefb8c55e3",
+    "january_smoke_summary.csv": "4a76ed653cef8b09903dee2654a5d1e3b531e22649fd3aa7d5597e9e9f6b96db",
+    "resource_usage.json": "cef1e68261ebfa4a55ac0ed468b2c53ee7e68297b7d32dfa204e98a339b505e8"
+  },
+  "datasets": {
+    "data_quality_summary.parquet": "ffa6d6a79992731a37f1de408817a91ce8ecb70f7bac31c09e2b9faf500b61fb",
+    "demand.parquet": "b579f893139203567a25b5d0b5ec90e3a8704efb6005dc297027cd14bc25c9ca",
+    "excluded_records.parquet": "e44f71f2c3e6f822e566a48c113b2997df382b737bceb6f644076ef8560c1bd7",
+    "facility_electricity.parquet": "c983384d775a26de7bea604c5f15ae149f82e2c027685900c8d77ffdca8bcb8b",
+    "facility_register.parquet": "632a81b7d60b45e67fc51370abf1b02b1b4fa6744a413df0bc75669e9722c861",
+    "indirect_activity.parquet": "7d09c744aeda6517960f3cd271d3aa22b5bd14977617f90366e91786d2c96f2a",
+    "kerry_annual_activity.parquet": "4eb30dc0b4431a48ab7461b24a36ed058572622b48b37876f8f5a4e7d1af1eab",
+    "official_benchmark.parquet": "0b39a45c8f1c2b6c58996b508832bdf14ffe7d7f9aedb5f6b537af06b5fad113",
+    "refrigerant_activity.parquet": "7a47623df9a607855da88e8cf1693df9b35f4b3ec3872e78389ff32ac5256146",
+    "rep_anomaly_truth.parquet": "d0c855c079cce76bac64a2276776e1e81cd789eb92287614cd77713b636095bb",
+    "rep_fuel_audit.parquet": "76ab353425d786e7f5a1b1e44174070d617fdc092a2c681f04756ccc3641171c",
+    "rep_fuel_forecast.parquet": "8d34e6e807a3ecb59ae6ff33ae9f2e423457ab76586da956a3e02a7db3c5cbf8",
+    "rep_operations.parquet": "1c2eadc9c7d758ca22f519a2f5197dad50a1867cd46de5b17f9febe331e785ca",
+    "rep_vehicle_annual.parquet": "210b0dc55b1195c9dbfee6ce565f98f674052a4a64ff9d83edb3f0fa20e20873",
+    "rep_vehicle_monthly.parquet": "2c692974e5658b1f112ad52064be0d15601c9f4555d0b10dc8b8b273d12a3a3a",
+    "shipment_trip_links.parquet": "ef1f6ae2c81b92bb6183cdac306af3e85f78c1691aba4db75d56ce04e283590f",
+    "vehicle_register.parquet": "f559468c842f8f34f54debe5d565a98ca810e733f3017a1ef2f872732bc4572b"
+  },
+  "completed_files": 24
+}

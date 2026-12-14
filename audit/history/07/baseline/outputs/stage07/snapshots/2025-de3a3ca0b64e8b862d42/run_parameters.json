@@ -1,0 +1,24 @@
+{
+  "base_commit": "52bfa674adbd0376c949c8d337256848f022d53a",
+  "design_draws": 1000,
+  "input_versions": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8",
+    "06": "2025-e931b852fdcabb46d332"
+  },
+  "machine": "arm64",
+  "monte_carlo_seed": 260807,
+  "python": "3.12.16",
+  "scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "year": 2025
+}

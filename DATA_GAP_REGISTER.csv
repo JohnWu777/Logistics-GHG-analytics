@@ -1,0 +1,84 @@
+stage,id,case_id,status,missing_evidence,action,evidence
+01–04,G01,BY ROW,PARTIAL,報告營運控制與母公司分列 / 六站124自營及36承攬,補2025法人場址與租賃控制契約,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G02,BY ROW,BLOCKED,年量可核但拒算票趟強度及模型 / 自身母體不可跨填,企業逐票貨重路徑與油票,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G03,BY ROW,PARTIAL,無分段活動 / 原7763趟16132段補油量,承攬人一次能耗與契約待補,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G04,BY ROW,PARTIAL,無分表 / 72站月按出站噸分受益方,充電去向與倉儲分表待補,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G05,BY ROW,PARTIAL,僅CO2及柴油WTT / 道路固定非道路分流,設備用途油品密度與碳含量,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G06,BY ROW,BLOCKED,購電年量 / 總分表可核,契約電價及發電上游線損分界,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G07,BY ROW,PARTIAL,缺購入及周轉量 / 既有總量內部分紙箱膜及站內棧板周轉,需批次BOM與去向,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G08,BY ROW,PARTIAL,無維修明細 / 輕車換油與濾芯代理,輪胎型號磨耗工時及廢油交付,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G09,BY ROW,PARTIAL,排水代理保留估計 / 洗車進水上界,生活污水及實際排放水質處理途徑,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G10,BY ROW,PARTIAL,焚化掩埋量閉合 / 未分材焚化流保留,聯單廠別回收及清運距離,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G11,BY ROW,PARTIAL,契約及分母拒算 / 全零擔情境與工程實載分列,補契約可行路網及限制,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G12,BY ROW,BLOCKED,研究限定 / 研究限定,ISO授權條文與PCR最新登錄,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G13,BY ROW,PARTIAL,汽油上游移出 / 承攬逐氣體分開加上游,F28至F32維持HOLD,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G14,BY ROW,PARTIAL,冷媒設備與流向未知 / 72筆雙庫結算通過,企業設備表及進退場與移轉票,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G15,BY ROW,PARTIAL,不得外推 / 14模型指紋及原母體保留,外部樣本與異常標註,outputs/04/inventory/DATA_GAP_REGISTER.csv
+01–04,G16,BY ROW,BLOCKED,申報與驗證範圍待證 / 模擬不支持列管判定,營業登記車清冊與法規資格審查,outputs/04/inventory/DATA_GAP_REGISTER.csv
+02–07,EF1,REP-TW-25,CONDITIONAL_PROXY,"service specification / bill of materials: LDPE/LLDPE film (PE p6, UK25 D76)",PE / S8a/S8b,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF2,REP-TW-25,CONDITIONAL_PROXY,service specification / bill of materials: formed PP,PP / S8a/S8b,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF3,REP-TW-25,HOLD,service specification / bill of materials: EPS/EPE unverified,cushion / S8a/S8b,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF4,REP-TW-25,HOLD,service specification / bill of materials: unknown grammage,legacy_box / S8a/S8b,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF5,REP-TW-25,CONDITIONAL_PROXY,service specification / bill of materials: film mix,legacy_film / S8a/S8b,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF6,REP-TW-25,HOLD,service specification / bill of materials: area and substrate missing,tape / S8a/S8b,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF7,REP-TW-25,CONDITIONAL_PROXY,service specification / bill of materials: unassembled wood,wood_dunnage / S8a/S8b,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF8,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",filter/specialist / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF9,REP-TW-25,CONDITIONAL_PROXY,"plant split, fossil C, methane, allocation, energy, excluded haul",general/incinerate / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF10,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",inert/landfill / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF11,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",paper/recycle / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF12,REP-TW-25,CONDITIONAL_PROXY,"plant split, fossil C, methane, allocation, energy, excluded haul",plastic/incinerate / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF13,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",plastic/recycle / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF14,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",retired_pallet/reuse / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF15,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",used_engine_oil/recycle / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF16,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",used_hydraulic_oil/recycle / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF17,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",used_tyre/recycle / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF18,REP-TW-25,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",wood/reuse / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF19,REP-TW-25,CONDITIONAL_PROXY,composition verification,plastic/incinerate / S8d,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF20,REP-TW-25,CONDITIONAL_PROXY,"actual technology, COD/BOD and sludge",public sewer / S8f,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF21,REP-TW-25,CONDITIONAL_PROXY,mineral design 0.86 kg/L T03; confirm grade,hydraulic_oil / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF22,REP-TW-25,SCENARIO_ONLY,"only worn mass, need new casing weight",tyre / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF23,REP-TW-25,HOLD,need media and housing BOM,filter / S8,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF24,REP-TW-25,HOLD,species/moisture/load/nails/repair/reuse fate; no capital classification,purchased / S8c,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF25,REP-TW-25,SCENARIO_ONLY,species/moisture/load/nails/repair/reuse fate; no capital classification,repairs / S8c,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF26,REP-TW-25,HOLD,species/moisture/load/nails/repair/reuse fate; no capital classification,retired / S8c,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF27,KERRY-TW-25,APPROVED_RESEARCH,"tariff, green power, upstream vintage",electricity / S4,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF28,KERRY-TW-25,CONDITIONAL_PROXY,"tariff, green power, upstream vintage",electricity / S4,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF29,KERRY-TW-25,CONDITIONAL_PROXY,"tariff, green power, upstream vintage",electricity / S4,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF30,REP-TW-25,APPROVED_RESEARCH,"tariff, green power, upstream vintage",electricity / S3/S4/S6/S7,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF31,REP-TW-25,CONDITIONAL_PROXY,"tariff, green power, upstream vintage",electricity / S3/S4/S6/S7,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF32,REP-TW-25,CONDITIONAL_PROXY,"tariff, green power, upstream vintage",electricity / S3/S4/S6/S7,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF33,KERRY-TW-25,HOLD,KERRY facility and end-use evidence absent,waste_incinerated / blocked,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF34,KERRY-TW-25,HOLD,KERRY facility and end-use evidence absent,waste_landfilled / blocked,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF35,KERRY-TW-25,HOLD,KERRY facility and end-use evidence absent,wastewater_discharge_proxy / blocked,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF36,KERRY-TW-25,HOLD,KERRY facility and end-use evidence absent,diesel / blocked,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF37,KERRY-TW-25,HOLD,KERRY facility and end-use evidence absent,diesel / blocked,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF38,KERRY-TW-25,SCENARIO_ONLY,KERRY facility and end-use evidence absent,gasoline / blocked,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF39,KERRY-TW-25,SCENARIO_ONLY,KERRY facility and end-use evidence absent,gasoline / blocked,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF40,KERRY-TW-25,SCENARIO_ONLY,KERRY facility and end-use evidence absent,gasoline / blocked,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF41,REP-TW-25,HOLD,carrier method and WTT,contractor / S0,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+02–07,EF42,REP-TW-25,HOLD,no vehicle link; org only,unallocated_charge / S3,outputs/07/scenarios/EMISSION_FACTOR_GAP_REGISTER.csv
+07,F1,BY ROW,HOLD,加油單與分時需量帳單,限制 實際淨效益,outputs/07/risk/FINANCIAL_DATA_GAP_REGISTER.csv
+07,F2,BY ROW,HOLD,車輛、站點與增容報價,限制 ROI / 回收期,outputs/07/risk/FINANCIAL_DATA_GAP_REGISTER.csv
+07,F3,BY ROW,HOLD,維修、保險、人力與停機紀錄,限制 完整年度成本,outputs/07/risk/FINANCIAL_DATA_GAP_REGISTER.csv
+07,F4,BY ROW,HOLD,資產臺帳與處分證據,限制 MACC / NPV,outputs/07/risk/FINANCIAL_DATA_GAP_REGISTER.csv
+07,F5,BY ROW,HOLD,資金成本及核准利率,限制 NPV,outputs/07/risk/FINANCIAL_DATA_GAP_REGISTER.csv
+07,F6,BY ROW,HOLD,同期間、同用途逐日價格與購買量,限制 價格機率模型,outputs/07/risk/FINANCIAL_DATA_GAP_REGISTER.csv
+08,D01,KERRY-TW-25,NOT_CALCULATED,年度燃料與購電不能歸到特定服務 / 逐車逐趟與運單重量距離及委外契約和站表,保留方法及缺口並隔離企業實績,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D02,KERRY-TW-25,PARTIAL,P0 購電未核入且 P1 與 P2 非企業契約證明 / 逐電號合約及法人場址對照,分口徑顯示,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D03,KERRY-TW-25,NOT_COMPARABLE,母公司和企業報告範圍及非 CO₂ 覆蓋未核齊 / 原清冊和查驗邊界,僅並列無偏差率,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D04,REP-TW-25,PARTIAL,工程距離與服務活動量口徑不同 / SFD 路網限制與 DAF 驗證,只列工程里程及歷史零擔,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D05,REP-TW-25,NOT_CALCULATED,無整車及同區跨區獨立分母 / 分組契約及服務量,不以運單數推定,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D06,KERRY-TW-25,BLOCKED,V2 證書摘要尚未由封存證據獨立確認 / 證書原件及年度與 PCR 版本,保留來源與歷史方法而隱藏未核數字,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D07,KERRY-TW-25,NOT_CALCULATED,企業只有 S4 節電與電價格點 / 企業參數與抽樣研究授權,不推論聯合機率,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D08,SHARED,BLOCKED,僅變動能源費 / 投資與維保及期間和契約電價,不算回收或 NPV,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D09,KERRY-TW-25,NOT_CALCULATED,缺企業車隊及逐趟標籤 / 發車前特徵與實耗及驗收,禁止套用 REP 模型,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D10,REP-TW-25,BLOCKED,車組 normal-v1 重車覆蓋為零 / 獨立模型驗證及新授權,僅回放原結果,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D11,REP-TW-25,PARTIAL,包材功能等效與廢棄物流向證據不完整 / 規格與目的地及處理證據,已知部分列示而不扣抵,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D12,SHARED,BLOCKED,缺現行逐時資料和同步契約 / 另行授權時序資料與設計,保留原導覽不示意播放,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D13,SHARED,BLOCKED,官方 V2 URL 回報不可用且 Arc 工作階段逾期 / 可開啟且可編輯的獨立安全副本和零點數條件,未寫雲端,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D14,SHARED,NOT_CALCULATED,P0 沒有與現行策略一致的完整試算矩陣 / 僅在另案核准時補口徑,禁止退回 P1,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D15,REP-TW-25,CONDITIONAL,舊整趟重量逐段體積及任意輸入估算無現行核准結果 / 相容的分配與替代研究,改用逐票查詢與 TCE 守恆,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D16,SHARED,CONDITIONAL,輸出對應資料組與舊元件盤點尚未全部逐控件等價驗證 / 逐欄業務審查及逐控制項差異確認,不可宣稱全展示通過,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D17,REP-TW-25,NOT_CALCULATED,單因子實驗固定 P1 / 須另有 P2 實驗,不可用 P1 代填,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,D18,SHARED,CONDITIONAL,逐筆查詢依賴本機服務 / 核准的目標主機與私有資料契約,僅本機提供而不公開,audit/history/08/interface/DASHBOARD_DATA_GAP_REGISTER.csv
+08,CLOUD,SHARED,BLOCKED,Figma Make 獨立副本與零點數編輯權,限本機,dashboard/CONNECT.md

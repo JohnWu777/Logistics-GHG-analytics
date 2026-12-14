@@ -1,0 +1,7 @@
+input,required_evidence,decision,forbidden,release_version
+契約能源費,加油單與分時需量帳單,HOLD,實際淨效益,T05.3-2025-v1
+CAPEX,車輛、站點與增容報價,HOLD,ROI / 回收期,T05.3-2025-v1
+OPEX,維修、保險、人力與停機紀錄,HOLD,完整年度成本,T05.3-2025-v1
+年限與殘值,資產臺帳與處分證據,HOLD,MACC / NPV,T05.3-2025-v1
+折現率,資金成本及核准利率,HOLD,NPV,T05.3-2025-v1
+聯合價格分布,同期間、同用途逐日價格與購買量,HOLD,價格機率模型,T05.3-2025-v1

@@ -1,0 +1,5 @@
+method,status,definition
+ACTUAL,CALCULATED,Σ實載 t × 段 km；單票累計實際承運段
+SFD／DAF,NOT_CALCULATED,未取得獨立最短可行路線與適用調整；道路矩陣是營運路段的設計輸入
+PCR 22-009 零擔,NOT_CALCULATED,年重量 × 平均每趟里程須先核定零擔服務類型及車次母體
+PCR 整車,NOT_CALCULATED,缺整車客戶契約，不能從單票共載形態指定正式服務類型

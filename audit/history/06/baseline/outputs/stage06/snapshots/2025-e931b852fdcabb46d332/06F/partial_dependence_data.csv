@@ -1,0 +1,6 @@
+feature,value,mean_prediction_l,rows,planned_route,vehicle_type,model,partition,case_id,activity_year,data_classification,source_version
+age_years,4,7.00527537269,789,H01>H02>H01,light,M3,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+age_years,6,7.68178782021,789,H01>H02>H01,light,M3,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+age_years,9,8.42411902119,789,H01>H02>H01,light,M3,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+age_years,10,7.5597883191,789,H01>H02>H01,light,M3,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+age_years,11,7.6116677802,789,H01>H02>H01,light,M3,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc

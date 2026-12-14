@@ -1,0 +1,7 @@
+material,level,trial_mass_kg,primary_kg_per_kg,closed_loop_kg_per_kg,max_equivalent_mass_ratio,net_reduction_kg,release
+PE,low,0,2.9650779,1.09790131,2.7006779871681,,"test puncture, tensile, damage, coverage and unit load; not equal weight"
+PP,low,0,2.57757172,1.31257172,1.9637568604632,,"test puncture, tensile, damage, coverage and unit load; not equal weight"
+PE,middle,8392.4534537008,2.9650779,1.09790131,2.7006779871681,,"test puncture, tensile, damage, coverage and unit load; not equal weight"
+PP,middle,3596.7657658718,2.57757172,1.31257172,1.9637568604632,,"test puncture, tensile, damage, coverage and unit load; not equal weight"
+PE,high,16784.906907402,2.9650779,1.09790131,2.7006779871681,,"test puncture, tensile, damage, coverage and unit load; not equal weight"
+PP,high,7193.5315317436,2.57757172,1.31257172,1.9637568604632,,"test puncture, tensile, damage, coverage and unit load; not equal weight"

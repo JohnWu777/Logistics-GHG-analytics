@@ -1,0 +1,7 @@
+area,status,requirement
+core,CONDITIONAL,conditional supply factors and boundaries
+static,PASS,versioned files and tests
+Make,CONDITIONAL,"verify cloud copy, remaining tabs, controls and narrow widths"
+D/E,BLOCKED,"full deployed integration, interaction and independent acceptance"
+ML,BLOCKED,no editable inference
+economics,BLOCKED,verified cash flows

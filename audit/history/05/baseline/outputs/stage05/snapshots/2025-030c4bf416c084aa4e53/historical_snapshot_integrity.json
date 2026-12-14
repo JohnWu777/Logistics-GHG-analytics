@@ -1,0 +1,10 @@
+{
+  "activity_sources": "existing sealed Parquet only",
+  "pre_post_identical": true,
+  "stage03_files": 364,
+  "stage03_sha256": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+  "stage04_ledger_sha256": "1ed84e2cb177328288f6720fcf1dd6c09d11e5505888919a1d2f6451332d6684",
+  "stage04_manifest_sha256": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+  "stage04_payload_files": 44,
+  "stage04_release": "2025-d5dfa11c0905e0714bb6"
+}

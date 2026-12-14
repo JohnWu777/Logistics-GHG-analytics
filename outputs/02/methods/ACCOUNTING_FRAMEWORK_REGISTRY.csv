@@ -1,0 +1,4 @@
+accounting_framework,python_module,english_name,chinese_name,standard_version
+ISO14064_1,iso14064_1,Organizational GHG Inventory,組織溫室氣體盤查,ISO 14064-1:2018
+ISO14083,iso14083,Transport Chain GHG Emissions,運輸鏈溫室氣體排放,ISO 14083:2023
+ISO14067,iso14067,Service Carbon Footprint,物流服務產品碳足跡,ISO 14067:2018

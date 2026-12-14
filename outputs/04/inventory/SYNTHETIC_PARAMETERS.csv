@@ -1,0 +1,12 @@
+rule,seed,source,setting,unit,application,limitation
+original,260802,S03,unchanged,seed,2025 immutable design,never resampled
+oil_phase,261212,ISUZU+S03,lower64 MD5 mod 1000000 /1000000 times 16000 floored,km,operational light per vehicle,initial maintenance phase unknown
+oil,261212,ISUZU,13 L plus filter per 16000,km,after eligible trip,normal mileage trigger only
+wash,261212,HD,600 L per h times 10 min per active vehicle month,L,at last operating day of month,water input only
+service,261212,LTL02,one weight-rated general network per hub,contract,entire served REP fleet,no FTL inference
+carrier,261212,SUB02,load 0.25 age 0.008 per year,ratio,own design extended to 36 external vehicles,normal operation only
+box,261212,BOX,27*0.45359237/25,kg,one protective carton equivalent per load up to 30 kg,not cargo packaging evidence
+pallet,261212,EPAL,1.5,t,shipment at least 0.5 t divided by 1.5 and rounded up,local staging cycles
+wrap,261212,FILM,8*2.76/300,kg,two turns per pallet,nominal no stretch
+packaging,260802,S03,1.6,kg/t,load plus unload,unidentified remainder kept
+waste,260802,S03,0.55,kg/t,load plus unload,incineration plant unknown

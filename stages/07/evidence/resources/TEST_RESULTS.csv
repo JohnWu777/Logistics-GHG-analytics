@@ -1,0 +1,91 @@
+suite,test,result
+tests.test_task05,test_evidence,PASS
+tests.test_task05,test_population,PASS
+tests.test_task05,test_resources,PASS
+tests.test_task05,test_each[S0],PASS
+tests.test_task05,test_each[S1],PASS
+tests.test_task05,test_each[S2],PASS
+tests.test_task05,test_each[S3],PASS
+tests.test_task05,test_each[S4],PASS
+tests.test_task05,test_each[S5],PASS
+tests.test_task05,test_each[S6],PASS
+tests.test_task05,test_each[S6_core],PASS
+tests.test_task05,test_each[S7],PASS
+tests.test_task05,test_each[S7a],PASS
+tests.test_task05,test_each[S7b],PASS
+tests.test_task05,test_each[S7c],PASS
+tests.test_task05,test_each[S7d],PASS
+tests.test_task05,test_each[S7e],PASS
+tests.test_task05,test_each[S7f],PASS
+tests.test_task05,test_each[S4a],PASS
+tests.test_task05,test_each[S4b],PASS
+tests.test_task05,test_each[S4c],PASS
+tests.test_task05,test_each[S4d],PASS
+tests.test_task05,test_each[S4e],PASS
+tests.test_task05,test_each[S7-A],PASS
+tests.test_task05,test_each[S7-B],PASS
+tests.test_task05,test_each[S7-C],PASS
+tests.test_task05,test_each[S7-D],PASS
+tests.test_task05,test_each[S7-E],PASS
+tests.test_task05,test_each[S7-F],PASS
+tests.test_task05,test_bounds[ev_share-0.21],PASS
+tests.test_task05,test_bounds[fuel_efficiency--0.1],PASS
+tests.test_task05,test_bounds[grid_factor-nan],PASS
+tests.test_task05,test_bounds[ev_kwh_per_km-9],PASS
+tests.test_task05,test_bounds[station_efficiency-True],PASS
+tests.test_task05,test_bounds[secret-0],PASS
+tests.test_task05,test_bounds[leak_reduction-0.26],PASS
+tests.test_task05,test_combination,PASS
+tests.test_task05,test_mc,PASS
+tests.test_task05,test_boundary_costs,PASS
+tests.test_task05,test_package,PASS
+tests.test_task03,test_manifest,PASS
+tests.test_task03,test_summary[org],PASS
+tests.test_task03,test_summary[chain_inventory],PASS
+tests.test_task03,test_summary[lifecycle],PASS
+tests.test_task03,test_population[power-quantity-615348.353122],PASS
+tests.test_task03,test_population[packaging-quantity-607542.8416],PASS
+tests.test_task03,test_population[pallets-quantity-99325],PASS
+tests.test_task03,test_population[waste where origin='T02'-quantity-208842.8518],PASS
+tests.test_task03,test_population[service_events where increment='T02'-raw_value-1950],PASS
+tests.test_task03,test_population[water where purpose='wash'-quantity-136.1],PASS
+tests.test_task03,test_population[segments-tkm-12492587.624365],PASS
+tests.test_task03,test_population[shipments_chain-weight_t-189857.138],PASS
+tests.test_task03,test_charge,PASS
+tests.test_task03,test_kerry,PASS
+tests.test_task03,test_nulls,PASS
+tests.test_task03,test_multileg,PASS
+tests.test_task03,test_filters,PASS
+tests.test_task03,test_numerators,PASS
+tests.test_stage06,test_scenarios_and_kerry_ml_are_separate,PASS
+tests.test_stage07,test_snapshot,PASS
+tests.test_stage07,test_zero_levers[S0],PASS
+tests.test_stage07,test_zero_levers[S1],PASS
+tests.test_stage07,test_zero_levers[S2],PASS
+tests.test_stage07,test_zero_levers[S3],PASS
+tests.test_stage07,test_zero_levers[S4],PASS
+tests.test_stage07,test_zero_levers[S5],PASS
+tests.test_stage07,test_zero_levers[S6],PASS
+tests.test_stage07,test_s2_demand_capacity_return,PASS
+tests.test_stage07,test_combination_not_additive,PASS
+Chrome,nav,PASS
+Chrome,rep,PASS
+Chrome,download,PASS
+Chrome,kerry,PASS
+Chrome,missing scope,PASS
+Chrome,sankey,PASS
+Chrome,gwp mass,PASS
+Chrome,chain,PASS
+Chrome,cfp,PASS
+Chrome,subcontract,PASS
+Chrome,shipment sample,PASS
+Chrome,packaging,PASS
+Chrome,kerry refusal,PASS
+Chrome,navigate 1,PASS
+Chrome,navigate 4,PASS
+Chrome,navigate 5,PASS
+Chrome,navigate 6,PASS
+Chrome,navigate 7,PASS
+Chrome,navigate 8,PASS
+Chrome,navigate 0,PASS
+Chrome,no page errors,PASS

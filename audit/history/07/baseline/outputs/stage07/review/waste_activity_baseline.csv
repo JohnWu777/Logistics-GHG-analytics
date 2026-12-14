@@ -1,0 +1,7 @@
+﻿case_id,stream,quantity_t,records,activity_class,data_stage,material_basis,applicability
+KERRY-TW-25,incineration,1430.04,1,OBSERVED,05,廢物處理量,AVAILABLE
+KERRY-TW-25,landfill,28.41,1,OBSERVED,05,廢物處理量,AVAILABLE
+KERRY-TW-25,packaging,,0,OBSERVED,05,包材使用投入,MISSING
+REP-TW-25,incineration,208.8428518,72,SYNTHETIC,05,廢物處理量,AVAILABLE
+REP-TW-25,landfill,,0,SYNTHETIC,05,廢物處理量,NO MODELED ACTIVITY
+REP-TW-25,packaging,607.5428416,72,SYNTHETIC,05,包材使用投入,AVAILABLE

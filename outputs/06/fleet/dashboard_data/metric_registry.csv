@@ -1,0 +1,270 @@
+metric_id,unit,aggregation,version
+anomaly_audit_sample.empty_km,km,same grain only,T04-2025-v1
+anomaly_audit_sample.actual_fuel_litres,L,same grain only,T04-2025-v1
+anomaly_audit_sample.predicted_fuel_litres,L,same grain only,T04-2025-v1
+anomaly_audit_sample.residual_litres,L,same grain only,T04-2025-v1
+anomaly_audit_sample.score,method dependent,same grain only,T04-2025-v1
+anomaly_model_metrics.precision,fraction,same grain only,T04-2025-v1
+anomaly_model_metrics.recall,fraction,same grain only,T04-2025-v1
+anomaly_model_metrics.f1,fraction,same grain only,T04-2025-v1
+anomaly_model_metrics.roc_auc,fraction,same grain only,T04-2025-v1
+anomaly_model_metrics.average_precision,fraction,same grain only,T04-2025-v1
+anomaly_precision_at_k.precision_at_k,fraction,same grain only,T04-2025-v1
+carbon_hotspots.known_kg,kgCO2e,same grain only,T04-2025-v1
+carbon_hotspots.share,fraction,same grain only,T04-2025-v1
+carbon_hotspots.cumulative,fraction,same grain only,T04-2025-v1
+cluster_carbon_profiles.trips,trips,same grain only,T04-2025-v1
+cluster_carbon_profiles.vehicles,distinct vehicles,same grain only,T04-2025-v1
+cluster_carbon_profiles.shipments,shipments,same grain only,T04-2025-v1
+cluster_carbon_profiles.weight_t,t,same grain only,T04-2025-v1
+cluster_carbon_profiles.km,km,same grain only,T04-2025-v1
+cluster_carbon_profiles.loaded_km,km,same grain only,T04-2025-v1
+cluster_carbon_profiles.empty_km,km,same grain only,T04-2025-v1
+cluster_carbon_profiles.capacity_tkm,tkm,same grain only,T04-2025-v1
+cluster_carbon_profiles.tkm,tkm,same grain only,T04-2025-v1
+cluster_carbon_profiles.litres,L,same grain only,T04-2025-v1
+cluster_carbon_profiles.direct_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_carbon_profiles.org_road_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_carbon_profiles.ttw_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_carbon_profiles.wtt_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_carbon_profiles.road_wtw_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_carbon_profiles.allocated_road_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_carbon_profiles.allocated_hub_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_carbon_profiles.service_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_carbon_profiles.mean_trip_km,km,ratio of sums,T04-2025-v1
+cluster_carbon_profiles.load_rate,fraction,ratio of sums,T04-2025-v1
+cluster_carbon_profiles.empty_rate,fraction,ratio of sums,T04-2025-v1
+cluster_carbon_profiles.l_100km,L/100 km,ratio of sums,T04-2025-v1
+cluster_carbon_profiles.km_per_l,L,ratio of sums,T04-2025-v1
+cluster_carbon_profiles.road_kg_per_engineering_tkm,kgCO2e/tkm,ratio of sums,T04-2025-v1
+cluster_carbon_profiles.org_road_kg_share,fraction,same grain only,T04-2025-v1
+cluster_carbon_profiles.road_wtw_kg_share,fraction,same grain only,T04-2025-v1
+cluster_carbon_profiles.service_kg_share,fraction,same grain only,T04-2025-v1
+cluster_carbon_profiles.pcr_intensity,kgCO2e/PCR tkm,same grain only,T04-2025-v1
+cluster_profiles.trips,trips,same grain only,T04-2025-v1
+cluster_profiles.vehicles,distinct vehicles,same grain only,T04-2025-v1
+cluster_profiles.shipments,shipments,same grain only,T04-2025-v1
+cluster_profiles.weight_t,t,same grain only,T04-2025-v1
+cluster_profiles.km,km,same grain only,T04-2025-v1
+cluster_profiles.loaded_km,km,same grain only,T04-2025-v1
+cluster_profiles.empty_km,km,same grain only,T04-2025-v1
+cluster_profiles.capacity_tkm,tkm,same grain only,T04-2025-v1
+cluster_profiles.tkm,tkm,same grain only,T04-2025-v1
+cluster_profiles.litres,L,same grain only,T04-2025-v1
+cluster_profiles.direct_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_profiles.org_road_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_profiles.ttw_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_profiles.wtt_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_profiles.road_wtw_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_profiles.allocated_road_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_profiles.allocated_hub_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_profiles.service_kg,kgCO2e,same grain only,T04-2025-v1
+cluster_profiles.mean_trip_km,km,ratio of sums,T04-2025-v1
+cluster_profiles.load_rate,fraction,ratio of sums,T04-2025-v1
+cluster_profiles.empty_rate,fraction,ratio of sums,T04-2025-v1
+cluster_profiles.l_100km,L/100 km,ratio of sums,T04-2025-v1
+cluster_profiles.km_per_l,L,ratio of sums,T04-2025-v1
+cluster_profiles.road_kg_per_engineering_tkm,kgCO2e/tkm,ratio of sums,T04-2025-v1
+fleet_annual_summary.trips,trips,same grain only,T04-2025-v1
+fleet_annual_summary.vehicles,distinct vehicles,same grain only,T04-2025-v1
+fleet_annual_summary.shipments,shipments,same grain only,T04-2025-v1
+fleet_annual_summary.weight_t,t,same grain only,T04-2025-v1
+fleet_annual_summary.km,km,same grain only,T04-2025-v1
+fleet_annual_summary.loaded_km,km,same grain only,T04-2025-v1
+fleet_annual_summary.empty_km,km,same grain only,T04-2025-v1
+fleet_annual_summary.capacity_tkm,tkm,same grain only,T04-2025-v1
+fleet_annual_summary.tkm,tkm,same grain only,T04-2025-v1
+fleet_annual_summary.litres,L,same grain only,T04-2025-v1
+fleet_annual_summary.direct_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_annual_summary.org_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_annual_summary.ttw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_annual_summary.wtt_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_annual_summary.road_wtw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_annual_summary.allocated_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_annual_summary.allocated_hub_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_annual_summary.service_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_annual_summary.mean_trip_km,km,ratio of sums,T04-2025-v1
+fleet_annual_summary.load_rate,fraction,ratio of sums,T04-2025-v1
+fleet_annual_summary.empty_rate,fraction,ratio of sums,T04-2025-v1
+fleet_annual_summary.l_100km,L/100 km,ratio of sums,T04-2025-v1
+fleet_annual_summary.km_per_l,L,ratio of sums,T04-2025-v1
+fleet_annual_summary.road_kg_per_engineering_tkm,kgCO2e/tkm,ratio of sums,T04-2025-v1
+fleet_cross_filter_data.trips,trips,same grain only,T04-2025-v1
+fleet_cross_filter_data.vehicles,distinct vehicles,same grain only,T04-2025-v1
+fleet_cross_filter_data.shipments,shipments,same grain only,T04-2025-v1
+fleet_cross_filter_data.weight_t,t,same grain only,T04-2025-v1
+fleet_cross_filter_data.km,km,same grain only,T04-2025-v1
+fleet_cross_filter_data.loaded_km,km,same grain only,T04-2025-v1
+fleet_cross_filter_data.empty_km,km,same grain only,T04-2025-v1
+fleet_cross_filter_data.capacity_tkm,tkm,same grain only,T04-2025-v1
+fleet_cross_filter_data.tkm,tkm,same grain only,T04-2025-v1
+fleet_cross_filter_data.litres,L,same grain only,T04-2025-v1
+fleet_cross_filter_data.direct_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_cross_filter_data.org_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_cross_filter_data.ttw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_cross_filter_data.wtt_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_cross_filter_data.road_wtw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_cross_filter_data.allocated_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_cross_filter_data.allocated_hub_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_cross_filter_data.service_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_cross_filter_data.mean_trip_km,km,ratio of sums,T04-2025-v1
+fleet_cross_filter_data.load_rate,fraction,ratio of sums,T04-2025-v1
+fleet_cross_filter_data.empty_rate,fraction,ratio of sums,T04-2025-v1
+fleet_cross_filter_data.l_100km,L/100 km,ratio of sums,T04-2025-v1
+fleet_cross_filter_data.km_per_l,L,ratio of sums,T04-2025-v1
+fleet_cross_filter_data.road_kg_per_engineering_tkm,kgCO2e/tkm,ratio of sums,T04-2025-v1
+fleet_efficiency_metrics.trips,trips,same grain only,T04-2025-v1
+fleet_efficiency_metrics.vehicles,distinct vehicles,same grain only,T04-2025-v1
+fleet_efficiency_metrics.shipments,shipments,same grain only,T04-2025-v1
+fleet_efficiency_metrics.weight_t,t,same grain only,T04-2025-v1
+fleet_efficiency_metrics.km,km,same grain only,T04-2025-v1
+fleet_efficiency_metrics.loaded_km,km,same grain only,T04-2025-v1
+fleet_efficiency_metrics.empty_km,km,same grain only,T04-2025-v1
+fleet_efficiency_metrics.capacity_tkm,tkm,same grain only,T04-2025-v1
+fleet_efficiency_metrics.tkm,tkm,same grain only,T04-2025-v1
+fleet_efficiency_metrics.litres,L,same grain only,T04-2025-v1
+fleet_efficiency_metrics.direct_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_efficiency_metrics.org_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_efficiency_metrics.ttw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_efficiency_metrics.wtt_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_efficiency_metrics.road_wtw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_efficiency_metrics.allocated_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_efficiency_metrics.allocated_hub_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_efficiency_metrics.service_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_efficiency_metrics.mean_trip_km,km,ratio of sums,T04-2025-v1
+fleet_efficiency_metrics.load_rate,fraction,ratio of sums,T04-2025-v1
+fleet_efficiency_metrics.empty_rate,fraction,ratio of sums,T04-2025-v1
+fleet_efficiency_metrics.l_100km,L/100 km,ratio of sums,T04-2025-v1
+fleet_efficiency_metrics.km_per_l,L,ratio of sums,T04-2025-v1
+fleet_efficiency_metrics.road_kg_per_engineering_tkm,kgCO2e/tkm,ratio of sums,T04-2025-v1
+fleet_monthly_summary.trips,trips,same grain only,T04-2025-v1
+fleet_monthly_summary.vehicles,distinct vehicles,same grain only,T04-2025-v1
+fleet_monthly_summary.shipments,shipments,same grain only,T04-2025-v1
+fleet_monthly_summary.weight_t,t,same grain only,T04-2025-v1
+fleet_monthly_summary.km,km,same grain only,T04-2025-v1
+fleet_monthly_summary.loaded_km,km,same grain only,T04-2025-v1
+fleet_monthly_summary.empty_km,km,same grain only,T04-2025-v1
+fleet_monthly_summary.capacity_tkm,tkm,same grain only,T04-2025-v1
+fleet_monthly_summary.tkm,tkm,same grain only,T04-2025-v1
+fleet_monthly_summary.litres,L,same grain only,T04-2025-v1
+fleet_monthly_summary.direct_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_monthly_summary.org_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_monthly_summary.ttw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_monthly_summary.wtt_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_monthly_summary.road_wtw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_monthly_summary.allocated_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_monthly_summary.allocated_hub_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_monthly_summary.service_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_monthly_summary.mean_trip_km,km,ratio of sums,T04-2025-v1
+fleet_monthly_summary.load_rate,fraction,ratio of sums,T04-2025-v1
+fleet_monthly_summary.empty_rate,fraction,ratio of sums,T04-2025-v1
+fleet_monthly_summary.l_100km,L/100 km,ratio of sums,T04-2025-v1
+fleet_monthly_summary.km_per_l,L,ratio of sums,T04-2025-v1
+fleet_monthly_summary.road_kg_per_engineering_tkm,kgCO2e/tkm,ratio of sums,T04-2025-v1
+fleet_route_summary.trips,trips,same grain only,T04-2025-v1
+fleet_route_summary.vehicles,distinct vehicles,same grain only,T04-2025-v1
+fleet_route_summary.shipments,shipments,same grain only,T04-2025-v1
+fleet_route_summary.weight_t,t,same grain only,T04-2025-v1
+fleet_route_summary.km,km,same grain only,T04-2025-v1
+fleet_route_summary.loaded_km,km,same grain only,T04-2025-v1
+fleet_route_summary.empty_km,km,same grain only,T04-2025-v1
+fleet_route_summary.capacity_tkm,tkm,same grain only,T04-2025-v1
+fleet_route_summary.tkm,tkm,same grain only,T04-2025-v1
+fleet_route_summary.litres,L,same grain only,T04-2025-v1
+fleet_route_summary.direct_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_route_summary.org_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_route_summary.ttw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_route_summary.wtt_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_route_summary.road_wtw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_route_summary.allocated_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_route_summary.allocated_hub_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_route_summary.service_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_route_summary.mean_trip_km,km,ratio of sums,T04-2025-v1
+fleet_route_summary.load_rate,fraction,ratio of sums,T04-2025-v1
+fleet_route_summary.empty_rate,fraction,ratio of sums,T04-2025-v1
+fleet_route_summary.l_100km,L/100 km,ratio of sums,T04-2025-v1
+fleet_route_summary.km_per_l,L,ratio of sums,T04-2025-v1
+fleet_route_summary.road_kg_per_engineering_tkm,kgCO2e/tkm,ratio of sums,T04-2025-v1
+fleet_vehicle_type_summary.trips,trips,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.vehicles,distinct vehicles,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.shipments,shipments,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.weight_t,t,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.km,km,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.loaded_km,km,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.empty_km,km,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.capacity_tkm,tkm,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.tkm,tkm,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.litres,L,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.direct_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.org_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.ttw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.wtt_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.road_wtw_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.allocated_road_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.allocated_hub_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.service_kg,kgCO2e,same grain only,T04-2025-v1
+fleet_vehicle_type_summary.mean_trip_km,km,ratio of sums,T04-2025-v1
+fleet_vehicle_type_summary.load_rate,fraction,ratio of sums,T04-2025-v1
+fleet_vehicle_type_summary.empty_rate,fraction,ratio of sums,T04-2025-v1
+fleet_vehicle_type_summary.l_100km,L/100 km,ratio of sums,T04-2025-v1
+fleet_vehicle_type_summary.km_per_l,L,ratio of sums,T04-2025-v1
+fleet_vehicle_type_summary.road_kg_per_engineering_tkm,kgCO2e/tkm,ratio of sums,T04-2025-v1
+gwp_recast_scope.baseline_kg,kgCO2e,same grain only,T04-2025-v1
+gwp_recast_scope.ar6_characterized_kg,kgCO2e,same grain only,T04-2025-v1
+gwp_recast_scope.delta_kg,kgCO2e,same grain only,T04-2025-v1
+model_error_groups.mae_l,L,same grain only,T04-2025-v1
+model_error_groups.rmse_l,L,same grain only,T04-2025-v1
+model_error_groups.r2,1,same grain only,T04-2025-v1
+model_error_groups.mean_bias_l,L,same grain only,T04-2025-v1
+model_feature_importance.delta_mae_l,L,same grain only,T04-2025-v1
+model_feature_importance.sd_l,L,same grain only,T04-2025-v1
+model_metrics.mae_l,L,same grain only,T04-2025-v1
+model_metrics.rmse_l,L,same grain only,T04-2025-v1
+model_metrics.r2,1,same grain only,T04-2025-v1
+model_metrics.mean_bias_l,L,same grain only,T04-2025-v1
+model_metrics.baseline_mae_l,L,same grain only,T04-2025-v1
+model_metrics.mae_improvement_pct,%,same grain only,T04-2025-v1
+model_prediction_sample.target_fuel_litres,L,same grain only,T04-2025-v1
+model_prediction_sample.predicted_fuel_litres,L,same grain only,T04-2025-v1
+model_prediction_sample.residual_litres,L,same grain only,T04-2025-v1
+normal_rate_coefficients.baseline,L/km per input unit,same grain only,T04-2025-v1
+normal_rate_coefficients.intercept,L/km per input unit,same grain only,T04-2025-v1
+normal_rate_coefficients.age_years,L/km per input unit,same grain only,T04-2025-v1
+normal_rate_coefficients.planned_order_capacity_ratio,L/km per input unit,same grain only,T04-2025-v1
+normal_rate_coefficients.planned_stops,L/km per input unit,same grain only,T04-2025-v1
+normal_rate_coefficients.planned_empty_return,L/km per input unit,same grain only,T04-2025-v1
+partial_dependence_data.mean_prediction_l,L,same grain only,T04-2025-v1
+pca_explained_variance.share,fraction,same grain only,T04-2025-v1
+pca_explained_variance.cumulative_share,fraction,same grain only,T04-2025-v1
+pca_scores.mean_trip_km,km,ratio of sums,T04-2025-v1
+pca_scores.load_rate,fraction,ratio of sums,T04-2025-v1
+pca_scores.empty_rate,fraction,ratio of sums,T04-2025-v1
+prediction_interval_metrics.pinball_raw_p05_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.pinball_p05_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.pinball_raw_p50_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.pinball_p50_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.pinball_raw_p95_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.pinball_p95_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.raw_crossing_rate,fraction,same grain only,T04-2025-v1
+prediction_interval_metrics.raw_coverage,fraction,same grain only,T04-2025-v1
+prediction_interval_metrics.raw_signed_width_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.rearranged_coverage,fraction,same grain only,T04-2025-v1
+prediction_interval_metrics.rearranged_width_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.calibrated_coverage,fraction,same grain only,T04-2025-v1
+prediction_interval_metrics.calibrated_width_l,L,same grain only,T04-2025-v1
+prediction_interval_metrics.calibrated_below_rate,fraction,same grain only,T04-2025-v1
+prediction_interval_metrics.calibrated_above_rate,fraction,same grain only,T04-2025-v1
+prediction_interval_sample.target_fuel_litres,L,same grain only,T04-2025-v1
+prediction_interval_sample.raw_p05,L,same grain only,T04-2025-v1
+prediction_interval_sample.raw_p50,L,same grain only,T04-2025-v1
+prediction_interval_sample.raw_p95,L,same grain only,T04-2025-v1
+prediction_interval_sample.p05,L,same grain only,T04-2025-v1
+prediction_interval_sample.p50,L,same grain only,T04-2025-v1
+prediction_interval_sample.p95,L,same grain only,T04-2025-v1
+prediction_interval_sample.calibrated_p05,L,same grain only,T04-2025-v1
+prediction_interval_sample.calibrated_p95,L,same grain only,T04-2025-v1
+regression_coefficients.coefficient_l,L,same grain only,T04-2025-v1
+tce_month_category.elements,TCE,same grain only,T04-2025-v1
+tce_month_category.chains,distinct within category,same grain only,T04-2025-v1
+tce_month_category.activity,unit column,same grain only,T04-2025-v1
+tce_month_category.allocated_kg,kgCO2e,same grain only,T04-2025-v1

@@ -1,0 +1,76 @@
+{
+  "phase": "06G",
+  "status": "PASS",
+  "inputs": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "input_current_sha256": {
+    "03": "a94490335dedb713fe21b791fe8440c107fc54298c9a754247198075c048a31a",
+    "04": "77067d963f5ab0ceea6a78166bcc48bbd75d8f846ad716d9ad62d2668b2af452",
+    "05": "a1350c7646c9f71ac17f507fcb1098c3762c86e986e3ed653642d3ca08d15991"
+  },
+  "input_manifest_sha256": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+    "05": "447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795"
+  },
+  "program_sha256": {
+    "src/analytics/anomaly_detection.py": "3a59e43cd6f8ea1965555d6db16274c2ae5b3304065f3bd11eef2361c95d4003",
+    "src/analytics/common.py": "f0a579b56cc18bac92d6f9cc8e734245b67d57b84a8ac341c2483023648f9702",
+    "src/analytics/visualization.py": "1eb8b2dfc3978bac807683e497252f4c463931d511c003f6cc94dba63551b361"
+  },
+  "previous_checkpoint_sha256": "57f8109dfad76c38ccc1665f3c39abe1644fcd2a93b5c61f0ff91d021066ba57",
+  "environment": {
+    "python_version": "3.12.16",
+    "packages": {
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "duckdb": "2.0.1",
+      "fonttools": "4.69.1",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.31.0",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "plotly": "7.2.0",
+      "pluggy": "1.7.0",
+      "pyarrow": "26.0.1",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "xgboost": "3.4.1"
+    },
+    "libomp_sha256": "7fe04d06d824817d39e4c99ec44e837fd6b5f0f75f2cc3e77a384c298f3f1709",
+    "seed": 20261209
+  },
+  "output_files": {
+    "anomaly_audit_sample.csv": "8b6c22c00cfb2e95560d7ada96e5f03e1bb9707df96d06fbe7b20d10b5774e23",
+    "anomaly_confusion_matrix.csv": "bc861e598946d8d0a4e6767422d03274455c30e8c39f11cf675fb92d53a23de4",
+    "anomaly_curve_points.csv": "7569502537ab6acd1ee264086e182bbf78f73d3ef4582f01d477743623802467",
+    "anomaly_model_metrics.csv": "33111568814610788dfcc8b52ac3b410cc7bad5623a57528b1c0893d8461c1bd",
+    "anomaly_precision_at_k.csv": "6579fd8bc2f2a5d23f16c4ecacd2c4e7e1974688ad35469f6ae7d6da5215fcc1",
+    "anomaly_records.csv": "2d13e9ec1a32e47be4e41a17581afebb4b719166f61d865b5b050908bf021dcd",
+    "anomaly_summary.json": "f079c3690025f6cd01c447ad8b3466d5c056d1134415be9a1fd6abe13528d8fc",
+    "anomaly_threshold_analysis.csv": "17d8535c7bc8c5e211739abf72446fabd9569216370b67608ba3629ccff36ad6",
+    "anomaly_threshold_lock.json": "ea1240eb9c15570147d7f042b35e3ccc9e16bb32af42891b026ceea85dc40444",
+    "figures/anomaly_precision_recall_curve.png": "9d11a4123e1360b31b1c082fe7d036bc11e98f29f9367fd542ce7bff07691895",
+    "figures/anomaly_roc_curve.png": "a6bddf33efea8be6ac0515abde8ad93acc65a4293cd78c677a79829e607d5b18",
+    "injection_truth_distribution.csv": "0b3c91120856aaaa24efa6cb1af150de7f9e91d1085f6a23f0173f16cac810f5",
+    "isolation_forest.joblib": "36475eb24cadf8a35c33e67fe0581ee7b66ac455f87d2d3bf82f7f404295817e",
+    "resource_usage.json": "542c7e9f4ed63eb959544be95588197e20e6dbdf06975447efac90b8b9c9dfd3"
+  },
+  "datasets": {},
+  "completed_files": 14
+}

@@ -1,0 +1,12 @@
+case_id,emission_source,covered_keys,quantity,unit
+KERRY-TW-25,diesel,1,14161910.0,L
+KERRY-TW-25,diesel_wtt,1,14161910.0,L
+KERRY-TW-25,gasoline,1,42905.0,L
+KERRY-TW-25,natural_gas,1,0.0,m3
+REP-TW-25,contract_combustion,16132,172737.1901310021,L
+REP-TW-25,contract_wtt,16132,172737.1901310021,L
+REP-TW-25,diesel_wtt,61234,1438347.852058005,L
+REP-TW-25,offroad,2190,172623.42420000018,L
+REP-TW-25,refrigerant,72,2.0664029999999887,kg
+REP-TW-25,road,56874,1264853.634429995,L
+REP-TW-25,stationary,2170,870.7934279999992,L

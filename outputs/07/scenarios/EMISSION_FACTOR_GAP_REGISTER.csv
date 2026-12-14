@@ -1,0 +1,43 @@
+case_id,table,source,quantity,unit,original_id,prior_status,candidate,decision,missing_evidence,framework,scope,affected,priority,origin,scenario_schema_version
+REP-TW-25,packaging,PE,83924.534537008,kg,none,NO_MATCH,U37,CONDITIONAL_PROXY,"service specification / bill of materials: LDPE/LLDPE film (PE p6, UK25 D76)",ISO14064_1|ISO14067,3,S8a/S8b,P0,UK25,T05.2-2025-v1
+REP-TW-25,packaging,PP,35967.657658718,kg,none,NO_MATCH,U38,CONDITIONAL_PROXY,service specification / bill of materials: formed PP,ISO14064_1|ISO14067,3,S8a/S8b,P0,UK25,T05.2-2025-v1
+REP-TW-25,packaging,cushion,29973.048048932,kg,none,NO_MATCH,,HOLD,service specification / bill of materials: EPS/EPE unverified,ISO14064_1|ISO14067,3,S8a/S8b,P0,supplier/processor,T05.2-2025-v1
+REP-TW-25,packaging,legacy_box,771.56062137,kg,F31,HOLD,,HOLD,service specification / bill of materials: unknown grammage,ISO14064_1|ISO14067,3,S8a/S8b,P0,supplier/processor,T05.2-2025-v1
+REP-TW-25,packaging,legacy_film,7310.32,kg,none,NO_MATCH,U40,CONDITIONAL_PROXY,service specification / bill of materials: film mix,ISO14064_1|ISO14067,3,S8a/S8b,P0,UK25,T05.2-2025-v1
+REP-TW-25,packaging,tape,17983.828829359,kg,none,NO_MATCH,,HOLD,service specification / bill of materials: area and substrate missing,ISO14064_1|ISO14067,3,S8a/S8b,P0,supplier/processor,T05.2-2025-v1
+REP-TW-25,packaging,wood_dunnage,41962.267268504,kg,none,NO_MATCH,U39,CONDITIONAL_PROXY,service specification / bill of materials: unassembled wood,ISO14064_1|ISO14067,3,S8a/S8b,P0,UK25,T05.2-2025-v1
+REP-TW-25,waste,filter/specialist,181.8,kg,none,MISSING,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,general/incinerate,87713.997756,kg,F30,HOLD,I50,CONDITIONAL_PROXY,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,TWIP,T05.2-2025-v1
+REP-TW-25,waste,inert/landfill,6265.285554,kg,F32,HOLD,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,paper/recycle,62652.85554,kg,none,MISSING,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,plastic/incinerate,16707.428144,kg,F30,HOLD,I50,CONDITIONAL_PROXY,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,TWIP,T05.2-2025-v1
+REP-TW-25,waste,plastic/recycle,25061.142216,kg,none,MISSING,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,retired_pallet/reuse,8225,kg,none,MISSING,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,used_engine_oil/recycle,3451.4937,kg,none,MISSING,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,used_hydraulic_oil/recycle,557.28,kg,none,MISSING,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,used_tyre/recycle,12570,kg,none,MISSING,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,wood/reuse,10442.14259,kg,none,MISSING,,HOLD,"plant split, fossil C, methane, allocation, energy, excluded haul",ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,waste,plastic/incinerate,16707.428144,kg,F30,NO_MATCH,I49,CONDITIONAL_PROXY,composition verification,ISO14064_1|ISO14067,3,S8d,P0,TWIP,T05.2-2025-v1
+REP-TW-25,water,public sewer,1848.721,m3,none,NO_MATCH,U43,CONDITIONAL_PROXY,"actual technology, COD/BOD and sludge",ISO14064_1|ISO14067,3,S8f,P0,UK25,T05.2-2025-v1
+REP-TW-25,service_events,hydraulic_oil,720,L,none,NO_MATCH,U41,CONDITIONAL_PROXY,mineral design 0.86 kg/L T03; confirm grade,ISO14064_1|ISO14067,3,S8,P1,UK25,T05.2-2025-v1
+REP-TW-25,service_events,tyre,424,item,none,NO_MATCH,U42,SCENARIO_ONLY,"only worn mass, need new casing weight",ISO14064_1|ISO14067,3,S8,P1,UK25,T05.2-2025-v1
+REP-TW-25,service_events,filter,303,item,none,NO_MATCH,,HOLD,need media and housing BOM,ISO14064_1|ISO14067,3,S8,P1,supplier/processor,T05.2-2025-v1
+REP-TW-25,pallets,purchased,329,item,none,NO_MATCH,,HOLD,species/moisture/load/nails/repair/reuse fate; no capital classification,ISO14064_1|ISO14067,3,S8c,P0,supplier/processor,T05.2-2025-v1
+REP-TW-25,pallets,repairs,663,item,none,NO_MATCH,L51,SCENARIO_ONLY,species/moisture/load/nails/repair/reuse fate; no capital classification,ISO14064_1|ISO14067,3,S8c,P0,REPAIR,T05.2-2025-v1
+REP-TW-25,pallets,retired,329,item,none,NO_MATCH,,HOLD,species/moisture/load/nails/repair/reuse fate; no capital classification,ISO14064_1|ISO14067,3,S8c,P0,supplier/processor,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,electricity,45558823,kWh,F14,HISTORICAL_ONLY,F14,APPROVED_RESEARCH,"tariff, green power, upstream vintage",ISO14064_1,2,S4,P0,MO24,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,electricity,45558823,kWh,F28,HOLD,F28b,CONDITIONAL_PROXY,"tariff, green power, upstream vintage",ISO14064_1,3,S4,P0,HIST-CFP-2,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,electricity,45558823,kWh,F10,CONDITIONAL,F10,CONDITIONAL_PROXY,"tariff, green power, upstream vintage",ISO14064_1,2,S4,P0,GRID25,T05.2-2025-v1
+REP-TW-25,power,electricity,615348.353122,kWh,F14,HISTORICAL_ONLY,F14,APPROVED_RESEARCH,"tariff, green power, upstream vintage",ISO14064_1|ISO14083|ISO14067,2,S3/S4/S6/S7,P0,MO24,T05.2-2025-v1
+REP-TW-25,power,electricity,615348.353122,kWh,F28,HOLD,F28b,CONDITIONAL_PROXY,"tariff, green power, upstream vintage",ISO14064_1|ISO14083|ISO14067,3,S3/S4/S6/S7,P0,HIST-CFP-2,T05.2-2025-v1
+REP-TW-25,power,electricity,615348.353122,kWh,F10,CONDITIONAL,F10,CONDITIONAL_PROXY,"tariff, green power, upstream vintage",ISO14064_1|ISO14083|ISO14067,2,S3/S4/S6/S7,P0,GRID25,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,waste_incinerated,1430.04,t,F30,HOLD,,HOLD,KERRY facility and end-use evidence absent,ISO14064_1,3,blocked,P0,supplier/processor,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,waste_landfilled,28.41,t,F32,HOLD,,HOLD,KERRY facility and end-use evidence absent,ISO14064_1,3,blocked,P0,supplier/processor,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,wastewater_discharge_proxy,134090,m3,none,MISSING,,HOLD,KERRY facility and end-use evidence absent,ISO14064_1,3,blocked,P0,supplier/processor,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,diesel,14161910,L,F02,HOLD,,HOLD,KERRY facility and end-use evidence absent,ISO14064_1,1,blocked,P0,supplier/processor,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,diesel,14161910,L,F03,HOLD,,HOLD,KERRY facility and end-use evidence absent,ISO14064_1,1,blocked,P0,supplier/processor,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,gasoline,42905,L,F05,HOLD,F05,SCENARIO_ONLY,KERRY facility and end-use evidence absent,ISO14064_1,1,blocked,P0,Fguide,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,gasoline,42905,L,F06,HOLD,F06,SCENARIO_ONLY,KERRY facility and end-use evidence absent,ISO14064_1,1,blocked,P0,Fguide,T05.2-2025-v1
+KERRY-TW-25,public_activity_annual,gasoline,42905,L,F16,HOLD,F16,SCENARIO_ONLY,KERRY facility and end-use evidence absent,ISO14064_1,3,blocked,P0,HIST-CFP-2,T05.2-2025-v1
+REP-TW-25,journey,contractor,1477768.043741,tkm,F29,HOLD,,HOLD,carrier method and WTT,ISO14064_1|ISO14083|ISO14067,3,S0,P0,supplier/processor,T05.2-2025-v1
+REP-TW-25,power,unallocated_charge,32708.57104,kWh,F10,NOT_APPLICABLE,,HOLD,no vehicle link; org only,ISO14083|ISO14067,2,S3,P0,supplier/processor,T05.2-2025-v1

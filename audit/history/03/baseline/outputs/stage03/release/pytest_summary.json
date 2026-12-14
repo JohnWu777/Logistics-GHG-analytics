@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "name": "test_normalized_units[12,345-kg-mass-expected0]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_normalized_units[1.234-MWh-power-expected1]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_normalized_units[8500-m-distance-expected2]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_normalized_units[0-L-fuel-expected3]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_normalized_units[86-kg-indirect-expected4]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_invalid_fuel[-1-L]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_invalid_fuel[NaN-L]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_invalid_fuel[Infinity-L]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_invalid_fuel[2-kg]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_invalid_fuel[-L]",
+      "status": "PASS"
+    },
+    {
+      "name": "test_mass_fuel_requires_explicit_density",
+      "status": "PASS"
+    },
+    {
+      "name": "test_subseed_is_stable_and_isolated",
+      "status": "PASS"
+    },
+    {
+      "name": "test_public_annual_pool_has_true_zero_and_no_benchmark",
+      "status": "PASS"
+    },
+    {
+      "name": "test_quarantine_keeps_bad_foreign_key_and_original_row",
+      "status": "PASS"
+    },
+    {
+      "name": "test_bad_raw_unit_stays_visible",
+      "status": "PASS"
+    },
+    {
+      "name": "test_small_pipeline_and_byte_replay",
+      "status": "PASS"
+    },
+    {
+      "name": "test_reject_overload_and_false_empty",
+      "status": "PASS"
+    },
+    {
+      "name": "test_refrigerant_quarterly_recovery_and_continuity",
+      "status": "PASS"
+    }
+  ],
+  "errors": 0,
+  "failures": 0,
+  "skipped": 0,
+  "tests": 18
+}

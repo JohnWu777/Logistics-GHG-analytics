@@ -1,0 +1,7 @@
+control,vehicle_type,vehicles,case_id,activity_year,data_classification,source_version
+contractor,heavy,8,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+contractor,light,12,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+contractor,medium,16,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+operational,heavy,23,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+operational,light,55,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+operational,medium,46,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc

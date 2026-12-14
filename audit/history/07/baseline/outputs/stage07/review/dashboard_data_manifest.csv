@@ -1,0 +1,16 @@
+page,source,grain,available_mode,boundary
+00,PROJECT_STATE.md and reports,Stage,full and demo,projects and research limits
+01,Stage 07 scenario_results / scenario_scope_transitions,case-year and scenario,full and demo,Track A annual
+01,Stage 06 rep_operations.parquet,trip-month-home-route-vehicle,full,REP operational filters
+02,Stage 04 emission_inventory.parquet,activity and gas,full,Track A
+02,Stage 04 scenario_summary.csv,case-method-scope-source,full and demo,Track A
+03,Stage 05 service_carbon_intensity.csv,case-contract-boundary-year,full and demo,Track B
+03,Stage 05 transport_segment_emissions / shipment_carbon_footprint,trip-segment-ticket,full,Track B partial
+04,Stage 06 model_metrics / clustering / feature_importance,scheme-vehicle-model,full and demo,REP
+04,Stage 06 trusted Joblib / prediction archives,trip and scheme,full,REP and approved predeparture features
+05,Stage 07 annual_inputs.json,annual pools and bounded candidate activity,full and demo,S0-original
+05,Stage 07 waste and cost releases,case-scenario-stream,full and demo,no cleared emissions for waste
+06,Stage 02 registries + Stage 04 source/factor/GWP registers,source and formula,full and demo,2025 study methods
+06,Stage 04 ledger / Stage 05 joint keys,activity and ticket,full,same-case trace
+07,Stage 05 assigned emissions + Stage 06 ML + Stage 07 scenarios,trip-event and annual,full,REP separate Track A and B
+07,Stage 07 certified analysis snapshot,case-scenario-year,full and demo,REP annual scenario

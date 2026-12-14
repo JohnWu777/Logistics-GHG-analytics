@@ -1,0 +1,162 @@
+runtime,test,result,version
+pytest,test_archives,PASS,T05.2-2025-v1
+pytest,test_mapping,PASS,T05.2-2025-v1
+pytest,test_inverse[S0],PASS,T05.2-2025-v1
+pytest,test_inverse[S1],PASS,T05.2-2025-v1
+pytest,test_inverse[S2],PASS,T05.2-2025-v1
+pytest,test_inverse[S3],PASS,T05.2-2025-v1
+pytest,test_inverse[S4],PASS,T05.2-2025-v1
+pytest,test_inverse[S4a],PASS,T05.2-2025-v1
+pytest,test_inverse[S4b],PASS,T05.2-2025-v1
+pytest,test_inverse[S4c],PASS,T05.2-2025-v1
+pytest,test_inverse[S4d],PASS,T05.2-2025-v1
+pytest,test_inverse[S4e],PASS,T05.2-2025-v1
+pytest,test_inverse[S5],PASS,T05.2-2025-v1
+pytest,test_inverse[S6],PASS,T05.2-2025-v1
+pytest,test_inverse[S7],PASS,T05.2-2025-v1
+pytest,test_inverse[S8],PASS,T05.2-2025-v1
+pytest,test_inverse[S8a],PASS,T05.2-2025-v1
+pytest,test_inverse[S8b],PASS,T05.2-2025-v1
+pytest,test_inverse[S8c],PASS,T05.2-2025-v1
+pytest,test_inverse[S8d],PASS,T05.2-2025-v1
+pytest,test_inverse[S8e],PASS,T05.2-2025-v1
+pytest,test_inverse[S8f],PASS,T05.2-2025-v1
+pytest,test_inverse[S8-A],PASS,T05.2-2025-v1
+pytest,test_inverse[S8-B],PASS,T05.2-2025-v1
+pytest,test_inverse[S8-C],PASS,T05.2-2025-v1
+pytest,test_inverse[S8-D],PASS,T05.2-2025-v1
+pytest,test_inverse[S8-E],PASS,T05.2-2025-v1
+pytest,test_inverse[S8-F],PASS,T05.2-2025-v1
+pytest,test_inverse[S8_full],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[SCENARIO_IMPACT_COMPARISON],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[SCENARIO_ACTIVITY_CHANGES],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[SCENARIO_SCOPE_BRIDGE],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[COST_BENEFIT],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[MONTE_CARLO_SUMMARY],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[MONTE_CARLO_CONVERGENCE],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[EV_BREAK_EVEN],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[CIRCULARITY_SCENARIO_RESULTS],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[AVOIDED_EMISSIONS_SEPARATE_RESULTS],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[OAT_SENSITIVITY],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[INTEGRATED_CIRCULARITY],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[S4_RECONCILIATION],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[TWO_WAY],PASS,T05.2-2025-v1
+pytest,test_unchanged_fields[SUBSTITUTION_SENSITIVITY],PASS,T05.2-2025-v1
+pytest,test_keys,PASS,T05.2-2025-v1
+pytest,test_annual[P1-0],PASS,T05.2-2025-v1
+pytest,test_annual[P1-25],PASS,T05.2-2025-v1
+pytest,test_annual[P1-50],PASS,T05.2-2025-v1
+pytest,test_annual[P1-100],PASS,T05.2-2025-v1
+pytest,test_annual[P1-67],PASS,T05.2-2025-v1
+pytest,test_annual[P1-1],PASS,T05.2-2025-v1
+pytest,test_annual[P1-99],PASS,T05.2-2025-v1
+pytest,test_annual[P2-0],PASS,T05.2-2025-v1
+pytest,test_annual[P2-25],PASS,T05.2-2025-v1
+pytest,test_annual[P2-50],PASS,T05.2-2025-v1
+pytest,test_annual[P2-100],PASS,T05.2-2025-v1
+pytest,test_annual[P2-67],PASS,T05.2-2025-v1
+pytest,test_annual[P2-1],PASS,T05.2-2025-v1
+pytest,test_annual[P2-99],PASS,T05.2-2025-v1
+pytest,test_range[-0.01],PASS,T05.2-2025-v1
+pytest,test_range[0.101],PASS,T05.2-2025-v1
+pytest,test_range[NaN],PASS,T05.2-2025-v1
+pytest,test_range[Infinity],PASS,T05.2-2025-v1
+pytest,test_combined,PASS,T05.2-2025-v1
+pytest,test_circularity,PASS,T05.2-2025-v1
+pytest,test_adapter,PASS,T05.2-2025-v1
+pytest,test_published_inputs,PASS,T05.2-2025-v1
+pytest,test_reconcile_annual,PASS,T05.2-2025-v1
+Chrome,navigation,PASS,T05.2-2025-v1
+Chrome,REP,PASS,T05.2-2025-v1
+Chrome,intensity,PASS,T05.2-2025-v1
+Chrome,download,PASS,T05.2-2025-v1
+Chrome,KERRY,PASS,T05.2-2025-v1
+Chrome,case lock,PASS,T05.2-2025-v1
+Chrome,KERRY S2,PASS,T05.2-2025-v1
+Chrome,P2 KERRY,PASS,T05.2-2025-v1
+Chrome,P2 REP,PASS,T05.2-2025-v1
+Chrome,reset,PASS,T05.2-2025-v1
+Chrome,sankey,PASS,T05.2-2025-v1
+Chrome,gas tool,PASS,T05.2-2025-v1
+Chrome,chain,PASS,T05.2-2025-v1
+Chrome,cfp,PASS,T05.2-2025-v1
+Chrome,subcontract,PASS,T05.2-2025-v1
+Chrome,trace,PASS,T05.2-2025-v1
+Chrome,packaging,PASS,T05.2-2025-v1
+Chrome,coverage,PASS,T05.2-2025-v1
+Chrome,waste weight and carbon,PASS,T05.2-2025-v1
+Chrome,Kerry service blocked,PASS,T05.2-2025-v1
+Chrome,Kerry scenario blocked,PASS,T05.2-2025-v1
+Chrome,S0 initial,PASS,T05.2-2025-v1
+Chrome,preset Low,PASS,T05.2-2025-v1
+Chrome,saving Low,PASS,T05.2-2025-v1
+Chrome,preset High,PASS,T05.2-2025-v1
+Chrome,saving High,PASS,T05.2-2025-v1
+Chrome,preset Middle,PASS,T05.2-2025-v1
+Chrome,saving Middle,PASS,T05.2-2025-v1
+Chrome,custom saving,PASS,T05.2-2025-v1
+Chrome,rate retained,PASS,T05.2-2025-v1
+Chrome,activity fixed,PASS,T05.2-2025-v1
+Chrome,P2 saving,PASS,T05.2-2025-v1
+Chrome,S4 download,PASS,T05.2-2025-v1
+Chrome,scope bar 1,PASS,T05.2-2025-v1
+Chrome,scope bar 2,PASS,T05.2-2025-v1
+Chrome,scope bar 3,PASS,T05.2-2025-v1
+Chrome,S0 reset,PASS,T05.2-2025-v1
+Chrome,S0 rate,PASS,T05.2-2025-v1
+Chrome,case separation,PASS,T05.2-2025-v1
+Chrome,S0 selection,PASS,T05.2-2025-v1
+Chrome,S1 selection,PASS,T05.2-2025-v1
+Chrome,S2 selection,PASS,T05.2-2025-v1
+Chrome,S3 selection,PASS,T05.2-2025-v1
+Chrome,S4 selection,PASS,T05.2-2025-v1
+Chrome,S4a selection,PASS,T05.2-2025-v1
+Chrome,S4b selection,PASS,T05.2-2025-v1
+Chrome,S4c selection,PASS,T05.2-2025-v1
+Chrome,S4d selection,PASS,T05.2-2025-v1
+Chrome,S4e selection,PASS,T05.2-2025-v1
+Chrome,S5 selection,PASS,T05.2-2025-v1
+Chrome,S6 selection,PASS,T05.2-2025-v1
+Chrome,S7 selection,PASS,T05.2-2025-v1
+Chrome,S8 selection,PASS,T05.2-2025-v1
+Chrome,S8a selection,PASS,T05.2-2025-v1
+Chrome,S8b selection,PASS,T05.2-2025-v1
+Chrome,S8c selection,PASS,T05.2-2025-v1
+Chrome,S8d selection,PASS,T05.2-2025-v1
+Chrome,S8e selection,PASS,T05.2-2025-v1
+Chrome,S8f selection,PASS,T05.2-2025-v1
+Chrome,S8-A selection,PASS,T05.2-2025-v1
+Chrome,S8-B selection,PASS,T05.2-2025-v1
+Chrome,S8-C selection,PASS,T05.2-2025-v1
+Chrome,S8-D selection,PASS,T05.2-2025-v1
+Chrome,S8-E selection,PASS,T05.2-2025-v1
+Chrome,S8-F selection,PASS,T05.2-2025-v1
+Chrome,no EV,PASS,T05.2-2025-v1
+Chrome,combined comparison,PASS,T05.2-2025-v1
+Chrome,S8 historical child,PASS,T05.2-2025-v1
+Chrome,S8 current child,PASS,T05.2-2025-v1
+Chrome,comparison download,PASS,T05.2-2025-v1
+Chrome,Tornado,PASS,T05.2-2025-v1
+Chrome,S6,PASS,T05.2-2025-v1
+Chrome,S3 sign,PASS,T05.2-2025-v1
+Chrome,high,PASS,T05.2-2025-v1
+Chrome,chain base,PASS,T05.2-2025-v1
+Chrome,REP filters retained,PASS,T05.2-2025-v1
+Chrome,CFP P2 base,PASS,T05.2-2025-v1
+Chrome,registry,PASS,T05.2-2025-v1
+Chrome,locator,PASS,T05.2-2025-v1
+Chrome,letter,PASS,T05.2-2025-v1
+Chrome,grid PDF,PASS,T05.2-2025-v1
+Chrome,status filter,PASS,T05.2-2025-v1
+Chrome,page 1,PASS,T05.2-2025-v1
+Chrome,page 4,PASS,T05.2-2025-v1
+Chrome,page 5,PASS,T05.2-2025-v1
+Chrome,page 7,PASS,T05.2-2025-v1
+Chrome,page 0,PASS,T05.2-2025-v1
+Chrome,overview drilldown,PASS,T05.2-2025-v1
+Chrome,KERRY overview link,PASS,T05.2-2025-v1
+Chrome,no runtime errors,PASS,T05.2-2025-v1
+Node,29 assertions · adapter/test.mjs,PASS,T05.2-2025-v1
+TypeScript,tsc --noEmit,PASS,T05.2-2025-v1
+Vite,pnpm run build,PASS,T05.2-2025-v1
+Mac,replay data and adapter SHA-256,PASS,T05.2-2025-v1

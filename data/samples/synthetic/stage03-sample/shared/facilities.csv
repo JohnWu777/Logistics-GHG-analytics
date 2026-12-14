@@ -1,0 +1,7 @@
+facility_id,label,control,service,valid_from,valid_to,case_id,source_id,data_class
+H01,Fictitious site H01,operational,ambient_road,2025-01-01,2025-12-31,REP-TW-25,REP-DESIGN-V1,SYNTHETIC
+H02,Fictitious site H02,operational,ambient_road,2025-01-01,2025-12-31,REP-TW-25,REP-DESIGN-V1,SYNTHETIC
+H03,Fictitious site H03,operational,ambient_road,2025-01-01,2025-12-31,REP-TW-25,REP-DESIGN-V1,SYNTHETIC
+H04,Fictitious site H04,operational,ambient_road,2025-01-01,2025-12-31,REP-TW-25,REP-DESIGN-V1,SYNTHETIC
+H05,Fictitious site H05,operational,ambient_road,2025-01-01,2025-12-31,REP-TW-25,REP-DESIGN-V1,SYNTHETIC
+H06,Fictitious site H06,operational,ambient_road,2025-01-01,2025-12-31,REP-TW-25,REP-DESIGN-V1,SYNTHETIC

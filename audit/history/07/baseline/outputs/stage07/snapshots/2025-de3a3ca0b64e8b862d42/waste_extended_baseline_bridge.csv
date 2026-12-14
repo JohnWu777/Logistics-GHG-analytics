@@ -1,0 +1,5 @@
+﻿case_id,track,original_baseline,extended_baseline,original_kg,added_waste_kg,extended_kg,status,limitation
+KERRY-TW-25,A,S0-original,S0-waste-extended,73929736.97840875,,,NOT CALCULATED,需第三方處理憑證與適用係數；B3 另需同界來源和分配依據
+REP-TW-25,A,S0-original,S0-waste-extended,5285370.229145171,,,NOT CALCULATED,需第三方處理憑證與適用係數；B3 另需同界來源和分配依據
+KERRY-TW-25,B3,S0-original,S0-waste-extended,,,,NOT CALCULATED,需可歸屬本服務的處理量、適用係數、及分配依據
+REP-TW-25,B3,S0-original,S0-waste-extended,5150373.834565061,,,NOT CALCULATED,需可歸屬本服務的處理量、適用係數、及分配依據

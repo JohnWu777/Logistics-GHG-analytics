@@ -1,0 +1,229 @@
+case_id,scenario,level,year,lineage,framework,reason,common_road_l,common_station_kwh,unallocated_kwh,allocation,collection
+REP-TW-25,S0,base,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S0,base,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S0,base,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S1,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S1,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S1,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S1,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1201610.9527085,582639.782082,32708.57104,annual only,all
+REP-TW-25,S1,middle,2025,SYNTHETIC,ISO14083,common known pools only,1201610.9527085,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S1,middle,2025,SYNTHETIC,ISO14067,common known pools only,1201610.9527085,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S1,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1138368.270987,582639.782082,32708.57104,annual only,all
+REP-TW-25,S1,high,2025,SYNTHETIC,ISO14083,common known pools only,1138368.270987,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S1,high,2025,SYNTHETIC,ISO14067,common known pools only,1138368.270987,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S2,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S2,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S2,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S2,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1223792.0636533,582639.782082,32708.57104,annual only,all
+REP-TW-25,S2,middle,2025,SYNTHETIC,ISO14083,common known pools only,1223792.0636533,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S2,middle,2025,SYNTHETIC,ISO14067,common known pools only,1223792.0636533,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S2,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1223792.0636533,582639.782082,32708.57104,annual only,all
+REP-TW-25,S2,high,2025,SYNTHETIC,ISO14083,common known pools only,1223792.0636533,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S2,high,2025,SYNTHETIC,ISO14067,common known pools only,1223792.0636533,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S3,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S3,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S3,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S3,middle,2025,SYNTHETIC,ISO14064_1,EV upstream UNKNOWN,1252866.0830547,582639.782082,32708.57104,annual only,all
+REP-TW-25,S3,middle,2025,SYNTHETIC,ISO14083,EV upstream UNKNOWN,1252866.0830547,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S3,middle,2025,SYNTHETIC,ISO14067,EV upstream UNKNOWN,1252866.0830547,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S3,high,2025,SYNTHETIC,ISO14064_1,EV upstream UNKNOWN,1240878.5316794,582639.782082,32708.57104,annual only,all
+REP-TW-25,S3,high,2025,SYNTHETIC,ISO14083,EV upstream UNKNOWN,1240878.5316794,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S3,high,2025,SYNTHETIC,ISO14067,EV upstream UNKNOWN,1240878.5316794,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S4,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S4,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,538941.79842585,32708.57104,annual only,all
+REP-TW-25,S4,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,538941.79842585,32708.57104,annual only,excluded
+REP-TW-25,S4,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,538941.79842585,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,495243.8147697,32708.57104,annual only,all
+REP-TW-25,S4,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,495243.8147697,32708.57104,annual only,excluded
+REP-TW-25,S4,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,495243.8147697,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S5,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S5,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S5,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S5,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S5,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S5,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S5,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S5,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S5,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S6,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S6,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S6,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S6,middle,2025,SYNTHETIC,ISO14064_1,EV upstream UNKNOWN,1152872.7825617,538941.79842585,32708.57104,annual only,all
+REP-TW-25,S6,middle,2025,SYNTHETIC,ISO14083,EV upstream UNKNOWN,1152872.7825617,538941.79842585,32708.57104,annual only,excluded
+REP-TW-25,S6,middle,2025,SYNTHETIC,ISO14067,EV upstream UNKNOWN,1152872.7825617,538941.79842585,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S6,high,2025,SYNTHETIC,ISO14064_1,EV upstream UNKNOWN,1082977.6780921,495243.8147697,32708.57104,annual only,all
+REP-TW-25,S6,high,2025,SYNTHETIC,ISO14083,EV upstream UNKNOWN,1082977.6780921,495243.8147697,32708.57104,annual only,excluded
+REP-TW-25,S6,high,2025,SYNTHETIC,ISO14067,EV upstream UNKNOWN,1082977.6780921,495243.8147697,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S6_core,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S6_core,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S6_core,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S6_core,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1162602.4604707,538941.79842585,32708.57104,annual only,all
+REP-TW-25,S6_core,middle,2025,SYNTHETIC,ISO14083,common known pools only,1162602.4604707,538941.79842585,32708.57104,annual only,excluded
+REP-TW-25,S6_core,middle,2025,SYNTHETIC,ISO14067,common known pools only,1162602.4604707,538941.79842585,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S6_core,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1101412.857288,495243.8147697,32708.57104,annual only,all
+REP-TW-25,S6_core,high,2025,SYNTHETIC,ISO14083,common known pools only,1101412.857288,495243.8147697,32708.57104,annual only,excluded
+REP-TW-25,S6_core,high,2025,SYNTHETIC,ISO14067,common known pools only,1101412.857288,495243.8147697,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7,middle,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7,middle,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7,high,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7,high,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7a,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7a,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7a,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7a,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7a,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7a,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7a,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7a,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7a,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7b,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7b,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7b,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7b,middle,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7b,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7b,middle,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7b,high,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7b,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7b,high,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7c,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7c,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7c,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7c,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7c,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7c,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7c,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7c,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7c,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7d,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7d,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7d,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7d,middle,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7d,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7d,middle,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7d,high,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7d,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7d,high,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7e,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7e,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7e,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7e,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7e,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7e,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7e,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7e,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7e,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7f,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7f,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7f,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7f,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7f,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7f,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7f,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7f,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7f,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4a,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S4a,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S4a,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4a,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,575343.29141193,32708.57104,annual only,all
+REP-TW-25,S4a,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,575343.29141193,32708.57104,annual only,excluded
+REP-TW-25,S4a,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,575343.29141193,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4a,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,568046.80074186,32708.57104,annual only,all
+REP-TW-25,S4a,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,568046.80074186,32708.57104,annual only,excluded
+REP-TW-25,S4a,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,568046.80074186,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4b,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S4b,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S4b,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4b,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,574300.93560192,32708.57104,annual only,all
+REP-TW-25,S4b,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,574300.93560192,32708.57104,annual only,excluded
+REP-TW-25,S4b,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,574300.93560192,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4b,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,565962.08912184,32708.57104,annual only,all
+REP-TW-25,S4b,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,565962.08912184,32708.57104,annual only,excluded
+REP-TW-25,S4b,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,565962.08912184,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4c,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S4c,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S4c,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4c,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,570071.80498123,32708.57104,annual only,all
+REP-TW-25,S4c,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,570071.80498123,32708.57104,annual only,excluded
+REP-TW-25,S4c,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,570071.80498123,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4c,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,557503.82788045,32708.57104,annual only,all
+REP-TW-25,S4c,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,557503.82788045,32708.57104,annual only,excluded
+REP-TW-25,S4c,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,557503.82788045,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4d,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S4d,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S4d,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4d,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,572356.89172682,32708.57104,annual only,all
+REP-TW-25,S4d,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,572356.89172682,32708.57104,annual only,excluded
+REP-TW-25,S4d,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,572356.89172682,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4d,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,562074.00137164,32708.57104,annual only,all
+REP-TW-25,S4d,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,562074.00137164,32708.57104,annual only,excluded
+REP-TW-25,S4d,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,562074.00137164,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4e,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S4e,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S4e,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4e,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,579512.71465197,32708.57104,annual only,all
+REP-TW-25,S4e,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,579512.71465197,32708.57104,annual only,excluded
+REP-TW-25,S4e,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,579512.71465197,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S4e,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,576385.64722194,32708.57104,annual only,all
+REP-TW-25,S4e,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,576385.64722194,32708.57104,annual only,excluded
+REP-TW-25,S4e,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,576385.64722194,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-A,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-A,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-A,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-A,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-A,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-A,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-A,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-A,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-A,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-B,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-B,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-B,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-B,middle,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-B,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-B,middle,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-B,high,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-B,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-B,high,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-C,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-C,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-C,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-C,middle,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-C,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-C,middle,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-C,high,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-C,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-C,high,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-D,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-D,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-D,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-D,middle,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-D,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-D,middle,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-D,high,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-D,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-D,high,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-E,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-E,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-E,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-E,middle,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-E,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-E,middle,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-E,high,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-E,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-E,high,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-F,low,2025,SYNTHETIC,ISO14064_1,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-F,low,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-F,low,2025,SYNTHETIC,ISO14067,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-F,middle,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-F,middle,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-F,middle,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse
+REP-TW-25,S7-F,high,2025,SYNTHETIC,ISO14064_1,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,all
+REP-TW-25,S7-F,high,2025,SYNTHETIC,ISO14083,common known pools only,1264853.63443,582639.782082,32708.57104,annual only,excluded
+REP-TW-25,S7-F,high,2025,SYNTHETIC,ISO14067,destination or substitute UNKNOWN,1264853.63443,582639.782082,32708.57104,annual only,without recycle/reuse

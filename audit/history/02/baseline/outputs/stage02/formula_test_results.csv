@@ -1,0 +1,58 @@
+﻿test_id,formula_id,case_id,inputs,expected,actual,unit,abs_tol,result
+heat,Q01,TEST,"1 L × 8636 kcal/L；4,186.8 J/kcal",3.61572048e-05,3.61572048e-05,TJ,1e-13,PASS
+heat_gasoline,Q01,TEST,"1 L × 7586 kcal/L；4,186.8 J/kcal",3.17610648e-05,3.17610648e-05,TJ,1e-13,PASS
+diesel_CO2,Q02,TEST,1 TJ × F01 × AR6-CO2,74100,74100.0,kgCO2e,1e-08,PASS
+diesel_CH4-fossil,Q02,TEST,1 TJ × F02 × AR6-CH4-fossil,116.22,116.22,kgCO2e,1e-08,PASS
+diesel_N2O,Q02,TEST,1 TJ × F03 × AR6-N2O,1064.7,1064.7,kgCO2e,1e-08,PASS
+gasoline_CO2,Q02,TEST,1 TJ × F04 × AR6-CO2,69300,69300.0,kgCO2e,1e-08,PASS
+gasoline_CH4-fossil,Q02,TEST,1 TJ × F05 × AR6-CH4-fossil,745,745.0,kgCO2e,1e-08,PASS
+gasoline_N2O,Q02,TEST,1 TJ × F06 × AR6-N2O,2184,2184.0,kgCO2e,1e-08,PASS
+fixed_CO2,Q02,TEST,1 TJ × F07 × AR6-CO2,74100,74100.0,kgCO2e,1e-08,PASS
+fixed_CH4-fossil,Q02,TEST,1 TJ × F08 × AR6-CH4-fossil,89.4,89.4,kgCO2e,1e-08,PASS
+fixed_N2O,Q02,TEST,1 TJ × F09 × AR6-N2O,163.8,163.79999999999998,kgCO2e,1e-08,PASS
+offroad_CO2,Q02,TEST,1 TJ × F19 × AR6-CO2,74100,74100.0,kgCO2e,1e-08,PASS
+offroad_CH4-fossil,Q02,TEST,1 TJ × F20 × AR6-CH4-fossil,123.67,123.67000000000002,kgCO2e,1e-08,PASS
+offroad_N2O,Q02,TEST,1 TJ × F21 × AR6-N2O,7807.8,7807.8,kgCO2e,1e-08,PASS
+diesel_litres,Q01/Q02,TEST,Fguide p40 範例：1800 L、8642 kcal/L、74100 kg/TJ,4.826,4.825998588528,tCO2,5e-05,PASS
+gasoline_litres,Q01/Q02,TEST,Fguide p40 範例：2000 L、7609 kcal/L、69300 kg/TJ,4.4154,4.415430262319999,tCO2,5e-05,PASS
+power,Q03,TEST,100 kWh × 0.466,46.6,46.6,kgCO2e,1e-08,PASS
+carbon,Q04,TEST,10 L × 0.8 kg/L × 0.75 × 0.9 = 5.4 kg C,19.8,19.8,kgCO2,1e-08,PASS
+refrigerant,Q05,TEST,10+20+5−2−8−22,3,3,kg,1e-08,PASS
+charge,Q05,TEST,從瓶初充4 kg；總存量不變,0,0,kg,1e-08,PASS
+recovery,Q05,TEST,設備回收5至瓶，另退役攜出2 kg,0,0,kg,1e-08,PASS
+precharged,Q05,TEST,新設備自外攜入8 kg，期末設備增8,0,0,kg,1e-08,PASS
+leak_rate,Q06,TEST,10 kg × 2%/年 × 0.5年，HFC-134a AR6,153,153.0,kgCO2e,1e-08,PASS
+carrier,Q07,TEST,10 × F29（台帳分母）,1.31,1.31,kgCO2e,1e-08,PASS
+wtt,Q08,TEST,10 × F15（台帳分母）,6.77,6.7700000000000005,kgCO2e,1e-08,PASS
+waste,Q09,TEST,2 × F30（台帳分母）,680,680.0,kgCO2e,1e-08,PASS
+package,Q09,TEST,5 × F31（台帳分母）,5.5,5.5,kgCO2e,1e-08,PASS
+segments,Q10,TEST,10km×3t + 20km×2t + 10km×0t,70,70.0,tkm,1e-08,PASS
+ticket,Q10,TEST,首票2t經10+20km,60,60.0,tkm,1e-08,PASS
+vehicle,Q10,TEST,10km共載、20km單載、10km空車,40,40,km,1e-08,PASS
+loaded,Q10,TEST,10km共載、20km單載、10km空車,30,30,km,1e-08,PASS
+empty_km,Q10,TEST,10km共載、20km單載、10km空車,10,10,km,1e-08,PASS
+utilization,Q11,TEST,70 tkm / 160 可用tkm,0.4375,0.4375,比例,1e-08,PASS
+empty_rate,Q11,TEST,10/40,0.25,0.25,比例,1e-08,PASS
+economy,Q11,TEST,40km/8L,5,5.0,km/L,1e-08,PASS
+segment_fuel,Q12,TEST,8L按10:20:10km配置，中段,4,4.0,L,1e-08,PASS
+shared,Q13,TEST,首段9kg按2:1，第二票,3,3.0,kgCO2e,1e-08,PASS
+empty,Q13,TEST,空車7kg按60:10，首票,6,6.0,kgCO2e,1e-08,PASS
+round_trip,Q13,TEST,票A=6+6+6；票B=3+1,18,18.0,kgCO2e,1e-08,PASS
+conserve,Q13,TEST,源池9+6+7；兩票18及4,1,True,bool,1e-08,PASS
+hub,Q14,TEST,100 kWh×0.466，作業量3:2，第一票,27.96,27.96,kgCO2e,1e-08,PASS
+chain,Q15,TEST,TTW 12 + WTT 3,15,15.0,kgCO2e,1e-08,PASS
+intensity,Q16,TEST,35 kg 同界／70 tkm,0.5,0.5,kgCO2e/tkm,1e-08,PASS
+label,Q17,TEST,765 mg/(kg·km),0.765,0.765,kgCO2e/tkm,1e-08,PASS
+precision,Q17,TEST,764.6 mg/(kg·km),0.7646,0.7646,kgCO2e/tkm,1e-08,PASS
+missing,Q03,TEST,NULL kWh,ValueError,ValueError,拒算,1e-08,PASS
+nonfinite,Q01,TEST,NaN L,ValueError,ValueError,拒算,1e-08,PASS
+denominator,Q16,TEST,0 tkm,ValueError,ValueError,拒算,1e-08,PASS
+no_driver,Q13,TEST,空貨池權重0,ValueError,ValueError,拒算,1e-08,PASS
+double_gwp,Q03,TEST,CO2e 再乘GWP,ValueError,ValueError,拒算,1e-08,PASS
+double_stage,Q15,TEST,重複TTW,ValueError,ValueError,拒算,1e-08,PASS
+missing_stage,Q15,TEST,缺WTT,ValueError,ValueError,拒算,1e-08,PASS
+overload,Q10,TEST,3t荷重，容量2t,ValueError,ValueError,拒算,1e-08,PASS
+negative_balance,Q05,TEST,期末存量>可用流入,ValueError,ValueError,拒算,1e-08,PASS
+duplicate,Q02/Q04,TEST,同一來源氣體兩種方法,ValueError,ValueError,拒算,1e-08,PASS
+cases,Q16,TEST,跨案例,ValueError,ValueError,拒算,1e-08,PASS
+tracks,Q16,TEST,跨軌,ValueError,ValueError,拒算,1e-08,PASS

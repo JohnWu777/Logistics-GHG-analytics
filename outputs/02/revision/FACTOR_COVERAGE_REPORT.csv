@@ -1,0 +1,5 @@
+pool,total,unit,included,fraction,limit
+packaging,607542.8416,kg,558814.40410034,0.91979423645034,supply proxy
+treatment,233828.4255,kg,104421.4259,0.44657284791921,at least one gas only
+sewer,1848.721,m3,1848.721,1,public sewer proxy
+pallet,329,item,0,0,screening only

@@ -1,0 +1,9 @@
+area,decision,input,condition
+own_diesel,REUSE,56874 own observations,exclude contractor and T03 synthetic sidecars
+forecasts,REUSE,Stage06 original labels and split,retain time and unseen vehicle limitations
+PCA_KMeans,REUSE,original operational features,recompute carbon profiles separately
+anomaly_quantiles,REUSE,original truth and P05 P50 P95,validate under original domain only
+carbon_KPI,UPDATE,journey and shipment ledgers,choose framework boundary and intensity denominator
+new_model_domain,BLOCKED,contractor and new sidecars,independent approval and external validation
+enterprise,BLOCKED,KERRY annual only,trip-level evidence and legal use required
+start,CONDITIONAL,verified Task03 version,explicit Task04 authorization and frozen features labels population splits and objectives

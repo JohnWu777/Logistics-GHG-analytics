@@ -1,0 +1,143 @@
+model,feature,coefficient_l,predictor_scale,case_id,activity_year,data_classification,source_version
+M1,planned_km,22.38455925,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_order_t,2.99191167905,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_stops,0.375006047215,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,age_years,0.67112793209,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_order_capacity_ratio,-2.40994807894,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_empty_return,-0.892103426086,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,weekday_sin,0.0261067054537,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,weekday_cos,0.0120725618265,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,annual_sin,-0.0102981237362,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,annual_cos,0.0374223275705,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H01>H02>H03>H01,-3.1561381848,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H01>H02>H04>H01,5.09224535189,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H01>H02>H05>H01,4.79590885274,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H01>H02>H06>H01,1.4180387954,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H01>H03>H01,-0.444084244852,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H01>H04>H01,1.36085394565,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H01>H05>H01,1.49227016712,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H01>H06>H01,-0.630715046014,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H01>H02,0.964009845858,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H01>H03>H02,-1.96002232097,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H01>H04>H02,1.95878881436,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H01>H05>H02,1.55496830077,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H01>H06>H02,-0.742964493666,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H03>H02,-0.180280688426,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H04>H02,-0.643721344079,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H05>H02,-1.02624955577,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H02>H06>H02,-1.00809276637,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H01>H03,0.411798349465,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H02>H03,0.696772890962,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H04>H01>H03,-0.847084344121,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H04>H02>H03,-1.11671268215,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H04>H03,3.34408052911,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H04>H05>H03,-2.3058027802,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H04>H06>H03,-1.26427555028,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H05>H03,-1.66656238928,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H03>H06>H03,0.4311612824,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H01>H04,-0.195410772282,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H02>H04,2.10735609828,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H03>H01>H04,-0.656525804654,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H03>H02>H04,-1.29481840112,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H03>H04,1.85492836066,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H03>H05>H04,-0.799125465616,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H03>H06>H04,-1.24613774922,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H05>H04,-0.368731792797,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H04>H06>H04,-0.460577239607,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H01>H05,-0.809386976856,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H02>H05,1.0818069403,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H03>H05,-0.505526837892,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H04>H05,-0.700282878671,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H06>H01>H05,-1.02851706774,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H06>H02>H05,1.75712663408,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H06>H03>H05,-0.714097566059,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H06>H04>H05,-0.363739092359,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H05>H06>H05,1.44713410178,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H01>H06,-1.00766994373,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H02>H06,1.40462278396,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H03>H06,-1.06670804449,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H04>H06,0.837416444066,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H05>H01>H06,-0.592138815453,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H05>H02>H06,1.99614134521,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H05>H03>H06,0.128229861339,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H05>H04>H06,-0.512774166047,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,planned_route_H06>H05>H06,0.334213518254,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,home_id_H02,-1.0835642083,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,home_id_H03,-2.31662469409,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,home_id_H04,-1.05904276635,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,home_id_H05,0.164517256587,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,home_id_H06,1.52133298312,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,vehicle_type_light,-31.2705069578,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,vehicle_type_medium,-27.7925816282,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M1,(intercept),51.3876175781,intercept,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_km,22.3847857862,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_order_t,2.99462446866,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_stops,0.374921966722,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,age_years,0.671075180838,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_order_capacity_ratio,-2.41171694314,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_empty_return,-0.892215273233,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,weekday_sin,0.0261403563232,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,weekday_cos,0.0120469645702,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,annual_sin,-0.0102861414207,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,annual_cos,0.0374169187696,one standardized SD,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H01>H02>H03>H01,-3.15300517592,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H01>H02>H04>H01,5.09162187011,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H01>H02>H05>H01,4.79488409371,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H01>H02>H06>H01,1.41774812434,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H01>H03>H01,-0.443494938685,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H01>H04>H01,1.36177603849,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H01>H05>H01,1.4935826105,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H01>H06>H01,-0.629787417904,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H01>H02,0.964115641657,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H01>H03>H02,-1.95844479556,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H01>H04>H02,1.95657326859,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H01>H05>H02,1.55317382233,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H01>H06>H02,-0.742597802679,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H03>H02,-0.179674993746,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H04>H02,-0.643480419304,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H05>H02,-1.02587470633,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H02>H06>H02,-1.00771680444,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H01>H03,0.411506874798,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H02>H03,0.696466378026,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H04>H01>H03,-0.84739599079,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H04>H02>H03,-1.11648980073,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H04>H03,3.34341274804,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H04>H05>H03,-2.30413315616,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H04>H06>H03,-1.26383265988,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H05>H03,-1.66663362394,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H03>H06>H03,0.430802483706,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H01>H04,-0.195534762565,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H02>H04,2.10809626762,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H03>H01>H04,-0.656619064229,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H03>H02>H04,-1.2946426911,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H03>H04,1.85450043831,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H03>H05>H04,-0.799036642936,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H03>H06>H04,-1.24595145921,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H05>H04,-0.368869647524,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H04>H06>H04,-0.460808779692,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H01>H05,-0.809156609839,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H02>H05,1.08225788838,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H03>H05,-0.505395504924,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H04>H05,-0.700274659818,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H06>H01>H05,-1.02775651128,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H06>H02>H05,1.75624762396,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H06>H03>H05,-0.714059773787,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H06>H04>H05,-0.363972151494,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H05>H06>H05,1.44675584819,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H01>H06,-1.00709297489,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H02>H06,1.40441237899,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H03>H06,-1.06610388392,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H04>H06,0.837384061513,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H05>H01>H06,-0.591619559989,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H05>H02>H06,1.99453031438,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H05>H03>H06,0.127909100692,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H05>H04>H06,-0.512580105185,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,planned_route_H06>H05>H06,0.334265428445,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,home_id_H02,-1.08392663042,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,home_id_H03,-2.31629655033,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,home_id_H04,-1.05886614289,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,home_id_H05,0.164646057061,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,home_id_H06,1.5211050025,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,vehicle_type_light,-31.2500126101,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,vehicle_type_medium,-27.7771132864,dummy vs reference level,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+M2,(intercept),51.3693845061,intercept,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc

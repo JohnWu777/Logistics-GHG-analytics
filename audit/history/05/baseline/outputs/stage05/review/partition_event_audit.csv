@@ -1,0 +1,2 @@
+case_id,trips_crossing_months,trips_crossing_days,completed_shipments,cross_site_shipments,events_outside_business_month,status
+REP-TW-25,0,0,607522,607522,0,PASS

@@ -1,0 +1,5 @@
+﻿group,parameter,treatment,dependence,evidence
+activity,固定已履行需求與同界 tkm,固定,本次不抽樣；保留同車與同月實際活動群組,Stage 03–05
+factor,grid_factor,探索性均勻 0.35–0.60 kg/kWh,每次全年共用；不擾動 F28b 或未知係數,F10 為基準；端點為研究假設
+model,Stage 06 逐趟預測誤差,未納入年度情境,年度活動用模擬實耗；分位數可供模型頁與趟次查閱,Stage 06F
+implementation,S1 / S3 / S4 / S5 年度達成度,低 0、高為候選上限，均勻設計抽樣,同一專案執行分位共用，各地點月份保持相依；電耗獨立設計,Stage 06H 探索範圍；S2 固定中案

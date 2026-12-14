@@ -1,0 +1,19 @@
+tests/test_stage02_methodology.py (exit 0)
+Formula cases=57, failures=[]
+
+tests/test_stage02_schema.py (exit 0)
+test_benchmark_separation (__main__.SchemaTests.test_benchmark_separation) ... ok
+test_business_grain (__main__.SchemaTests.test_business_grain) ... ok
+test_cross_case_foreign_key (__main__.SchemaTests.test_cross_case_foreign_key) ... ok
+test_dictionary_matches_actual_ddl (__main__.SchemaTests.test_dictionary_matches_actual_ddl) ... ok
+test_duplicate_segment_sequence (__main__.SchemaTests.test_duplicate_segment_sequence) ... ok
+test_foreign_source (__main__.SchemaTests.test_foreign_source) ... ok
+test_null_and_negative (__main__.SchemaTests.test_null_and_negative) ... ok
+test_stage02_registries (__main__.SchemaTests.test_stage02_registries) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.016s
+
+OK
+
+Stage 02 test exit: 0

@@ -1,0 +1,11 @@
+{
+  "version": "T05-2025-v1",
+  "base": "a514d69627ab752647826bf202f6deab0bc6e064",
+  "manifest": "releases/task05/2025-v1/TASK05_RELEASE_MANIFEST.csv",
+  "manifest_sha256": "d9ae28883b3a98c028a66c42bce258a1b983177844a98d4b359f2c5081d5cbfd",
+  "local_zip": "releases/task05/Dashboard_Data_T05_2025-v1.zip",
+  "zip_sha256": "e8a4bef6243072be84ad55e621311383c5096d57419667634265cfe9a8292fbc",
+  "dashboard_index": "releases/task05/2025-v1/dashboard_data/dataset_index.json",
+  "files": 166,
+  "status": "CONDITIONAL"
+}

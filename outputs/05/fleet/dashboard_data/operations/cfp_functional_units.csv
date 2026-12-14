@@ -1,0 +1,2 @@
+case_id,tonnes,trips,avg_trip_km,engineering_tkm,n22_tkm,n21_tkm,standard_tkm,contract_type,data_class,pcr_current,period
+REP-TW-25,189857.138000,64637,109.71320711047852,12492587.624365,20829835.502796702,,,LTL,SYNTHETIC,UNVERIFIED,2025

@@ -1,0 +1,75 @@
+case_id,month,emission_source,quantity,unit,record_count,reason,activity_index,calculation_status
+KERRY-TW-25,,contracted_road,,,,運單、車種及承攬區段未取得,,NOT_CALCULATED
+KERRY-TW-25,,external_charging,,,,缺外站購電單與充電憑證,,NOT_CALCULATED
+KERRY-TW-25,,fuel CH4/N2O,,,,引擎、用途分攤及實耗表待補,,NOT_CALCULATED
+KERRY-TW-25,,fuel mass balance,,,,批次密度、含碳量、氧化率未取得,,NOT_CALCULATED
+KERRY-TW-25,,imported_heat_cooling_steam,,,,缺採購合約與用量,,NOT_CALCULATED
+KERRY-TW-25,,market_based_electricity,,,,缺契約、憑證與餘額組合；無可核實市場法結果,,NOT_CALCULATED
+KERRY-TW-25,,other_direct,,,,消防、污水及其他含氟設備欠清冊,,NOT_CALCULATED
+KERRY-TW-25,,packaging,,,,無包材規格及採購量,,NOT_CALCULATED
+KERRY-TW-25,,refrigerant,,,,設備、物種、期初期末存量與進出量未取得,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_10,,,,物流服務以外的實物銷售及後加工待核,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_11,,,,服務交付形式及實物銷售待核,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_12,,,,須釐清售出或移交包材之責任及生命週期,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_13,,,,轉售電已扣除；資產出租明細不明,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_14,,,,欠特許／加盟契約清冊,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_15,,,,集團投資須依母公司工作邊界另行核對,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_2,,,,採購車輛與設備欠交付年及數量,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_6,,,,欠行程、模式、艙等,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_7,,,,欠出勤日、模式及距離調查,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_8,,,,須先剔除營運控制內之站點、車輛,,NOT_CALCULATED
+KERRY-TW-25,,scope3_category_9,,,,需確認誰付款；與第4類依服務契約分流,,NOT_CALCULATED
+KERRY-TW-25,,waste_incinerated,1430.04,t,1,K25 有能源回收處置量；F30 廠別及能源抵減口徑待核,O068,NOT_CALCULATED
+KERRY-TW-25,,waste_landfilled,28.41,t,1,F32 缺掩埋場、廢物成分與甲烷收集或燃燒效率,O069,NOT_CALCULATED
+REP-TW-25,2025-01,contracted_road,120758.98459,tkm,1356,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-01/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-01,incineration_unspecified_facility,17.1797362,t,186,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-01/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-01,packaging,49.9774144,t,186,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-01/packaging,NOT_CALCULATED
+REP-TW-25,2025-02,contracted_road,125229.143183,tkm,1230,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-02/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-02,incineration_unspecified_facility,15.6480467,t,168,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-02/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-02,packaging,45.5215904,t,168,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-02/packaging,NOT_CALCULATED
+REP-TW-25,2025-03,contracted_road,111446.805022,tkm,1273,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-03/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-03,incineration_unspecified_facility,16.7763365,t,186,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-03/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-03,packaging,48.803888,t,186,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-03/packaging,NOT_CALCULATED
+REP-TW-25,2025-04,contracted_road,125777.129489,tkm,1322,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-04/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-04,incineration_unspecified_facility,16.9579454,t,180,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-04/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-04,packaging,49.3322048,t,180,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-04/packaging,NOT_CALCULATED
+REP-TW-25,2025-05,contracted_road,113156.882359,tkm,1249,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-05/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-05,incineration_unspecified_facility,17.111468,t,186,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-05/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-05,packaging,49.778816,t,186,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-05/packaging,NOT_CALCULATED
+REP-TW-25,2025-06,contracted_road,117730.452072,tkm,1294,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-06/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-06,incineration_unspecified_facility,16.8334727,t,180,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-06/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-06,packaging,48.9701024,t,180,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-06/packaging,NOT_CALCULATED
+REP-TW-25,2025-07,contracted_road,125486.611874,tkm,1356,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-07/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-07,incineration_unspecified_facility,17.5998669,t,186,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-07/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-07,packaging,51.1996128,t,186,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-07/packaging,NOT_CALCULATED
+REP-TW-25,2025-08,contracted_road,120622.402571,tkm,1272,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-08/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-08,incineration_unspecified_facility,17.079942,t,186,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-08/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-08,packaging,49.687104,t,186,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-08/packaging,NOT_CALCULATED
+REP-TW-25,2025-09,contracted_road,104054.764068,tkm,1240,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-09/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-09,incineration_unspecified_facility,16.6305689,t,180,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-09/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-09,packaging,48.3798368,t,180,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-09/packaging,NOT_CALCULATED
+REP-TW-25,2025-10,contracted_road,148043.030902,tkm,1602,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-10/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-10,incineration_unspecified_facility,19.6517024,t,186,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-10/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-10,packaging,57.1685888,t,186,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-10/packaging,NOT_CALCULATED
+REP-TW-25,2025-11,contracted_road,121272.549878,tkm,1343,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-11/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-11,incineration_unspecified_facility,17.6705221,t,180,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-11/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-11,packaging,51.4051552,t,180,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-11/packaging,NOT_CALCULATED
+REP-TW-25,2025-12,contracted_road,144189.287733,tkm,1595,F29 車種、實載 tkm 可追至段，但資料庫摘要未證實空返與 WTW 涵蓋；承攬燃料未量測,scope3_activities/2025-12/contracted_road,NOT_CALCULATED
+REP-TW-25,2025-12,incineration_unspecified_facility,19.703244,t,186,F30 限特定焚化廠，無處理商、回收抵減及廢物組成,scope3_activities/2025-12/incineration_unspecified_facility,NOT_CALCULATED
+REP-TW-25,2025-12,packaging,57.318528,t,186,F31 缺材質、楞型、成箱加工與面積或基重；kg 紙板候選亦無材料配對,scope3_activities/2025-12/packaging,NOT_CALCULATED
+REP-TW-25,,external_charging,,,,缺外站購電單與充電憑證,,NOT_CALCULATED
+REP-TW-25,,imported_heat_cooling_steam,,,,缺採購合約與用量,,NOT_CALCULATED
+REP-TW-25,,landfill,,,,模型無掩埋活動；無新增量,,NOT_APPLICABLE
+REP-TW-25,,market_based_electricity,,,,缺契約、憑證與餘額組合；無可核實市場法結果,,NOT_CALCULATED
+REP-TW-25,,other_direct,,,,消防、污水及其他含氟設備欠清冊,,NOT_CALCULATED
+REP-TW-25,,scope3_category_10,,,,物流服務以外的實物銷售及後加工待核,,NOT_CALCULATED
+REP-TW-25,,scope3_category_11,,,,服務交付形式及實物銷售待核,,NOT_CALCULATED
+REP-TW-25,,scope3_category_12,,,,須釐清售出或移交包材之責任及生命週期,,NOT_CALCULATED
+REP-TW-25,,scope3_category_13,,,,轉售電已扣除；資產出租明細不明,,NOT_CALCULATED
+REP-TW-25,,scope3_category_14,,,,欠特許／加盟契約清冊,,NOT_CALCULATED
+REP-TW-25,,scope3_category_15,,,,集團投資須依母公司工作邊界另行核對,,NOT_CALCULATED
+REP-TW-25,,scope3_category_2,,,,採購車輛與設備欠交付年及數量,,NOT_CALCULATED
+REP-TW-25,,scope3_category_6,,,,欠行程、模式、艙等,,NOT_CALCULATED
+REP-TW-25,,scope3_category_7,,,,欠出勤日、模式及距離調查,,NOT_CALCULATED
+REP-TW-25,,scope3_category_8,,,,須先剔除營運控制內之站點、車輛,,NOT_CALCULATED
+REP-TW-25,,scope3_category_9,,,,需確認誰付款；與第4類依服務契約分流,,NOT_CALCULATED

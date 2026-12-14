@@ -1,0 +1,28 @@
+scenario_schema_version,legacy_scenario_id,canonical_scenario_id,scenario_family,parent_scenario_id,sort_order,zh,en,components,role
+T05.2-2025-v1,S0,S0,baseline,,0,基準情境,Baseline,,main
+T05.2-2025-v1,S1,S1,fuel,,100,燃油效率改善,Fuel Efficiency,,main
+T05.2-2025-v1,S2,S2,routing,,200,裝載率及空車率改善,Load & Route Optimization,,main
+T05.2-2025-v1,S3,S3,electrification,,300,車隊電動化,Fleet Electrification,,main
+T05.2-2025-v1,S4,S4,facility,,400,場站能源效率改善,Facility Energy Efficiency,,main
+T05.2-2025-v1,S4a,S4a,facility,S4,409,照明,Lighting,,child
+T05.2-2025-v1,S4b,S4b,facility,S4,410,空調,HVAC,,child
+T05.2-2025-v1,S4c,S4c,facility,S4,411,分揀,Sorting,,child
+T05.2-2025-v1,S4d,S4d,facility,S4,412,裝卸,Loading,,child
+T05.2-2025-v1,S4e,S4e,facility,S4,413,倉儲設備,Storage,,child
+T05.2-2025-v1,S5,S5,refrigerant,,500,冷媒逸散改善,Refrigerant Management,,main
+T05.2-2025-v1,S6,S6,combined,,600,組合策略,Combined Strategy,S1|S2|S3|S4|S5,main
+T05.2-2025-v1,S6_core,S7,combined,,700,組合策略（不含S3車隊電動化）,Combined Strategy without Electrification,S1|S2|S4|S5,main
+T05.2-2025-v1,S7,S8,circular,,800,循環經濟,Circular Economy,,main
+T05.2-2025-v1,S7a,S8a,circular,S8,814,包裝耗材源頭減量,Packaging prevention,,child
+T05.2-2025-v1,S7b,S8b,circular,S8,815,包材材質替代,Material substitution,,child
+T05.2-2025-v1,S7c,S8c,circular,S8,816,棧板延壽及維修,Pallet repair,,child
+T05.2-2025-v1,S7d,S8d,circular,S8,817,廢棄物處理方式轉換,Treatment switch,,child
+T05.2-2025-v1,S7e,S8e,circular,S8,818,廢棄物清運整併,Haul consolidation,,child
+T05.2-2025-v1,S7f,S8f,circular,S8,819,作業及洗車節水,Water efficiency,,child
+T05.2-2025-v1,S7-A,S8-A,circular,S8,820,源頭減量,Source reduction,,child
+T05.2-2025-v1,S7-B,S8-B,circular,S8,821,焚化改回收,Incineration to recycling,,child
+T05.2-2025-v1,S7-C,S8-C,circular,S8,822,掩埋替代處理,Landfill alternative,,child
+T05.2-2025-v1,S7-D,S8-D,circular,S8,823,包裝耗材減量,Packaging reduction,,child
+T05.2-2025-v1,S7-E,S8-E,circular,S8,824,包材與棧板重複使用,Packaging and pallet reuse,,child
+T05.2-2025-v1,S7-F,S8-F,circular,S8,825,組合循環措施,Circular bundle,,child
+T05.2-2025-v1,S7_full,S8_full,circular,S8,826,整合試驗,Integrated trial,,trial

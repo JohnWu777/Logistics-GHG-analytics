@@ -1,0 +1,208 @@
+{
+  "kerry_scope": [
+    {
+      "scope": 1,
+      "tco2e": 38037.717143,
+      "share_pct": 51.451173367644
+    },
+    {
+      "scope": 2,
+      "tco2e": 21230.411518,
+      "share_pct": 28.717012105971
+    },
+    {
+      "scope": 3,
+      "tco2e": 14661.6083174,
+      "share_pct": 19.831814526384
+    }
+  ],
+  "kerry_activity": [
+    {
+      "metric": "diesel",
+      "quantity": 14161910.0,
+      "unit": "L",
+      "share_of_known_energy_pct": 75.575700487285,
+      "share_of_known_waste_pct": null
+    },
+    {
+      "metric": "gasoline",
+      "quantity": 42905.0,
+      "unit": "L",
+      "share_of_known_energy_pct": 0.201126113789,
+      "share_of_known_waste_pct": null
+    },
+    {
+      "metric": "electricity",
+      "quantity": 45558823.0,
+      "unit": "kWh",
+      "share_of_known_energy_pct": 24.223173398926,
+      "share_of_known_waste_pct": null
+    },
+    {
+      "metric": "waste_incinerated",
+      "quantity": 1430.04,
+      "unit": "t",
+      "share_of_known_energy_pct": null,
+      "share_of_known_waste_pct": 98.052041550962
+    },
+    {
+      "metric": "waste_landfilled",
+      "quantity": 28.41,
+      "unit": "t",
+      "share_of_known_energy_pct": null,
+      "share_of_known_waste_pct": 1.947958449038
+    },
+    {
+      "metric": "natural_gas",
+      "quantity": 0.0,
+      "unit": "m3",
+      "share_of_known_energy_pct": null,
+      "share_of_known_waste_pct": null
+    }
+  ],
+  "kerry_hotspots": [
+    {
+      "emission_source": "diesel",
+      "tco2e": 37943.281445,
+      "share_pct": 51.3234362731
+    },
+    {
+      "emission_source": "electricity",
+      "tco2e": 21230.411518,
+      "share_pct": 28.717012106
+    },
+    {
+      "emission_source": "diesel_wtt",
+      "tco2e": 9587.61307,
+      "share_pct": 12.968547518
+    },
+    {
+      "emission_source": "purchased_electricity_wtt",
+      "tco2e": 5047.9175884,
+      "share_pct": 6.82799343635
+    },
+    {
+      "emission_source": "gasoline",
+      "tco2e": 94.4356980274,
+      "share_pct": 0.127737094554
+    },
+    {
+      "emission_source": "gasoline_wtt",
+      "tco2e": 26.077659,
+      "share_pct": 0.035273571997
+    },
+    {
+      "emission_source": "natural_gas",
+      "tco2e": 0.0,
+      "share_pct": 0.0
+    }
+  ],
+  "rep_scope": [
+    {
+      "scope": 1,
+      "tco2e": 3956.67580322,
+      "share_pct": 74.860901539154
+    },
+    {
+      "scope": 2,
+      "tco2e": 286.752332555,
+      "share_pct": 5.425397278203
+    },
+    {
+      "scope": 3,
+      "tco2e": 1041.94209337,
+      "share_pct": 19.713701182643
+    }
+  ],
+  "rep_by_contract": [
+    {
+      "contract": "contractor",
+      "actual_km": 839944.005,
+      "loaded_km": 745739.827,
+      "empty_km": 94204.178,
+      "actual_tkm": 1477768.043741,
+      "capacity_km": 4034548.278,
+      "actual_fuel_litres": null,
+      "delivered_t": 22757.547,
+      "shipments": 72796,
+      "b1_kg": null,
+      "b2_kg": null,
+      "b3_kg": null,
+      "trips": 7763,
+      "vehicles_active": 35,
+      "load_rate": 0.366278438605,
+      "empty_rate": 0.112155307305,
+      "litres_per_100km": null,
+      "km_per_litre": null,
+      "b1_kg_per_tkm": null,
+      "b2_kg_per_tkm": null,
+      "b3_kg_per_tkm": null,
+      "case_id": "REP-TW-25",
+      "activity_year": 2025,
+      "data_classification": "SYNTHETIC"
+    },
+    {
+      "contract": "operational",
+      "actual_km": 6251588.563,
+      "loaded_km": 5565409.03,
+      "empty_km": 686179.533,
+      "actual_tkm": 11014819.580624,
+      "capacity_km": 29419552.886,
+      "actual_fuel_litres": 1264853.63443,
+      "delivered_t": 167099.59100000001,
+      "shipments": 534726,
+      "b1_kg": 4133867.35787754,
+      "b2_kg": 5150373.834565048,
+      "b3_kg": 5150373.834565048,
+      "trips": 56874,
+      "vehicles_active": 120,
+      "load_rate": 0.374404724073,
+      "empty_rate": 0.109760827362,
+      "litres_per_100km": 20.232515650758,
+      "km_per_litre": 4.942539115063,
+      "b1_kg_per_tkm": 0.375300505616,
+      "b2_kg_per_tkm": 0.467585855299,
+      "b3_kg_per_tkm": 0.467585855299,
+      "case_id": "REP-TW-25",
+      "activity_year": 2025,
+      "data_classification": "SYNTHETIC"
+    }
+  ],
+  "fleet": [
+    {
+      "control": "contractor",
+      "vehicle_type": "heavy",
+      "vehicles": 8
+    },
+    {
+      "control": "contractor",
+      "vehicle_type": "light",
+      "vehicles": 12
+    },
+    {
+      "control": "contractor",
+      "vehicle_type": "medium",
+      "vehicles": 16
+    },
+    {
+      "control": "operational",
+      "vehicle_type": "heavy",
+      "vehicles": 23
+    },
+    {
+      "control": "operational",
+      "vehicle_type": "light",
+      "vehicles": 55
+    },
+    {
+      "control": "operational",
+      "vehicle_type": "medium",
+      "vehicles": 46
+    }
+  ],
+  "unserved": 512,
+  "delivered": 607522,
+  "fulfilment_rate": 0.9991579418256216,
+  "load_fuel_pearson": -0.09914003515526176,
+  "load_fuel_spearman": -0.012623289280979555
+}

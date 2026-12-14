@@ -1,0 +1,14 @@
+case_id,period,subject,iso_category,scope,decision,significance_and_reason
+KERRY-TW-25,2025,嘉里大榮物流台灣公開年度池,1,1,PARTIAL,依報告營運控制暫列燃料CO2並保留天然氣未使用證據
+KERRY-TW-25,2025,場址冷媒自營及租賃設備,1,1,UNKNOWN,有潛在高GWP及用途差異需逐設備契約
+REP-TW-25,2025,H01-H06及124輛控制車與18台設備,1,1,CALCULATED,自營道路發電機堆高機HFC按控制及用量
+REP-TW-25,2025,36輛承攬,3,3,PARTIAL,非組織控制且重大運務採購服務含柴油上游
+KERRY-TW-25,2025,委外運輸,3,3,UNKNOWN,承運資料不足且服務風險重大
+KERRY-TW-25,2025,扣轉售購電,2,2,NOT_CALCULATED,大用量但電價資格待證
+REP-TW-25,2025,六站總表,2,2,NOT_CALCULATED,電價不明且充電未分配
+BOTH_SEPARATELY,2025,自用柴油上游,4,3,PARTIAL,隨核心能耗量大採F15研究口徑
+BOTH_SEPARATELY,2025,電力上游及線損,4,3,NOT_CALCULATED,全鏈重複風險
+BOTH_SEPARATELY,2025,包材保養及委外廢棄物處理,4,3,NOT_CALCULATED,物料量及處置具管理影響但缺適用因子
+BOTH_SEPARATELY,2025,廢水,1或4,1或3,UNKNOWN,須先釐清處理方式與營運控制
+BOTH_SEPARATELY,2025,通勤差旅及其他產品使用或間接,3至6,3,UNKNOWN,須補責任及重要性篩查不可視為零
+BOTH_SEPARATELY,2025,貨品本身製造使用報廢,NA,NA,EXCLUDED,僅承運未控制商品生命週期

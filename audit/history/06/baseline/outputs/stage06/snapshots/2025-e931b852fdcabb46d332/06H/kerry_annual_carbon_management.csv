@@ -1,0 +1,14 @@
+case_id,activity_year,metric,quantity,unit,data_classification,source_id,source_version,value_status,metric_kind
+KERRY-TW-25,2025,diesel,14161910,L,OBSERVED,K25,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,OBSERVED,annual_activity
+KERRY-TW-25,2025,gasoline,42905,L,OBSERVED,K25,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,OBSERVED,annual_activity
+KERRY-TW-25,2025,electricity,45558823,kWh,OBSERVED,K25,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,OBSERVED,annual_activity
+KERRY-TW-25,2025,waste_incinerated,1430.04,t,OBSERVED,K25,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,OBSERVED,annual_activity
+KERRY-TW-25,2025,waste_landfilled,28.41,t,OBSERVED,K25,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,OBSERVED,annual_activity
+KERRY-TW-25,2025,natural_gas,0,m3,OBSERVED,K25,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,ACTUAL_ZERO,annual_activity
+KERRY-TW-25,2025,diesel,37943.281445,tCO2e,ESTIMATED,,2025-d5dfa11c0905e0714bb6,CONDITIONAL,accounted_emissions
+KERRY-TW-25,2025,electricity,21230.411518,tCO2e,ESTIMATED,,2025-d5dfa11c0905e0714bb6,CONDITIONAL,accounted_emissions
+KERRY-TW-25,2025,diesel_wtt,9587.61307,tCO2e,ESTIMATED,,2025-d5dfa11c0905e0714bb6,CONDITIONAL,accounted_emissions
+KERRY-TW-25,2025,purchased_electricity_wtt,5047.9175884,tCO2e,ESTIMATED,,2025-d5dfa11c0905e0714bb6,CONDITIONAL,accounted_emissions
+KERRY-TW-25,2025,gasoline,94.4356980274,tCO2e,ESTIMATED,,2025-d5dfa11c0905e0714bb6,CONDITIONAL,accounted_emissions
+KERRY-TW-25,2025,gasoline_wtt,26.077659,tCO2e,ESTIMATED,,2025-d5dfa11c0905e0714bb6,CONDITIONAL,accounted_emissions
+KERRY-TW-25,2025,natural_gas,0,tCO2e,DERIVED,,2025-d5dfa11c0905e0714bb6,CONDITIONAL,accounted_emissions

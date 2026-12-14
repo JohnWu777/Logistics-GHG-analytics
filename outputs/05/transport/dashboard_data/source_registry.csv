@@ -1,0 +1,47 @@
+source_id,version,locator,url,applicability
+AR5,2013 ch.8，100年,WGI Ch.8,https://www.ipcc.ch/report/ar5/wg1/,敏感度版，保留甲烷來源
+AR6,2021 ch.7，100年,WGI Ch.7 Table 7.15,https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter07.pdf,以 GWP100 對原氣體一次換算
+B67,5544259,B6.7 QRG maintenance and capacities,https://mart.cummins.com/imagelibrary/data/assetfiles/0059586.pdf,medium proxy 15 qt pan 14.2 L plus 0.95 L filter normal mileage
+CFPDB,2026-12-08 擷取，來源年另列,分頁0及1000；同名版本按公告年分離,https://data.gov.tw/dataset/28176,分頁0及1000；同名版本按公告年分離
+CLIMATE,2023-02-15 修正,§21、§37 登錄與自願標示,https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL005511,§21、§37 登錄與自願標示
+CORP,2004 Revised；2013 氣體修正,選營運控制；將租賃控制證據留檔,https://ghgprotocol.org/corporate-standard,選營運控制；將租賃控制證據留檔
+DESIGN,Stage 02 v1,研究情境,docs/methodology/SYNTHETIC_DATA_SPECIFICATION.md,
+DESIGN03,2025-v1,src/task03/iso14064_1.py,,REP synthetic only
+EPAL03,EPAL1,weight and dimensions,https://www.epal-pallets.org/eu-en/epal-euro-pallet-qr/datasheet,25kg approximate weight no lifetime evidence
+EXPAND,環部氣字第1149102438號,公告附表及 Fguide 表1-1,https://oaout.moenv.gov.tw/Law/LawContent.aspx?id=GL007933,指定汽車運輸業營業車輛合計200輛以上
+FORK,technical analogue,2000h inspection or replacement,https://manuals.plus/m/3b11aaa9239fe52f3dcdd261f0d4b0f913ca2358fa1469239ede3d9e322073b9,analogue only interval and tank size are assumptions
+FUEL,113-02-05 環部授氣字第1139101231號,PDF 1、附表一及附表三,https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030025/ch07/type3/gov60/num16/Eg.pdf,以低位熱值與公告換算常數配對
+Fguide,114.07版,PDF 36、40；固定柴油、車用汽柴油示例,https://ghgregistry.moenv.gov.tw/Upload/News3/00003251_001.pdf,示例熱值與2025均化熱值不同
+GLEC,3.3，2026-10,發行頁與 PDF 17–22、29–31、40–41,https://smartfreightcentre.org/news/13311209,現行方法情境，與2025原申報版分開
+GRID,114年度,PDF 1 注1–3,https://www.moeaea.gov.tw/ecw/populace/content/wHandMenuFile.ashx?file_id=17083,0.466、0.471 分戶；0.467 公用售電業平均
+GRIDhist,2023–24歷史值,PDF 14 電力排碳係數,https://ea01.moeaea.gov.tw/e0406/01/ReadFile/?n=f0cfc60c-bd19-4447-a156-c23657ed5399.pdf&p=Knowledge,歷史年度比較，不跨年替代
+GWP-GHG,2024-08 表 p.2,PDF p.2,https://ghgprotocol.org/sites/default/files/2024-08/Global-Warming-Potential-Values%20%28August%202024%29.pdf,CH4、N2O 與常見 HFC 核對；混配按質量比例
+HIST-CFP,政府資料匯出,filename／name 及版次,https://data.gov.tw/dataset/28176,逐列核對
+HIST-CFP-2,2026-12-08 封存,name / announcementyear,https://data.gov.tw/dataset/28176,未燃燒燃料及服務因子
+ISO40,Ed.2 + Amd 1:2020,Abstract / Amendments,https://www.iso.org/standard/37456.html,生命週期目標、範圍、清冊、衝擊評估及解釋
+ISO44,Ed.1 + Amd 1:2017 + Amd 2:2020,Abstract / Amendments,https://www.iso.org/standard/38498.html,分配、資料品質、限制、審查及報告
+ISO64,2018-12 Ed.2，2024 確認，修訂中,Abstract / General information,https://www.iso.org/standard/66453.html,營運控制、六類別與重大間接排放
+ISO67,2018-08 Ed.1，2024 確認，修訂中,Abstract / General information,https://www.iso.org/standard/71206.html,定義功能單位、系統邊界與部分 CFP
+ISO83,2023-03 Ed.1,Abstract / General information,https://www.iso.org/standard/78864.html,按路段、運具與節點追蹤能源鏈
+ISX,2013,ISX15 QRG normal duty stamped steel,https://mart.cummins.com/imagelibrary/data/assetfiles/0032935.pdf,heavy proxy 43.5 L per 30000 mi research only
+K25,2025,PDF 3、5、9、12、32、40–42、48、66、99、101,https://www.kerrytj.com/upload/20260828/20260828134346287alrcz.pdf,公司公開之彙總資料；年度列及跨版差異見活動資料表
+KA25,2025,PDF 29（印刷55–56）；最近二年度盤查及確信,https://www.kerrytj.com/upload/20260806/20260806111455759vubvb.pdf,年報文字不能取代2025年簽署意見書
+Kenergy,多年度,官網選單52；盤查聲明連結,https://www.kerrytj.com/zh/menu/item/52,網站可異動
+LAW-A,114-12-19 修正,適用對象及盤查報告規定,https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL005954,核對事業公告及生效時間，再做法定對照
+LAW-B,114-03-19,第2–5條,https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007934,僅核對研究與標籤的比較條件
+MOENV-REUSE,public,附表廢潤滑油,https://recycle.moenv.gov.tw/News/2467/%E5%BE%AA7216_%E6%A2%9D%E5%88%97%E5%BC%8F%E6%B3%95%E8%A6%8F%E6%96%87%E5%AD%97_%E7%92%B0%E5%A2%83%E9%83%A8%E4%BA%8B%E6%A5%AD%E5%BB%A2%E6%A3%84%E7%89%A9%E5%86%8D%E5%88%A9%E7%94%A8%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95_.pdf,route candidate only not permit evidence
+OFFROAD,2006 ch.3 table 3.3.1,Table 3.3.1,https://www.ipcc-nggip.iges.or.jp/public/2006gl//pdf/2_Volume2/V2_3_Ch3_Mobile_Combustion.pdf,通用工業機具研究情境
+PCR-CATALOG,政府資料匯出,filename／name 及版次,https://data.gov.tw/dataset/34741,逐列核對
+PCR3,v3.0 核准 2022-06-30,封面；§2.1.3、§4.2.2–4.2.3 及分配規則,https://cfp.moenv.gov.tw/Carbon/WebPage/PCR_FileDownload.ashx?fid=a391f28e-0747-417d-86a1-c07a158fa89e&sid=f,獨立保留 PCR 與分段模型的分母；檢查包材、保養、廢棄
+PCRstatus,查詢日現況,篩選公路貨運服務，22-009之有效期限欄,https://cfp.moenv.gov.tw/Carbon/WebPage/FLPCRDoneList.aspx,入口為GET，雜湊對應已送出查詢的HTML快照；舊版另列
+RIMULA,2026-06-13,Shell R4 X SDS 9 physical properties,https://www.epc.shell.com/DocumentRetrieve?docType=.pdf&documentId=101095672,881 kg/m3 at 15 C proxy not proof of 2025 brand
+ROAD,2025,PDF 3 摘要與附表,https://srda.sinica.edu.tw/file/de125d18-8832-4696-8080-9ef15880b838,產業推估依據，無公司或逐票辨識
+S05,2025-c4241a1e1a20a333b9a8,outputs/stage05/CURRENT.json,,legacy allocation comparison only
+S2,2015,電表電價與憑證分欄；僅具合格工具才核定市場法,https://ghgprotocol.org/scope-2-guidance,電表電價與憑證分欄；僅具合格工具才核定市場法
+S3,2011,按付款方、服務與生命週期確認類別,https://ghgprotocol.org/corporate-value-chain-scope-3-standard,按付款方、服務與生命週期確認類別
+SGS24,2024,PDF 1–2及4起邊界附件,https://www.kerrytj.com/upload/20250811/20250811164536387jttcq.pdf,經修改之查驗意見；僅適用2024年
+SITES,以公告附表及適用年度為準,公告事項、附表與營運場址逐項比對,https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL006011,公告事項、附表與營運場址逐項比對
+T02,9a68894,releases/task02/RELEASE.json,,inherited S03 S04 S06 corporate and REP keys
+TIRE,WR_P_156,廢輪胎處理量資料,https://data.moenv.gov.tw/dataset/detail/WR_P_156,recovery pathway only not site or mass evidence
+TWSE,114年度,t187ap46_L_1；2608；出表1151207,https://openapi.twse.com.tw/v1/opendata/t187ap46_L_1,公司申報；三範疇取得驗證欄均為否
+WTTnext,資料年2022／公告年2025,資料集28176；CSV offset=1000、limit=1000；柴油／車用汽油(未燃燒，2022),https://data.gov.tw/dataset/28176,上游係數版本須揭露；不與整套燃料生命週期係數重疊

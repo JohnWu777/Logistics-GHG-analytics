@@ -1,0 +1,200 @@
+path,sha256,bytes,loaded_rows,version
+data/reference/data_availability_matrix.csv,c03d7de4276f20e34e5689db956c7fde8c30cf9260edc118132d052b4dc5c305,67916,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/emission_factors.csv,239a57256010740746435030d996bb1c87e6e692bc822c484acd65c0c29bc881,3921,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/missing_data_register.csv,3234ca1906bf505aa29c6ff665ae8df02eff4ccab0d6d798528f8b594c391014,8562,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/official_benchmark.csv,4077d7e7d33f0aa5040f2e2b4ec9a8d5e78c015d22d9f1c93f3cc45e3d84e4b5,7917,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/public_activity_data.csv,76a7b1eeb086b0ecdeb0c28e003886839db9cb4364f78d0f7033e6d07fb270e6,10938,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/source_registry.csv,ca5825fcf6d94d7a034e83841b923cdbd1d3200fbfe431119d5acd79938f3a60,16660,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/benchmark_comparability_matrix.csv,af08a8045dd96a1249ff421b97314abaad933958d0f04645c4e1a440b2bee837,1754,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/calculation_feasibility_matrix.csv,9c6c2861b5f8551d50170f25a960cf14f2e41b8a73a0d64e24183bdf2842fad2,2596,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/data_dictionary.csv,7fe9ff35d4a5c965018634dd8c500b89909247da6c4f1faec910fb8532f9923d,24239,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/emission_factors_validated.csv,1d1373662a894c92de48e6b47932b6227e64a1e8a6457b9668fa3077bf729e14,12586,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/emission_source_register.csv,64d00e8d39d1c2829ee178eb8b76cdd131cd97250fd6498518164d3498c8b53c,3095,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/formula_registry.csv,ea053321c15d2d7aa4c2b4b99b2864ab0bd4393d8eeb18854faebee5841d60eb,6611,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/gwp_registry.csv,4fc4d5a403a3c2f8c1371cbd0071f9d0d8f24ac2610cb4cac75c0c9bd55843ab,2853,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/methodology_reference_matrix.csv,d763adeeae5f9e228cdfdbd3022c574f5580052db5878b69324dc14c866ba1de,5456,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+data/reference/stage02/synthetic_parameter_registry.csv,778d90fb6bd386551de234357aff87967bbacb9f805af29584b59ea0886ba35b,5864,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+docs/data/stage02_schema.sql,58dbd4ded52966dabcc583ae43dc42ae25214334027befa9e389273b09b5e949,12245,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+docs/methodology/ETL_SPECIFICATION.md,ea446b9250cb40560e5c55c68d09bfcdbdb053c107aedd21ee59f36f7a460e3d,2534,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+docs/methodology/SYNTHETIC_DATA_SPECIFICATION.md,79e7bcae17c390690467ae5cee8e89faa5ef6874f91645a027b656389e8e725c,1618,\N,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+requirements-stage03.txt,78d85e7b9c805ce109967f44d604472bbfdb5026cf75fcf32b99c772b87f03da,321,\N,Stage 03
+synthetic/shared/source_registry.csv,977cf5a57392d983897c59439f5a57c91f7608ab1988dab816d3c499e6ab515d,13099,45,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+synthetic/shared/emission_factors.csv,5e055ec3d68e42340f04cdda0ff619d6d42f39d252b719593b6068d6734c24b2,4376,32,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+synthetic/shared/gwp_factors.csv,032e2af62adb1e28cc8750126c8f20a3fe35275830a23f3e2ed504f724d72365,729,16,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+synthetic/shared/cases.csv,2c83c0857df450a8a071a5014327174af4ccf034c42c34a6724c98d889ea4d60,296,2,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+synthetic/annual/public_activity_annual.csv,1b005de2b9f7490acc989171c35245704c8e681101878d6baa99c43842a6c7ac,13666,88,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+synthetic/benchmark/official_benchmark.csv,6e2c5aca6262042b11680211416280e0f4192b26bfb25d27eddfeb492147c67f,4723,48,7bc80213293a9eeeb4e76df71aac2ce3af630e63
+synthetic/shared/facilities.csv,972368889dd63bea839ff000948d7a395145fb4ebb1d95d360736c7fba6d5ada,713,6,Stage 03 snapshot
+synthetic/shared/vehicles.csv,d18b3e491d876d9a1d823083f63328fa69c19c25150e38867dfac41b6e9a4485,15052,160,Stage 03 snapshot
+synthetic/shared/equipment.csv,54f11e6b570368f4053e894e9590abdd64be38edcfd0a4318501e2fa1aedf708,1519,18,Stage 03 snapshot
+synthetic/shared/vehicle_design.csv,32b0c88d5ecedd70e7c85755265a0b9c7cd0e0ec89c27514171836c962623f3e,5967,160,Stage 03 snapshot
+synthetic/shared/road_network.csv,a7554454483e2c0e40843299bc50a0aca2748f0685efabb4a7d8a1edda5dee48,467,15,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/trips.csv,19f2f7a681cdea7ad46df677a2f017a41f244fe8d96a9812f758d8119abe02e9,785123,5297,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/trip_segments.csv,eb7bcfa295ed24c14eb8ede1dec1910c3c5d5674c29a67233c82bf88a072d14d,1072132,11026,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/shipments.csv,2eae5e870943538c0c091cb5f13064e3276c43e1326b8bc9b14c4cd014a83071,4191147,50014,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/trip_shipments.csv,242a9a5ff7fb3ea7695c7d5f3a24578a50027143d99533f66678c7ed6fc3ce84,6716683,50919,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/fuel_records.csv,066d37e569febf424c43b00a6b1a4a781541244534c2de7f3faa20358ce012b9,732081,5019,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/electricity_records.csv,aff01161b1de0c12016180d05e0b462bca3eebf02685b7dc0b0ae7ba48f7266c,105035,744,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/refrigerant_records.csv,a63613e8c4fb81f206fac25602fdf08a2c8407986d564993dccbe3aba738b0aa,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/material_movements.csv,97d7af088ab3fa201ab76bfa240a026cf653f63d4e3820c6d55358002613d8bd,2541,18,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/scope3_activities.csv,d302ea6d82d0d68148e484a463293a96806f67b130aec0b46975d229072170d1,905432,6933,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/segment_operations.csv,a3d902767449fad20cfcf32518f5dabe4661dfa5c6b713801d6dcd4e739efd11,1395203,11026,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/shipment_events.csv,cb32242b2561e7a825d11c7957eacdc75c1a3ffee2788950a7ea25c2b821448f,5851735,50014,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/dispatch_plan.csv,f8cd6746bc0da8e3ccd840926069d396dda4692b434ba7322b779872c4d1b6ba,455002,5297,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/anomaly_truth.csv,c8985c2a14cc5e33e533b0d370281eabe0b032b643158e732a39811d02d5aad7,224932,4649,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-01/unserved_demand.csv,52913e94600c7720b253208e316d5b51dbccf8ee8ab5e26d4ca6daf9dc81a5a0,9587,83,Stage 03 snapshot
+synthetic/shared/results.csv,3768f03d0940df611fd252b99619fa5e7b59f0ab82be1a62641f4587679c92de,106,0,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/trips.csv,64eacc16d018ca23a370054ea9a3cf53d0a72c870984d8685356c2044971fea4,707954,4776,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/trip_segments.csv,5922dddc67200cc9529401a4be68c22c543011d45089b02e4519611ef436e16e,968047,9955,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/shipments.csv,87182efeef475b4ebb025f3d53efea8e4cf4963192f128eb86c1c3f280effe42,3805632,45413,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/trip_shipments.csv,614058a8646f47e3c809d9af9df7dc147a3c6d54fb45dc2b012221968e45153c,6097670,46226,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/fuel_records.csv,7737561ceb5fd2674ea972969bf185943048680a9324b938893af5199426977e,659023,4518,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/electricity_records.csv,01db069a85e1d2cc2737cad377d327b630a2c2ca00da4dcfc8d44bd61df09f52,94883,672,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/refrigerant_records.csv,fb7db1451de6dd0643e2d3a11bc6552b24618c54ae594ef403c9318295fc6e21,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/material_movements.csv,7a7316e1c8ba2f3dd2fa834f8f87f46b62fa781b79e7ddc32ca42b6b2e67d832,2541,18,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/scope3_activities.csv,8bf44573ddbda88e0d4ff306bf65901f97d148ea4c7d044bdc0fc0408ccdd8a6,816663,6252,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/segment_operations.csv,8d5ea5fb863dde39f82de68b2bfc5d992c7c5c3bcd1df115f79669df3c580e21,1260737,9955,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/shipment_events.csv,7b95213c291cc83808378de50cfb7bb3ad0557009f21cfc247ab6b663cb876d6,5313418,45413,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/dispatch_plan.csv,067e4266438fc95702004f0c0fd910a148965f8108e322036bdaf08c97fba80b,410325,4776,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/anomaly_truth.csv,16cf7b2d140c6a761cb1b100b5e6208b7c26ff83f6f98d93503b4513cf8a4df5,202379,4183,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-02/unserved_demand.csv,e7643f23666fd6c955d2b019a5753d7a0ba0d5a982ffc14a5a1d3254d2ef6a07,4553,39,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/trips.csv,f2c8c413b51f7ecb2f34fc87840f5eeafbf1e1905e35cfaaea455ab24d30738f,763604,5152,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/trip_segments.csv,ad22643acb60c7205d62189479a24748084b377da97eb44f677a49bf6be7f95e,1041619,10712,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/shipments.csv,8660e57de4e25e3d19306698ab4dfdb8329a9499584fff227245b3c56b1176cc,4088365,48786,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/trip_shipments.csv,ff058bf06319b002b25a577adb7da471f982f1810dd0f130626af0029e9ea9ca,6545048,49617,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/fuel_records.csv,b29e75965ebf344c3695fb32667588d2cdd9aedd0728a541d3e41fb9a3482a22,716168,4910,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/electricity_records.csv,456f2cb6b56a2f2469211f79b377f211799144408f3c2a021a559bfac0743cab,105035,744,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/refrigerant_records.csv,036efdcc2aee293324ee5233bbb310edbc74a2fb2e72084f05739d7dca8c81ac,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/material_movements.csv,d0598b04f7dae292f5b5ef649a6c897e54b10098cf0a71db9069f45de9509ddd,4119,30,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/scope3_activities.csv,13cf5c63a81f19b2b2c086202c6f1ca8d86b472e55f955fd0351d38498f7f390,880003,6741,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/segment_operations.csv,5b250cad333c569ebc8d497c5226661c05ddffcc9d1415dba6fbc3291c48768e,1355831,10712,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/shipment_events.csv,03611d9d2839ca18e30ede61e5cbaed9a1c7a956257d4007d79a6141189b173d,5708059,48786,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/dispatch_plan.csv,07501942952ffaa09f367efe6e4a931d3aff0161705c530aca3ad5f4d8ad5632,442424,5152,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/anomaly_truth.csv,1241eeec72683cc2aea192b410828cec0c61d6655d00a09c3c1e2bcf06848b67,219686,4541,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-03/unserved_demand.csv,0864dd338f11d3a1c8b4e88623f46d06fd76f315f74bf834e6e4604bd76ef1d0,1712,14,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/trips.csv,6c24f5eb20f5d36404ca43fd6d5c45b58ee2ec58cef36bafe3f06fd3d5664f86,775706,5234,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/trip_segments.csv,74cd968ec6d2bd319c7acfb2636dabf74397d910f90f005315a21a5ec0788daa,1057356,10874,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/shipments.csv,0f463e2484218fa29c41a1322e385e69b8cbdd4b150327e3c5fad4ce61efad4f,4130401,49287,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/trip_shipments.csv,04cfab2424480a0db931a9e95e721de5a16a868724df53093ec1401ac7a639b3,6612651,50129,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/fuel_records.csv,f5e98193183f710b1e3829ce03629be72265de497c57ee2e8f3508b86e2cc91c,722972,4956,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/electricity_records.csv,e3f47f6a49919c5fb3659ea5f680b9fdb9d89804f9f58a8837321bef5e908581,101651,720,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/refrigerant_records.csv,0fde512ecac1e27bba6ccb2aa9bfb6a4c1825c88a134f773f3bcdf8d716f13fa,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/material_movements.csv,a61c9dc9ab8fed79a2e0796e0cab9dd8d15c61d4d2004c08744ba9906fd00b7e,2538,18,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/scope3_activities.csv,758e3a36b6caae617e32de0ebf97b2132763c12a1378492c30a5d17623b5b0c6,890322,6818,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/segment_operations.csv,63b3558f34bc3458b41a536493f350275cdf0103aec9188b5995e9e8fa5bcc52,1375148,10874,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/shipment_events.csv,47ab87e4873690d159ea46106f4865755dac5ad22f0706301ffb8ca1093f4563,5766676,49287,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/dispatch_plan.csv,9366fc098aa5b26bb5d49c4075fa9802b67621d9cf97e0de0d93cba90c03c93d,449493,5234,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/anomaly_truth.csv,67557a9da9a597a4a8ee1564d456723c79635aa50eb8ddcdca58061f48962ab9,222383,4597,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-04/unserved_demand.csv,b49b6a05e187d6de195a1fec7d2b74dc4e601c34e018639efc9f140f18afe2df,7336,63,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/trips.csv,113f12aff8e2e17da0cad9833e84bb3f85ef085ed8c5e4e729a12fe199bf8b5d,783731,5288,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/trip_segments.csv,1085da55e7b292096cfc2e26fad9f4f5fd8fde3d9bb7785a5fda879d25b672d9,1067698,10981,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/shipments.csv,f4287d797493f1f0e582d893ef58f38edbf258deea3c1dc8430eafd72dff4498,4158409,49622,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/trip_shipments.csv,ea091b2822ca5cf4b177c1cbb09d40a9ef06b44e390d6aa86b0245c46417f350,6657939,50472,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/fuel_records.csv,07a3a756a6fbb5838ab9f31b3822ebb283a4857412ee4f674bfd252822a681a4,737492,5056,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/electricity_records.csv,8cbc17a462aac2d86392d8ce262077b2755fc65c6e336dbbbe51a07387f93185,105035,744,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/refrigerant_records.csv,e330c048ff7378c7025cb2649d873f85bd2775d795ef75361ff67b64a4a059ea,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/material_movements.csv,32c9b6b8fdf9e63f43f379ff23aa21ca340539e3559fa38d52d08a92da2da62e,2541,18,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/scope3_activities.csv,03927e470ad3e12352ed34a2ffd2f52ccca8bf6aa49f69070022559fca32dff9,895392,6863,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/segment_operations.csv,75fdc3b076a1bd7269de76abc077ccfdd06ac99a0e969896209b9d225336f21f,1388425,10981,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/shipment_events.csv,6d13558a6b3870198db757a3bc4b3f71fd20dbf22ca4a50fd2d986bab592a8f9,5805871,49622,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/dispatch_plan.csv,af9a8ee2a6a599621ba36d7730b9fdd3260320ed7415824d3aef57b975336ae7,454080,5288,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/anomaly_truth.csv,0b00ca8decc0548f64d57b670bf183c988e6d8b3fc56851ca2ef278e40605b07,226731,4688,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-05/unserved_demand.csv,63fae7be6772a35aa820bc354e67cee64d236f14b0bee490cd934f31104b7850,6976,60,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/trips.csv,57e54c429bee71061565efd8a8d8396e2f2af99c05d4d173e60b5d61f6ec21a0,766174,5169,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/trip_segments.csv,b551aaab0306039da239d48179cb560e8c7b864d0e90a9d802f5d972e9ed465c,1046572,10762,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/shipments.csv,04c697c7c2750dc737afe9d70cab61662cd2343b4f5d4fcc78568690253f2178,4090996,48816,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/trip_shipments.csv,df46dfbc6c08077fb06cbc48e06a0f1bdf6b019e79c91a98f85dee2df211773a,6555594,49697,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/fuel_records.csv,f47758a90a12a78500cc03e23187306546abe39c32350c50be436efe22dd5a01,715943,4908,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/electricity_records.csv,1d820dcb9929e539658beda9f221810b9f69be3c44a8d0a54f0aff4b763199e9,101651,720,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/refrigerant_records.csv,6abd92a69c7326a6086fec8c10c4328a7b943fe98061017edb303a3a29102982,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/material_movements.csv,69a6394309854ba51a18bb37a29fa696b87e9dff097a8f4ec6e8d106a737d27c,4116,30,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/scope3_activities.csv,fc44ed6d5a46d115b287e580b1061de11236f2403de52f2a2652e4cb60fbd59d,880294,6742,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/segment_operations.csv,172e5f0052088519a2af0ebb953c8be84bc590c6cb399cfc67ebfe28d2619da3,1361867,10762,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/shipment_events.csv,e4e9f32c9df937475d9b38c1dc0ad36faf814f7c66ca6840ada0d00b6fc96ac2,5711569,48816,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/dispatch_plan.csv,a91996d6ccff314692e7022d1cec4cc4236a3aa24025028a7c5750bb9dfbf9dc,443962,5169,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/anomaly_truth.csv,898ca2c1d3db9af5eb5f3d96702a75513f161a89b1915f419b3af8358dc6fe2a,220063,4548,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-06/unserved_demand.csv,9982b246584aa65fca84b91206a9c3052bcc4b83fc2c1e55279a3a20131a60f7,106,0,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/trips.csv,dad7fff836b7e57a8e572757c9ffbb699d42d5d9548c24afda86f22ae49afee2,810153,5467,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/trip_segments.csv,b063f133afbddfb0e43f2c65c85fcccd4268c6d0a1ec132c43310e8145cd24fa,1102184,11335,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/shipments.csv,51b0802e1d4c8cd5da518977e6a370673d57d5035e0d64d3a5b92fd2af36a2a6,4308467,51415,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/trip_shipments.csv,5a92e556a6a78efa7661b60b30f6226691b12cc40b622190b82ac1e346dcb303,6892507,52252,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/fuel_records.csv,7f9aa7e16d7860f48a234829f2ba5f6603326400bd7a92eef0669957f6ccec4c,756030,5183,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/electricity_records.csv,9375ea8e6b434d3a5b296cf2e8d4fdf3e89090df3c4bdb5e55822c8b1231f3a2,105035,744,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/refrigerant_records.csv,61433587523f8a5236194e49b4f554a5a1aa4f16d654a5541cef3610a4b15e2f,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/material_movements.csv,f410f64b2a94e12c7f98f3b061c4e3f2df914669cb068ff04e51b47652c5a802,2541,18,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/scope3_activities.csv,3d89d926019a4f937e34e07e8b36bca712ad5f61e0dbb5f0b42062f54226df8b,926453,7097,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/segment_operations.csv,1324bf9f141abfd2f04be1e6e4ad5fa1f30557f404a1fc97f3a699ff5bbe716a,1434992,11335,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/shipment_events.csv,57ce6b02d98540dc3579e91b5d997387a8faf14c11367258380cedbb42898051,6015652,51415,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/dispatch_plan.csv,bbb4702e82ce2c10ffdd776666b9cf20b9619bd3671620d864e9f548cabcaef1,469371,5467,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/anomaly_truth.csv,8fa2a6c0dbf70c8e425c11b13537f4ae243760a92fd1df9b60ad258b736a44f0,232729,4813,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-07/unserved_demand.csv,9982b246584aa65fca84b91206a9c3052bcc4b83fc2c1e55279a3a20131a60f7,106,0,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/trips.csv,82eef02edb67e76e5f61d6935febef6301f410afe752fe0a8ecc8b94b9741731,779929,5263,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/trip_segments.csv,6effc7e7608cd06c0c9ab2d044f91fa1ab48f346f16050550358f1d10ff1d882,1060720,10909,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/shipments.csv,17b828ecc6369de895cc2c36475293d92e7793b59be901b8724ef4b1b0151f41,4135030,49343,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/trip_shipments.csv,2ab16c1d2e343c4760d3fe73c5f1ab0dcc41ba9e565d7bcc79e5e4debde08223,6606670,50084,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/fuel_records.csv,bcc6df694ad3baa2cbb0a84eed75539c93d0b55652c17986563db25d7314aa37,732230,5020,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/electricity_records.csv,4d490ed24b5a854c67b2bd247f28627b1947d9fcf86f94a01be110dba45a640e,105035,744,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/refrigerant_records.csv,0deec9428f58edae6e98e4bb19869af80d89f1a3cb7559e6742247deac0d2e3e,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/material_movements.csv,41da8b9997c4bd8e79e1f00949af06f7839a1bf3ca44aa212acfbf85e299bb6f,2541,18,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/scope3_activities.csv,753a3df3357cbbc262ceea7917df1b5e912378fe15828e21eb0da5636bcc231a,894010,6850,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/segment_operations.csv,44063e3eabac1611f579034d07881f900fa2777ebf40f4d9efea0825dba08644,1380570,10909,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/shipment_events.csv,f04c7e6083563dfe8e329f23716884e63f5c31bc348954f8aac42a5ec9fda782,5773228,49343,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/dispatch_plan.csv,c8792fd362835b30b6c2196058937508c07a4c9185b9251535d76e16a2ba806b,451865,5263,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/anomaly_truth.csv,e993ad64f00cebb9ae98776cc4e873bf250b644630338b6ecbf2329697e6d067,224893,4649,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-08/unserved_demand.csv,9982b246584aa65fca84b91206a9c3052bcc4b83fc2c1e55279a3a20131a60f7,106,0,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/trips.csv,8617c1e62ce5580b47584fcec2d83cc09fe427071b839f870946b26abe475ce3,788545,5321,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/trip_segments.csv,790277bd7466e0e922346bf845adcc64d0630a466490a4cc0a1b3781c952bdda,1072461,11030,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/shipments.csv,ccecef132ea3be3af9e24fb7853572d3fd2793866fdf802e8703ad10b5cff09f,4115453,49112,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/trip_shipments.csv,0474360f0e44f667bbd899967662ec52ea89cad3073403599ce3c17eca33b099,6585429,49925,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/fuel_records.csv,bcd4ce873c3696bfcaac90920a2a8cf21473ad5577dcb519d7ea20100e42f956,740601,5077,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/electricity_records.csv,0aae6b2111bf9308d09c4985edbde54b59522021d3a4e7f019432beecf721c44,101651,720,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/refrigerant_records.csv,c1915ce43773aed94ade4e43ef0e3f97a83b3e6dec7195d56157d51696e1462f,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/material_movements.csv,aa5a0dc4c790fdc2db581478045211ce2dda82e0ef90068d77762c8ceaf78844,4116,30,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/scope3_activities.csv,a2b913d3728ace73ec19738091e5b9f2d77386414f47476728de427f779ae969,894402,6857,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/segment_operations.csv,0ce4e70efed5654beac4fe01796e2ae9854c60f5d5acf6a0cc485b6b3164415a,1394768,11030,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/shipment_events.csv,d890ae8e8f2eccbcd18762e9dc29014652adb45d778ca6c09839d5ad29dd89e7,5746201,49112,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/dispatch_plan.csv,2ed58fe77a4f51f42c2c674778b5691eacfd70fa944923c7530a271e64cd3926,456585,5321,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/anomaly_truth.csv,b83c8a8acb98e6bd563538221e6a9db377f4109dcf4db2b1f50ecf305ce27e7d,228219,4719,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-09/unserved_demand.csv,d76bc7eba053656bbeba3a1328a9727d4541ec9e870b14a4753320c8449056c5,3779,32,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/trips.csv,ac8f325bc65940ab64b51060ba2d775a739ae9fd2b4ef09ad8ce2f9472b33592,901710,6085,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/trip_segments.csv,1ec9db2f0978e55f5159102051b7aff082b87fb9f1ed40021498466aaae34008,1227489,12624,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/shipments.csv,fc70a34865a11ad9b8f41f3f1e978fc75989905bebd2a718967a6f4a9a69a55f,4783696,57083,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/trip_shipments.csv,bbdb7c8b8dc5d0b606407a5fda54830878577067755cb8241face242ae3c2f46,7664376,58103,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/fuel_records.csv,c1b4d0eea20c805e10cecf9339d131e33f375ded76f3496a2709ac985d4e620e,829514,5684,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/electricity_records.csv,425482d6400194862308753aaaefb455f1afe9ba6566f344e70d55cde6ed3dc5,105035,744,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/refrigerant_records.csv,2c1cdaf18232619ea0126ea5ba27e9cfad971b3da38b134cfd920e8959cc7767,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/material_movements.csv,8f1a320f5be425c2e995f0a8715026fb1f830b7aad9b194cb01602983b859ec8,2541,18,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/scope3_activities.csv,b0e731c8d06da728b3699746bea6a3a929b3d668e63ef08aca9932bf4d4edf32,1024900,7844,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/segment_operations.csv,fe33c9fcb25c2498b559f9684550d7459361e21dd0857a3e86743046fbc012ac,1596153,12624,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/shipment_events.csv,f45a13c6c49afa3f39f3419dafda2aa04d2e4fc620b94daef88c875320628385,6678808,57083,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/dispatch_plan.csv,0218be04e38ff7892d91b1a14ed8ef5f114bcf90ca79a5253ec4b000e77bfae5,522444,6085,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/anomaly_truth.csv,efd8353b8594fa26f81128560e090d4cf39851be7d6edd67aa7456fdf9bd78c6,256990,5312,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-10/unserved_demand.csv,5bc1a839cc2a7ed716a4a95ebc4318128fe6080ada18302d4a5edbe5055ed32e,16141,140,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/trips.csv,6e57a9ea549f1227128ae17aec0929f171514af82b0037c1a55de0e4c125fbe3,816072,5506,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/trip_segments.csv,50f63441b4427339950b5800fba273b1d6c95a3b6e45a52013b78a08587ceaad,1112934,11446,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/shipments.csv,18dcba7b4c5c446bcf1aff7b8ea6d9b166aaab4443b39fbf0e1794b46810d751,4296810,51274,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/trip_shipments.csv,f5169c641c829d6253ad18b66a2d001ba8d0d202b7159add5912b67806f88204,6879678,52154,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/fuel_records.csv,9d915a5248bb1086c773560d99740eab385ae8fa8c668a76a56b0353d3e72bed,762214,5224,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/electricity_records.csv,eab04211376b3212b02b84e6dc537d8e8fb77e257e041f216882f8f5b1c7afa7,101651,720,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/refrigerant_records.csv,485f764022a7fad30ca24c868c98fbb25142c8b6d02808650e9f87b083739110,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/material_movements.csv,5e414ea5c2fd7d72e3f4b4c37aab63c2623cbbe1f8b7135c7c8fcc3a8039d295,2538,18,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/scope3_activities.csv,945610fc8dda6c6a0934891c5347d534e07f206dba08ce95e691faf047a98f72,927635,7107,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/segment_operations.csv,f65777db50cc646ac67b40ef67ff782c4cb5cce610d3fa68d7eafbdbecb9d95f,1448487,11446,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/shipment_events.csv,ac52b12fafc4ddc861fedefc8416902563d04d1de393296bb2b5816fe0ec3edc,5999155,51274,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/dispatch_plan.csv,4928c46a36c1684df915fdf1fdb13c75cd5aa126a27c769703b469549f1bea35,472804,5506,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/anomaly_truth.csv,502d7adea35961be75284e8320b6c8cb566032a6fee1c3a7405d1be35ad8173f,235422,4867,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-11/unserved_demand.csv,6f3d7cbb57b6b51cfef05b9865a9e1292ddcd90085fa93785069439fedfb862f,5724,49,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/trips.csv,8cd54e2e46a6daccc99f3a3f217e1470dd9adff515d632d9ed24661e4f39b18c,900800,6079,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/trip_segments.csv,502b95531df9eff61e98cf2487782be77d237dd1d82ccbfdce6322b26ef8a18d,1225812,12606,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/shipments.csv,215c21fefee83ab12b66a5ce94b1f2ac37d51ef72f822eb9eec1ca462b79db1b,4806336,57357,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/trip_shipments.csv,8ec846ca0786cf2d6a131f13219300e28869fb2999129ef26a5c0e7576376dc6,7684349,58255,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/fuel_records.csv,751b880d3bf246a42b4a721c0cd55df9d886462dbeb5ec8cbdcd97681e8b0adb,828791,5679,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/electricity_records.csv,778d8ab3da2e4bbed867a4f0b94b086e447d5a68b3ac775422ce881d90d4a6a8,105035,744,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/refrigerant_records.csv,b951d045eb327af7887abd7aa5e3e3d8233308414011512b6535f1d91b14ac9c,732,6,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/material_movements.csv,a30365253ff4b5d847ce01b92bd21b7bdc7121302ea359f411ee93352507ec44,4119,30,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/scope3_activities.csv,a050e9fa466f68883f593688263722b80981f3dc9d74338e3bd4d64a4b973526,1023285,7832,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/segment_operations.csv,9d049fe734dc9e03d76133ebe8f1b8403feda7a8385372c0eba23f1649345ee7,1595387,12606,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/shipment_events.csv,b37e51248fe05318f6a4a0bd08f832c90a8798b5c554ec0bbe6a183de28747c3,6710866,57357,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/dispatch_plan.csv,ed64197d9b8392552a39124bfbcd099b09c55806562992f934e5dcde27950140,521934,6079,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/anomaly_truth.csv,7dbcb17dccd358561cef28809ce5e33ca9f2864a00c1d2d4327519dc8e9cb3e1,256750,5308,Stage 03 snapshot
+synthetic/case_id=REP-TW-25/year_month=2025-12/unserved_demand.csv,950ccac1656e87574d40a8490b6d82de143adf1f3a2bee85802e27ef64d79276,3775,32,Stage 03 snapshot

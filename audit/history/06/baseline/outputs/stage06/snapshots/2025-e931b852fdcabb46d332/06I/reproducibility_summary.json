@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "relative_tolerance": 1e-08,
+  "absolute_tolerance": 1e-07,
+  "models_checked_on": "full, keyed held-out sets",
+  "serialization": "Verifies prediction equality and metrics. Joblib metadata byte identity is not required.",
+  "checks": [
+    {
+      "check": "refit_temporal_M3",
+      "evaluated_rows": 9201,
+      "max_abs_prediction_difference": 0.0,
+      "abs_mae_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "refit_grouped_vehicle_M0",
+      "evaluated_rows": 7931,
+      "max_abs_prediction_difference": 0.0,
+      "abs_mae_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "refit_pca_and_cluster_assignments",
+      "evaluated_rows": 120,
+      "status": "PASS"
+    },
+    {
+      "check": "refit_quantile_p05",
+      "evaluated_rows": 9201,
+      "max_abs_prediction_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "refit_quantile_p50",
+      "evaluated_rows": 9201,
+      "max_abs_prediction_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "refit_quantile_p95",
+      "evaluated_rows": 9201,
+      "max_abs_prediction_difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "refit_isolation_forest",
+      "evaluated_rows": 9201,
+      "status": "PASS"
+    }
+  ]
+}

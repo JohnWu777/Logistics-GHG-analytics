@@ -1,0 +1,10 @@
+{
+  "train_rows": 38686,
+  "validation_rows": 8987,
+  "residual_center_l": -0.033625789542568896,
+  "scaled_mad_l": 0.37931634474725245,
+  "test_participated": false,
+  "truth_used_for_fitting": false,
+  "validation_audit_budget_fraction": 0.02,
+  "detector_sha256": "36475eb24cadf8a35c33e67fe0581ee7b66ac455f87d2d3bf82f7f404295817e"
+}

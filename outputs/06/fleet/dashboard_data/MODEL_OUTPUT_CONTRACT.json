@@ -1,0 +1,34 @@
+{
+  "version": "T04-2025-v1",
+  "mode": "STATIC_REPLAY_ONLY",
+  "key": [
+    "scheme",
+    "purpose",
+    "model_id",
+    "trip_id"
+  ],
+  "predicted_fuel_litres": "L per trip",
+  "residual_litres": "actual - prediction, L",
+  "interval": [
+    "calibrated_p05",
+    "p50",
+    "calibrated_p95"
+  ],
+  "audit": "post-trip score and direction relative to forecast only",
+  "denied": {
+    "value": null,
+    "reason": [
+      "DOMAIN",
+      "TYPE",
+      "DATE",
+      "CONTRACT",
+      "VEHICLE",
+      "PHYSICS",
+      "RATIO",
+      "ROUTE",
+      "UNSUPPORTED",
+      "NO_ARCHIVED_MATCH",
+      "USE_BLOCKED"
+    ]
+  }
+}

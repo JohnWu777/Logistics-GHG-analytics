@@ -1,0 +1,18 @@
+{
+  "collection": 712,
+  "packaging": 19710,
+  "pallets": 72,
+  "power": 504,
+  "service_events": 401,
+  "waste": 712,
+  "water": 216,
+  "journey": 64637,
+  "segments": 134260,
+  "shipments_chain": 607522,
+  "cohort": 56874,
+  "normal": 56042,
+  "operational": 124,
+  "contractor": 36,
+  "facilities": 6,
+  "TCE": 1225355
+}

@@ -1,0 +1,12 @@
+origin,material,method,kg
+T02,general,incinerate,87713.99775599998
+T02,inert,landfill,6265.285554
+T02,paper,recycle,62652.85554
+T02,plastic,incinerate,16707.428143999998
+T02,plastic,recycle,25061.142216
+T02,wood,reuse,10442.142590000003
+asset,retired_pallet,reuse,8225.0
+maintenance,filter,specialist,181.80000000000004
+maintenance,used_engine_oil,recycle,3451.4937000000014
+maintenance,used_hydraulic_oil,recycle,557.28
+maintenance,used_tyre,recycle,12570.0

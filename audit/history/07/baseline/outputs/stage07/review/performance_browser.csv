@@ -1,0 +1,10 @@
+﻿metric,seconds,target_seconds,status,rss_mib
+Chrome cold startup incl. server,2.50561429199297,10.0,MEASURED,
+Streamlit health,0.5974707920104265,10.0,MEASURED,
+Month filter plus page navigation,0.7220255830325186,2.0,PASS,
+Scenario selection and recompute,0.9052487090229988,4.0,PASS,
+"2D play, pause, replay and seek",2.974685875000432,8.0,PASS,
+Cached overview,0.45117300003767014,2.0,PASS,
+Cached executive,0.34470133401919156,2.0,PASS,
+Streamlit memory snapshot,,,MEASURED,277.4
+Chrome memory snapshot,,,MEASURED,780.4

@@ -1,0 +1,83 @@
+{
+  "phase": "06F",
+  "status": "PASS",
+  "inputs": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "input_current_sha256": {
+    "03": "a94490335dedb713fe21b791fe8440c107fc54298c9a754247198075c048a31a",
+    "04": "77067d963f5ab0ceea6a78166bcc48bbd75d8f846ad716d9ad62d2668b2af452",
+    "05": "a1350c7646c9f71ac17f507fcb1098c3762c86e986e3ed653642d3ca08d15991"
+  },
+  "input_manifest_sha256": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+    "05": "447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795"
+  },
+  "program_sha256": {
+    "src/analytics/common.py": "f0a579b56cc18bac92d6f9cc8e734245b67d57b84a8ac341c2483023648f9702",
+    "src/analytics/feature_engineering.py": "228943c827d8f5de7353bc7dae4fa3849d6890260574ae72e0a767b4d169a1a9",
+    "src/analytics/model_evaluation.py": "1033e176b47cc8042e5edd49a96fce8b8a9042227d4b65ec1a96825e4d3d1030",
+    "src/analytics/model_explainability.py": "b78501d80129b44a4941be60a51dd7e0d7c19718c329dee52b5dfa47027d2f0c",
+    "src/analytics/quantile_prediction.py": "b4cf5cd89b3efde4dabc0362e0a5438d902589a69a9af93f19c251223211bb5f",
+    "src/analytics/visualization.py": "1eb8b2dfc3978bac807683e497252f4c463931d511c003f6cc94dba63551b361"
+  },
+  "previous_checkpoint_sha256": "4e171e5eb98bbfc167886b4c6f982374b321e9697da32814199e76d80ed181a0",
+  "environment": {
+    "python_version": "3.12.16",
+    "packages": {
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "duckdb": "2.0.1",
+      "fonttools": "4.69.1",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.31.0",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "plotly": "7.2.0",
+      "pluggy": "1.7.0",
+      "pyarrow": "26.0.1",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "xgboost": "3.4.1"
+    },
+    "libomp_sha256": "7fe04d06d824817d39e4c99ec44e837fd6b5f0f75f2cc3e77a384c298f3f1709",
+    "seed": 20261209
+  },
+  "output_files": {
+    "collinearity_diagnostics.csv": "4515ffa1e77ea488d4eb2144fde820ceb18449eb0f208e585e67c5fbd40b82ae",
+    "feature_importance.csv": "9419a9fd476cd4d577802e44dca77d551f66e090a62ef53d63b47d54521c9379",
+    "figures/pdp_age_years.png": "eebd52ce3d83a86d26865521559863c8ea2235e2329fb770ddb0c7887356ac3c",
+    "figures/permutation_importance.png": "9c9192b8f4c624c764496a20afd91795d95085746b04cfd7c6b056f6904e2286",
+    "figures/prediction_intervals.png": "d2c67defe6e6d17fb8b5f495cbc75973b409b61bcbc459947f52ba0e8b628a0d",
+    "interpretation_summary.json": "26bf946c4e06e3c5dbdbea43419cdfcc0157a0c9f96da7faa6bc8b78464a571f",
+    "interval_calibration.json": "c9fd596576feb7004a0482549f32ee9f021575857cfb9f689d30baac2b468bd2",
+    "models/quantile-p05.joblib": "f85a19986ef7367736499c85b24851778e2e0004618586734ed7a92bcb6d09eb",
+    "models/quantile-p50.joblib": "80f923a88a28ca6d1361542eabe6d8960a1e60443cc94646a03dfafd23ae1e3a",
+    "models/quantile-p95.joblib": "d32c007893d44f76f3c96e3c07248865ac21db040149b2cfaebc3d4b3164622c",
+    "partial_dependence_data.csv": "f6496625e60046d672d50fa00e58b8b28997cb36f3f38f7172cabf581af9aaa3",
+    "pdp_scope_decisions.csv": "3ebe1d023bcb19a11090efa2429e60acd3a83864309f21905e71ebb998e36e4f",
+    "prediction_interval_metrics.csv": "32a6148cd5a5f9bbdc4f0bd1a9b0f3435c743f3b6155900902e1782f3e0ef078",
+    "quantile_model_registry.csv": "38a755d6915da29019ca94d260a607b0db7987deba55ce763a843892d0e004f0",
+    "quantile_predictions.parquet": "7d51572f7489de66ccae7eb8dd4cf92a8767a542b058aa893e7f2ca6eb7602bb",
+    "quantile_summary.json": "0b2205f2eb305230527eaac736922e486b461fa6b9011209e6546d8980fb4c17",
+    "regression_coefficients.csv": "ff91a93e618c40f785bc7f054de2d5ab83636add2c03c0f122ae8a1fe4f23c98",
+    "resource_usage.json": "d68d7b9efe12f7f4e6250752864c7c36543ef0e0ac56bb2b12f1f7fb0ead4484"
+  },
+  "datasets": {},
+  "completed_files": 18
+}

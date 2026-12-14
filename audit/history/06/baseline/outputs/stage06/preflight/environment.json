@@ -1,0 +1,178 @@
+{
+  "executed_at": "2026-12-09T20:47:21+08:00",
+  "cwd": "~/Developer/domestic-logistics-carbon-analytics",
+  "architecture": "arm64",
+  "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t14.6.1\nBuildVersion:\t\t23G93",
+  "machine_model": "MacBookAir10,1",
+  "chip": "Apple M1",
+  "memory_bytes": 8589934592,
+  "df": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk1s1   228Gi   171Gi   7.0Gi    97%    1.8M   74M    2%   /System/Volumes/Data",
+  "available_gib": 7.04,
+  "base_commit": "918f0385cd23d717dcee76f9c8378212c43de484",
+  "evidence_head": "c5ee0b068fdf8d6a926dadbe6fbcefdb2d8eb9ae",
+  "interpreters": {
+    ".venv": {
+      "executable": "~/Developer/domestic-logistics-carbon-analytics/.venv/bin/python",
+      "version": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 16.0.0 (clang-1600.0.26.6)]",
+      "prefix": "~/Developer/domestic-logistics-carbon-analytics/.venv",
+      "machine": "arm64",
+      "pip_version": "pip 26.3 from ~/Developer/domestic-logistics-carbon-analytics/.venv/lib/python3.15/site-packages/pip (python 3.15)",
+      "pip_check": "No broken requirements found."
+    },
+    ".venv312": {
+      "executable": "~/Developer/domestic-logistics-carbon-analytics/.venv312/bin/python",
+      "version": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 16.0.0 (clang-1600.0.26.6)]",
+      "prefix": "~/Developer/domestic-logistics-carbon-analytics/.venv312",
+      "machine": "arm64",
+      "pip_version": "pip 26.2.2 from ~/Developer/domestic-logistics-carbon-analytics/.venv312/lib/python3.12/site-packages/pip (python 3.12)",
+      "pip_check": "No broken requirements found."
+    }
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "duckdb": "2.0.1",
+    "pyarrow": "26.0.1",
+    "pytest": "9.2.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "plotly": "7.2.0"
+  },
+  "preserved_stage03_pins": [
+    "duckdb==2.0.1",
+    "iniconfig==2.3.1",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pandas==3.1.2",
+    "pluggy==1.7.0",
+    "pyarrow==26.0.1",
+    "Pygments==2.21.0",
+    "pytest==9.2.0",
+    "python-dateutil==4.0.0",
+    "tzdata==2026.6"
+  ],
+  "seed": 20261209,
+  "synthetic_rows": 96,
+  "train_rows": 72,
+  "test_rows": 24,
+  "thread_policy": "CPU single-thread settings for BLAS/OpenMP, DuckDB, HiGHS and estimators",
+  "xgboost_build_info": {
+    "BUILTIN_PREFETCH_PRESENT": true,
+    "CLANG_VERSION": [
+      15,
+      0,
+      0
+    ],
+    "DEBUG": false,
+    "MM_PREFETCH_PRESENT": false,
+    "USE_CUDA": false,
+    "USE_DLOPEN_NCCL": false,
+    "USE_FEDERATED": false,
+    "USE_NCCL": false,
+    "USE_OPENMP": true,
+    "USE_RMM": false,
+    "libxgboost": "~/Developer/domestic-logistics-carbon-analytics/.venv312/lib/python3.12/site-packages/xgboost/lib/libxgboost.dylib"
+  },
+  "dry_run_wheels": [
+    {
+      "name": "scikit-learn",
+      "version": "1.9.1",
+      "filename": "scikit_learn-1.9.1-cp312-cp312-macosx_12_0_arm64.whl",
+      "sha256": "8c14ce41d561f7749f990b41d6703fe02c4669fbc485e598e069e0a1967b488e"
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "filename": "scipy-1.18.1-cp312-cp312-macosx_14_0_arm64.whl",
+      "sha256": "7bbf207c4453ce1ad2e00b17313852b33310b83090c2311bdaf97f93c0380d12"
+    },
+    {
+      "name": "xgboost",
+      "version": "3.4.1",
+      "filename": "xgboost-3.4.1-py3-none-macosx_12_0_arm64.whl",
+      "sha256": "a7afd7dbace0951c93aa85ffe046e54bc40893f5b51cd3e7991eb157bf9c7c7c"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "filename": "matplotlib-3.11.2-cp312-cp312-macosx_11_0_arm64.whl",
+      "sha256": "ef31985c4dedb5f1424e1aec6849a47dd37689cb7fa3c20b1b82187f26806261"
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0",
+      "filename": "joblib-1.6.0-py3-none-any.whl",
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "filename": "threadpoolctl-3.8.0-py3-none-any.whl",
+      "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da"
+    },
+    {
+      "name": "plotly",
+      "version": "7.2.0",
+      "filename": "plotly-7.2.0-py3-none-any.whl",
+      "sha256": "51ed86a5e71b0abfe4df9679a1da0564f9e7e93d5dc7cb35d433256b2cfce854"
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "filename": "cloudpickle-3.1.3-py3-none-any.whl",
+      "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "filename": "contourpy-1.4.0-cp312-cp312-macosx_11_0_arm64.whl",
+      "sha256": "c76f3a5318164db7d9401132fc1b5364b784c613c93fa506e3b5e6d1bf353ec8"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "filename": "cycler-0.12.1-py3-none-any.whl",
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.69.1",
+      "filename": "fonttools-4.69.1-cp312-cp312-macosx_10_13_universal2.whl",
+      "sha256": "42d8b7c35023553e4adeaab89266fbcf47871675bea53111c93c030e733c3160"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "filename": "kiwisolver-1.5.1-cp312-cp312-macosx_11_0_arm64.whl",
+      "sha256": "1798e83840c3f627246104c4d8a9639c60fa068adf9ce92b61791781fa8a68c1"
+    },
+    {
+      "name": "narwhals",
+      "version": "2.31.0",
+      "filename": "narwhals-2.31.0-py3-none-any.whl",
+      "sha256": "0c24d825592f8dee23e9fc869d7a129456481f6e7708def3091d04f68efafde6"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "filename": "pillow-13.0.0-cp312-cp312-macosx_11_0_arm64.whl",
+      "sha256": "fc481f742ccda20e9ed760b8f978dff50f2a4e9bc253ac167fb0a05b0783ef52"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "filename": "pyparsing-3.3.3-py3-none-any.whl",
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4"
+    }
+  ],
+  "openmp": {
+    "source": "ARM64 runtime bundled in the verified scikit-learn wheel",
+    "path_relative_to_project": ".venv312/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+    "launcher_environment": "Set DYLD_LIBRARY_PATH to the containing directory for Stage 06 Python.",
+    "homebrew_install_required": false
+  }
+}

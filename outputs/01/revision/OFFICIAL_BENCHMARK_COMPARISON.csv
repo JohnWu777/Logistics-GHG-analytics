@@ -1,0 +1,19 @@
+case_id,year,source,locator,grain,metric,benchmark_t,partial_t,status,delta_t,delta_pct,missing,profile
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope1,51619.78,38037.717143009,NOT COMPARABLE,,,"control/sites, refrigerant, end use, gas coverage and GWP",P0
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope2,21594.88,,NOT COMPARABLE,,,"tariff, generation attributes, resale and contracts",P0
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope3,15392.11,9587.61307,NOT COMPARABLE,,,"categories, contractor, upstream scope and factor vintage",P0
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope1,51598.34,38037.717143009,NOT COMPARABLE,,,"control/sites, refrigerant, end use, gas coverage and GWP",P0
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope2,21594.88,,NOT COMPARABLE,,,"tariff, generation attributes, resale and contracts",P0
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope3,15392.36,9587.61307,NOT COMPARABLE,,,"categories, contractor, upstream scope and factor vintage",P0
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope1,51619.78,38037.717143009,NOT COMPARABLE,,,"control/sites, refrigerant, end use, gas coverage and GWP",P1
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope2,21594.88,21594.882102,NOT COMPARABLE,,,"tariff, generation attributes, resale and contracts",P1
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope3,15392.11,14635.5306584,NOT COMPARABLE,,,"categories, contractor, upstream scope and factor vintage",P1
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope1,51598.34,38037.717143009,NOT COMPARABLE,,,"control/sites, refrigerant, end use, gas coverage and GWP",P1
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope2,21594.88,21594.882102,NOT COMPARABLE,,,"tariff, generation attributes, resale and contracts",P1
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope3,15392.36,14635.5306584,NOT COMPARABLE,,,"categories, contractor, upstream scope and factor vintage",P1
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope1,51619.78,38037.717143009,NOT COMPARABLE,,,"control/sites, refrigerant, end use, gas coverage and GWP",P2
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope2,21594.88,21230.411518,NOT COMPARABLE,,,"tariff, generation attributes, resale and contracts",P2
+KERRY-TW-25,2025,K25,PDF pp39–41,企業報告母體,scope3,15392.11,14635.5306584,NOT COMPARABLE,,,"categories, contractor, upstream scope and factor vintage",P2
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope1,51598.34,38037.717143009,NOT COMPARABLE,,,"control/sites, refrigerant, end use, gas coverage and GWP",P2
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope2,21594.88,21230.411518,NOT COMPARABLE,,,"tariff, generation attributes, resale and contracts",P2
+KERRY-TW-25,2025,TWSE,2608/114/1151212,母公司,scope3,15392.36,14635.5306584,NOT COMPARABLE,,,"categories, contractor, upstream scope and factor vintage",P2

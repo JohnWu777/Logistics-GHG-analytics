@@ -1,0 +1,7 @@
+scheme,partition,rows,earliest,latest,vehicles,case_id,activity_year,data_classification,source_version
+temporal,train,38686,2025-01-01,2025-09-12,116,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+temporal,validation,8987,2025-09-13,2025-11-06,117,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+temporal,test,9201,2025-11-07,2025-12-31,117,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+grouped_vehicle,train,39766,2025-01-01,2025-12-31,84,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+grouped_vehicle,test,7931,2025-01-01,2025-12-31,18,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+grouped_vehicle,validation,9177,2025-01-01,2025-12-31,18,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc

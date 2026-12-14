@@ -1,0 +1,433 @@
+case_id,family,emission_source,scope,iso_category,scope3_category,gas,factor_id,unit,formula_id,lifecycle_stage,quantity,kg,profile,accounting_framework,data_class,status,source_id,parent_key,standard,scope_basis
+KERRY-TW-25,hub,diesel,1,1,,CO2,F01,L,Q02,OPERATION,14161910,37943281.444981,P0,ISO14064_1,ESTIMATED,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,14161910,9587613.07,P0,ISO14064_1,ESTIMATED,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,gasoline,1,1,,CO2,F04,L,Q02,OPERATION,42905,94435.698027409,P0,ISO14064_1,ESTIMATED,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,CH4,,m3,Q02,OPERATION,0,0,P0,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,CO2,,m3,Q02,OPERATION,0,0,P0,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,N2O,,m3,Q02,OPERATION,0,0,P0,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,OPERATION,1264853.63443,4994.1060517104,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,OPERATION,1264853.63443,3388857.6779463,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,OPERATION,1264853.63443,47265.64656083,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,OPERATION,172623.4242,725.27165434131,P0,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,OPERATION,172623.4242,462501.11520388,P0,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,OPERATION,172623.4242,47304.938625239,P0,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,OPERATION,870.793428,2.644778330434,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,OPERATION,870.793428,2333.0723129185,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,OPERATION,870.793428,5.0061875540357,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2,F01,L,Q02,OPERATION,675.01792243866,1808.5410097576,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CH4,F02,L,Q02,OPERATION,675.01792243866,2.6652183301691,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,N2O,F03,L,Q02,OPERATION,675.01792243866,25.224387767672,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2e,F15,L,Q08,OPERATION,675.01792243866,456.98713349097,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2,F01,L,Q02,OPERATION,1522.0672534938,4077.9969776327,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CH4,F02,L,Q02,OPERATION,1522.0672534938,6.0096797565113,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,N2O,F03,L,Q02,OPERATION,1522.0672534938,56.877326266982,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2e,F15,L,Q08,OPERATION,1522.0672534938,1030.4395306153,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2,F01,L,Q02,OPERATION,882.68335408144,2364.9283840042,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CH4,F02,L,Q02,OPERATION,882.68335408144,3.4851576185324,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,N2O,F03,L,Q02,OPERATION,882.68335408144,32.984527461111,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2e,F15,L,Q08,OPERATION,882.68335408144,597.57663071314,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CO2,F01,L,Q02,OPERATION,3046.7256120568,8162.9361706086,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CH4,F02,L,Q02,OPERATION,3046.7256120568,12.02959014616,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,N2O,F03,L,Q02,OPERATION,3046.7256120568,113.85147816901,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CO2e,F15,L,Q08,OPERATION,3046.7256120568,2062.6332393624,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CO2,F01,L,Q02,OPERATION,1316.5359409531,3527.3274395909,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CH4,F02,L,Q02,OPERATION,1316.5359409531,5.1981667530814,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,N2O,F03,L,Q02,OPERATION,1316.5359409531,49.196935341663,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CO2e,F15,L,Q08,OPERATION,1316.5359409531,891.29483202525,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,B_board,3,4,1,CO2e,T33,kg,Q09,SUPPLY,270053.71954293,219553.6739884,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,kraft,3,4,1,CO2e,T34,kg,Q09,SUPPLY,119595.90509318,145907.00421368,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,OPERATION,2.066403,2686.3239,P0,ISO14064_1,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,1264853.63443,856305.9105091,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,173494.217628,117455.58533416,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,maintenance,engine_oil,3,4,1,CO2e,T35,kg,Q09,SUPPLY,3834.993,4180.14237,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,OPERATION,172737.190131,682.02978044763,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,OPERATION,172737.190131,462805.92244661,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,OPERATION,172737.190131,6454.9247078079,P0,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,SUPPLY,172737.190131,116943.07771869,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_domestic,3,4,1,CO2e,T36,m3,Q09,SUPPLY,1767.69,411.87177,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_floor,3,4,1,CO2e,T36,m3,Q09,SUPPLY,175.2,40.8216,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_wash,3,4,1,CO2e,T36,m3,Q09,SUPPLY,136.1,31.7113,P0,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F10,kWh,Q03,SERVICE,111184.6197344,51812.03279623,P0,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F10,kWh,Q03,SERVICE,97286.5422676,45335.528696702,P0,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F10,kWh,Q03,SERVICE,137105.2047357,63891.025406836,P0,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F10,kWh,Q03,SERVICE,27796.1549336,12953.008199058,P0,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F10,kWh,Q03,SERVICE,167573.0280103,78089.0310528,P0,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F10,kWh,Q03,SERVICE,41694.2324004,19429.512298586,P0,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,unallocated_charge,2,2,,CO2e,F10,kWh,Q03,SERVICE,32708.57104,15242.19410464,P0,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,OPERATION,1264853.63443,4994.1060517104,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,OPERATION,1264853.63443,3388857.6779463,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,OPERATION,1264853.63443,47265.64656083,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,OPERATION,172623.4242,725.27165434131,P0,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,OPERATION,172623.4242,462501.11520388,P0,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,OPERATION,172623.4242,47304.938625239,P0,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,OPERATION,870.793428,2.644778330434,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,OPERATION,870.793428,2333.0723129185,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,OPERATION,870.793428,5.0061875540357,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,OPERATION,2.066403,2686.3239,P0,ISO14083,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,1264853.63443,856305.9105091,P0,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,173494.217628,117455.58533416,P0,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,OPERATION,172737.190131,682.02978044763,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,OPERATION,172737.190131,462805.92244661,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,OPERATION,172737.190131,6454.9247078079,P0,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,SUPPLY,172737.190131,116943.07771869,P0,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F10,kWh,Q03,SERVICE,111184.6197344,51812.03279623,P0,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F10,kWh,Q03,SERVICE,97286.5422676,45335.528696702,P0,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F10,kWh,Q03,SERVICE,137105.2047357,63891.025406836,P0,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F10,kWh,Q03,SERVICE,27796.1549336,12953.008199058,P0,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F10,kWh,Q03,SERVICE,167573.0280103,78089.0310528,P0,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F10,kWh,Q03,SERVICE,41694.2324004,19429.512298586,P0,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,SERVICE,1264853.63443,4994.1060517104,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,SERVICE,1264853.63443,3388857.6779463,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,SERVICE,1264853.63443,47265.64656083,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,SERVICE,172623.4242,725.27165434131,P0,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,SERVICE,172623.4242,462501.11520388,P0,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,SERVICE,172623.4242,47304.938625239,P0,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,SERVICE,870.793428,2.644778330434,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,SERVICE,870.793428,2333.0723129185,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,SERVICE,870.793428,5.0061875540357,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,675.01792243866,1808.5410097576,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,675.01792243866,2.6652183301691,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,675.01792243866,25.224387767672,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,675.01792243866,456.98713349097,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,1522.0672534938,4077.9969776327,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,1522.0672534938,6.0096797565113,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,1522.0672534938,56.877326266982,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,1522.0672534938,1030.4395306153,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,882.68335408144,2364.9283840042,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,882.68335408144,3.4851576185324,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,882.68335408144,32.984527461111,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,882.68335408144,597.57663071314,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,B_board,3,4,1,CO2e,T33,kg,Q09,ACQUISITION,270053.71954293,219553.6739884,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,kraft,3,4,1,CO2e,T34,kg,Q09,ACQUISITION,119595.90509318,145907.00421368,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,SERVICE,2.066403,2686.3239,P0,ISO14067,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,ACQUISITION,1264853.63443,856305.9105091,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,ACQUISITION,173494.217628,117455.58533416,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,maintenance,engine_oil,3,4,1,CO2e,T35,kg,Q09,ACQUISITION,3834.993,4180.14237,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,SERVICE,172737.190131,682.02978044763,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,SERVICE,172737.190131,462805.92244661,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,SERVICE,172737.190131,6454.9247078079,P0,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,ACQUISITION,172737.190131,116943.07771869,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,water,water_floor,3,4,1,CO2e,T36,m3,Q09,ACQUISITION,175.2,40.8216,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,water,water_wash,3,4,1,CO2e,T36,m3,Q09,ACQUISITION,136.1,31.7113,P0,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F10,kWh,Q03,SERVICE,111184.6197344,51812.03279623,P0,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F10,kWh,Q03,SERVICE,97286.5422676,45335.528696702,P0,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F10,kWh,Q03,SERVICE,137105.2047357,63891.025406836,P0,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F10,kWh,Q03,SERVICE,27796.1549336,12953.008199058,P0,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F10,kWh,Q03,SERVICE,167573.0280103,78089.0310528,P0,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F10,kWh,Q03,SERVICE,41694.2324004,19429.512298586,P0,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+KERRY-TW-25,hub,diesel,1,1,,CO2,F01,L,Q02,OPERATION,14161910,37943281.444981,P1,ISO14064_1,ESTIMATED,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,14161910,9587613.07,P1,ISO14064_1,ESTIMATED,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,gasoline,1,1,,CO2,F04,L,Q02,OPERATION,42905,94435.698027409,P1,ISO14064_1,ESTIMATED,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,CH4,,m3,Q02,OPERATION,0,0,P1,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,CO2,,m3,Q02,OPERATION,0,0,P1,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,N2O,,m3,Q02,OPERATION,0,0,P1,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,OPERATION,1264853.63443,4994.1060517104,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,OPERATION,1264853.63443,3388857.6779463,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,OPERATION,1264853.63443,47265.64656083,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,OPERATION,172623.4242,725.27165434131,P1,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,OPERATION,172623.4242,462501.11520388,P1,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,OPERATION,172623.4242,47304.938625239,P1,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,OPERATION,870.793428,2.644778330434,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,OPERATION,870.793428,2333.0723129185,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,OPERATION,870.793428,5.0061875540357,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2,F01,L,Q02,OPERATION,675.01792243866,1808.5410097576,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CH4,F02,L,Q02,OPERATION,675.01792243866,2.6652183301691,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,N2O,F03,L,Q02,OPERATION,675.01792243866,25.224387767672,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2e,F15,L,Q08,OPERATION,675.01792243866,456.98713349097,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2,F01,L,Q02,OPERATION,1522.0672534938,4077.9969776327,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CH4,F02,L,Q02,OPERATION,1522.0672534938,6.0096797565113,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,N2O,F03,L,Q02,OPERATION,1522.0672534938,56.877326266982,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2e,F15,L,Q08,OPERATION,1522.0672534938,1030.4395306153,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2,F01,L,Q02,OPERATION,882.68335408144,2364.9283840042,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CH4,F02,L,Q02,OPERATION,882.68335408144,3.4851576185324,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,N2O,F03,L,Q02,OPERATION,882.68335408144,32.984527461111,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2e,F15,L,Q08,OPERATION,882.68335408144,597.57663071314,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CO2,F01,L,Q02,OPERATION,3046.7256120568,8162.9361706086,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CH4,F02,L,Q02,OPERATION,3046.7256120568,12.02959014616,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,N2O,F03,L,Q02,OPERATION,3046.7256120568,113.85147816901,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CO2e,F15,L,Q08,OPERATION,3046.7256120568,2062.6332393624,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CO2,F01,L,Q02,OPERATION,1316.5359409531,3527.3274395909,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CH4,F02,L,Q02,OPERATION,1316.5359409531,5.1981667530814,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,N2O,F03,L,Q02,OPERATION,1316.5359409531,49.196935341663,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CO2e,F15,L,Q08,OPERATION,1316.5359409531,891.29483202525,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,B_board,3,4,1,CO2e,T33,kg,Q09,SUPPLY,270053.71954293,219553.6739884,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,kraft,3,4,1,CO2e,T34,kg,Q09,SUPPLY,119595.90509318,145907.00421368,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,OPERATION,2.066403,2686.3239,P1,ISO14064_1,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,1264853.63443,856305.9105091,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,173494.217628,117455.58533416,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,maintenance,engine_oil,3,4,1,CO2e,T35,kg,Q09,SUPPLY,3834.993,4180.14237,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,OPERATION,172737.190131,682.02978044763,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,OPERATION,172737.190131,462805.92244661,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,OPERATION,172737.190131,6454.9247078079,P1,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,SUPPLY,172737.190131,116943.07771869,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_domestic,3,4,1,CO2e,T36,m3,Q09,SUPPLY,1767.69,411.87177,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_floor,3,4,1,CO2e,T36,m3,Q09,SUPPLY,175.2,40.8216,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_wash,3,4,1,CO2e,T36,m3,Q09,SUPPLY,136.1,31.7113,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,grid,annual_power,2,2,,CO2e,F14,kWh,Q03,SERVICE,45558823,21594882.102,P1,ISO14064_1,ESTIMATED,PARTIAL,MO24,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,upstream,annual_power,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,45558823,5047917.5884,P1,ISO14064_1,ESTIMATED,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F14,kWh,Q03,SERVICE,111184.6197344,52701.509754106,P1,ISO14064_1,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F14,kWh,Q03,SERVICE,97286.5422676,46113.821034842,P1,ISO14064_1,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F14,kWh,Q03,SERVICE,137105.2047357,64987.867044722,P1,ISO14064_1,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F14,kWh,Q03,SERVICE,27796.1549336,13175.377438526,P1,ISO14064_1,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F14,kWh,Q03,SERVICE,167573.0280103,79429.615276882,P1,ISO14064_1,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F14,kWh,Q03,SERVICE,41694.2324004,19763.06615779,P1,ISO14064_1,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,unallocated_charge,2,2,,CO2e,F14,kWh,Q03,SERVICE,32708.57104,15503.86267296,P1,ISO14064_1,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,maintenance,hydraulic_oil,3,4,1,CO2e,U41,kg,X51 quantity × converted rate,ACQUISITION,619.2,867.4992,P1,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,PE,3,4,1,CO2e,U37,kg,X51 quantity × converted rate,ACQUISITION,83924.534537008,248842.78262347,P1,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,PP,3,4,1,CO2e,U38,kg,X51 quantity × converted rate,ACQUISITION,35967.657658718,92709.217215752,P1,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,legacy_film,3,4,1,CO2e,U40,kg,X51 quantity × converted rate,ACQUISITION,7310.32,21320.585781942,P1,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,wood_dunnage,3,4,1,CO2e,U39,kg,X51 quantity × converted rate,ACQUISITION,41962.267268504,11309.005591894,P1,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_domestic,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,1590.921,271.85658048,P1,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_floor,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,148.92,25.4474496,P1,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_wash,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,108.88,18.6054144,P1,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_general,3,4,5,N2O,I50,kg,X51 quantity × converted rate,END_OF_LIFE,87713.997756,1092.477842051,P1,ISO14064_1,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_plastic,3,4,5,CO2,I49,kg,X51 quantity × converted rate,END_OF_LIFE,16707.428144,45945.427396,P1,ISO14064_1,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_plastic,3,4,5,N2O,I50,kg,X51 quantity × converted rate,END_OF_LIFE,16707.428144,208.09101753352,P1,ISO14064_1,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,hvac,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,111184.6197344,12319.255866572,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,lighting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,97286.5422676,10779.34888325,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,loading,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,137105.2047357,15191.256684716,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,other_operations,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,27796.1549336,3079.8139666429,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,sorting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,167573.0280103,18567.091503541,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,storage_equipment,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,41694.2324004,4619.7209499643,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,unallocated_charge,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,32708.57104,3624.109671232,P1,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,OPERATION,1264853.63443,4994.1060517104,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,OPERATION,1264853.63443,3388857.6779463,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,OPERATION,1264853.63443,47265.64656083,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,OPERATION,172623.4242,725.27165434131,P1,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,OPERATION,172623.4242,462501.11520388,P1,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,OPERATION,172623.4242,47304.938625239,P1,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,OPERATION,870.793428,2.644778330434,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,OPERATION,870.793428,2333.0723129185,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,OPERATION,870.793428,5.0061875540357,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,OPERATION,2.066403,2686.3239,P1,ISO14083,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,1264853.63443,856305.9105091,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,173494.217628,117455.58533416,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,OPERATION,172737.190131,682.02978044763,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,OPERATION,172737.190131,462805.92244661,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,OPERATION,172737.190131,6454.9247078079,P1,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,SUPPLY,172737.190131,116943.07771869,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F14,kWh,Q03,SERVICE,111184.6197344,52701.509754106,P1,ISO14083,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F14,kWh,Q03,SERVICE,97286.5422676,46113.821034842,P1,ISO14083,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F14,kWh,Q03,SERVICE,137105.2047357,64987.867044722,P1,ISO14083,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F14,kWh,Q03,SERVICE,27796.1549336,13175.377438526,P1,ISO14083,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F14,kWh,Q03,SERVICE,167573.0280103,79429.615276882,P1,ISO14083,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F14,kWh,Q03,SERVICE,41694.2324004,19763.06615779,P1,ISO14083,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,hvac,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,111184.6197344,12319.255866572,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,lighting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,97286.5422676,10779.34888325,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,loading,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,137105.2047357,15191.256684716,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,other_operations,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,27796.1549336,3079.8139666429,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,sorting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,167573.0280103,18567.091503541,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,storage_equipment,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,41694.2324004,4619.7209499643,P1,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,SERVICE,1264853.63443,4994.1060517104,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,SERVICE,1264853.63443,3388857.6779463,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,SERVICE,1264853.63443,47265.64656083,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,SERVICE,172623.4242,725.27165434131,P1,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,SERVICE,172623.4242,462501.11520388,P1,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,SERVICE,172623.4242,47304.938625239,P1,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,SERVICE,870.793428,2.644778330434,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,SERVICE,870.793428,2333.0723129185,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,SERVICE,870.793428,5.0061875540357,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,675.01792243866,1808.5410097576,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,675.01792243866,2.6652183301691,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,675.01792243866,25.224387767672,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,675.01792243866,456.98713349097,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,1522.0672534938,4077.9969776327,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,1522.0672534938,6.0096797565113,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,1522.0672534938,56.877326266982,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,1522.0672534938,1030.4395306153,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,882.68335408144,2364.9283840042,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,882.68335408144,3.4851576185324,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,882.68335408144,32.984527461111,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,882.68335408144,597.57663071314,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,B_board,3,4,1,CO2e,T33,kg,Q09,ACQUISITION,270053.71954293,219553.6739884,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,kraft,3,4,1,CO2e,T34,kg,Q09,ACQUISITION,119595.90509318,145907.00421368,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,SERVICE,2.066403,2686.3239,P1,ISO14067,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,ACQUISITION,1264853.63443,856305.9105091,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,ACQUISITION,173494.217628,117455.58533416,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,maintenance,engine_oil,3,4,1,CO2e,T35,kg,Q09,ACQUISITION,3834.993,4180.14237,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,SERVICE,172737.190131,682.02978044763,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,SERVICE,172737.190131,462805.92244661,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,SERVICE,172737.190131,6454.9247078079,P1,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,ACQUISITION,172737.190131,116943.07771869,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,water,water_floor,3,4,1,CO2e,T36,m3,Q09,ACQUISITION,175.2,40.8216,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,water,water_wash,3,4,1,CO2e,T36,m3,Q09,ACQUISITION,136.1,31.7113,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F14,kWh,Q03,SERVICE,111184.6197344,52701.509754106,P1,ISO14067,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F14,kWh,Q03,SERVICE,97286.5422676,46113.821034842,P1,ISO14067,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F14,kWh,Q03,SERVICE,137105.2047357,64987.867044722,P1,ISO14067,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F14,kWh,Q03,SERVICE,27796.1549336,13175.377438526,P1,ISO14067,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F14,kWh,Q03,SERVICE,167573.0280103,79429.615276882,P1,ISO14067,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F14,kWh,Q03,SERVICE,41694.2324004,19763.06615779,P1,ISO14067,SYNTHETIC,PARTIAL,MO24,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,maintenance,hydraulic_oil,3,4,1,CO2e,U41,kg,X51 quantity × converted rate,ACQUISITION,619.2,867.4992,P1,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,PE,3,4,1,CO2e,U37,kg,X51 quantity × converted rate,ACQUISITION,83924.534537008,248842.78262347,P1,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,PP,3,4,1,CO2e,U38,kg,X51 quantity × converted rate,ACQUISITION,35967.657658718,92709.217215752,P1,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,legacy_film,3,4,1,CO2e,U40,kg,X51 quantity × converted rate,ACQUISITION,7310.32,21320.585781942,P1,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,wood_dunnage,3,4,1,CO2e,U39,kg,X51 quantity × converted rate,ACQUISITION,41962.267268504,11309.005591894,P1,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_floor,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,148.92,25.4474496,P1,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_wash,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,108.88,18.6054144,P1,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_general,3,4,5,N2O,I50,kg,X51 quantity × converted rate,END_OF_LIFE,87713.997756,1092.477842051,P1,ISO14067,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_plastic,3,4,5,CO2,I49,kg,X51 quantity × converted rate,END_OF_LIFE,16707.428144,45945.427396,P1,ISO14067,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_plastic,3,4,5,N2O,I50,kg,X51 quantity × converted rate,END_OF_LIFE,16707.428144,208.09101753352,P1,ISO14067,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,hvac,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,111184.6197344,12319.255866572,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,lighting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,97286.5422676,10779.34888325,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,loading,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,137105.2047357,15191.256684716,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,other_operations,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,27796.1549336,3079.8139666429,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,sorting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,167573.0280103,18567.091503541,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,storage_equipment,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,41694.2324004,4619.7209499643,P1,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+KERRY-TW-25,hub,diesel,1,1,,CO2,F01,L,Q02,OPERATION,14161910,37943281.444981,P2,ISO14064_1,ESTIMATED,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,14161910,9587613.07,P2,ISO14064_1,ESTIMATED,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,gasoline,1,1,,CO2,F04,L,Q02,OPERATION,42905,94435.698027409,P2,ISO14064_1,ESTIMATED,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,CH4,,m3,Q02,OPERATION,0,0,P2,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,CO2,,m3,Q02,OPERATION,0,0,P2,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,hub,natural_gas,1,1,,N2O,,m3,Q02,OPERATION,0,0,P2,ISO14064_1,ESTIMATED,PARTIAL,,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,OPERATION,1264853.63443,4994.1060517104,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,OPERATION,1264853.63443,3388857.6779463,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,OPERATION,1264853.63443,47265.64656083,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,OPERATION,172623.4242,725.27165434131,P2,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,OPERATION,172623.4242,462501.11520388,P2,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,OPERATION,172623.4242,47304.938625239,P2,ISO14064_1,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,OPERATION,870.793428,2.644778330434,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,OPERATION,870.793428,2333.0723129185,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,OPERATION,870.793428,5.0061875540357,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2,F01,L,Q02,OPERATION,675.01792243866,1808.5410097576,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CH4,F02,L,Q02,OPERATION,675.01792243866,2.6652183301691,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,N2O,F03,L,Q02,OPERATION,675.01792243866,25.224387767672,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2e,F15,L,Q08,OPERATION,675.01792243866,456.98713349097,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2,F01,L,Q02,OPERATION,1522.0672534938,4077.9969776327,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CH4,F02,L,Q02,OPERATION,1522.0672534938,6.0096797565113,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,N2O,F03,L,Q02,OPERATION,1522.0672534938,56.877326266982,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2e,F15,L,Q08,OPERATION,1522.0672534938,1030.4395306153,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2,F01,L,Q02,OPERATION,882.68335408144,2364.9283840042,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CH4,F02,L,Q02,OPERATION,882.68335408144,3.4851576185324,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,N2O,F03,L,Q02,OPERATION,882.68335408144,32.984527461111,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2e,F15,L,Q08,OPERATION,882.68335408144,597.57663071314,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CO2,F01,L,Q02,OPERATION,3046.7256120568,8162.9361706086,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CH4,F02,L,Q02,OPERATION,3046.7256120568,12.02959014616,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,N2O,F03,L,Q02,OPERATION,3046.7256120568,113.85147816901,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_recycle,3,4,5,CO2e,F15,L,Q08,OPERATION,3046.7256120568,2062.6332393624,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CO2,F01,L,Q02,OPERATION,1316.5359409531,3527.3274395909,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CH4,F02,L,Q02,OPERATION,1316.5359409531,5.1981667530814,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,N2O,F03,L,Q02,OPERATION,1316.5359409531,49.196935341663,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,collection,haul_reuse,3,4,5,CO2e,F15,L,Q08,OPERATION,1316.5359409531,891.29483202525,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,B_board,3,4,1,CO2e,T33,kg,Q09,SUPPLY,270053.71954293,219553.6739884,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,kraft,3,4,1,CO2e,T34,kg,Q09,SUPPLY,119595.90509318,145907.00421368,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,OPERATION,2.066403,2686.3239,P2,ISO14064_1,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,1264853.63443,856305.9105091,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,173494.217628,117455.58533416,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,maintenance,engine_oil,3,4,1,CO2e,T35,kg,Q09,SUPPLY,3834.993,4180.14237,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,OPERATION,172737.190131,682.02978044763,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,OPERATION,172737.190131,462805.92244661,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,OPERATION,172737.190131,6454.9247078079,P2,ISO14064_1,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,SUPPLY,172737.190131,116943.07771869,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_domestic,3,4,1,CO2e,T36,m3,Q09,SUPPLY,1767.69,411.87177,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_floor,3,4,1,CO2e,T36,m3,Q09,SUPPLY,175.2,40.8216,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,water,water_wash,3,4,1,CO2e,T36,m3,Q09,SUPPLY,136.1,31.7113,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,grid,annual_power,2,2,,CO2e,F10,kWh,Q03,SERVICE,45558823,21230411.518,P2,ISO14064_1,ESTIMATED,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+KERRY-TW-25,upstream,annual_power,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,45558823,5047917.5884,P2,ISO14064_1,ESTIMATED,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F10,kWh,Q03,SERVICE,111184.6197344,51812.03279623,P2,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F10,kWh,Q03,SERVICE,97286.5422676,45335.528696702,P2,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F10,kWh,Q03,SERVICE,137105.2047357,63891.025406836,P2,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F10,kWh,Q03,SERVICE,27796.1549336,12953.008199058,P2,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F10,kWh,Q03,SERVICE,167573.0280103,78089.0310528,P2,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F10,kWh,Q03,SERVICE,41694.2324004,19429.512298586,P2,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,grid,unallocated_charge,2,2,,CO2e,F10,kWh,Q03,SERVICE,32708.57104,15242.19410464,P2,ISO14064_1,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,maintenance,hydraulic_oil,3,4,1,CO2e,U41,kg,X51 quantity × converted rate,ACQUISITION,619.2,867.4992,P2,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,PE,3,4,1,CO2e,U37,kg,X51 quantity × converted rate,ACQUISITION,83924.534537008,248842.78262347,P2,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,PP,3,4,1,CO2e,U38,kg,X51 quantity × converted rate,ACQUISITION,35967.657658718,92709.217215752,P2,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,legacy_film,3,4,1,CO2e,U40,kg,X51 quantity × converted rate,ACQUISITION,7310.32,21320.585781942,P2,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,packaging,wood_dunnage,3,4,1,CO2e,U39,kg,X51 quantity × converted rate,ACQUISITION,41962.267268504,11309.005591894,P2,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_domestic,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,1590.921,271.85658048,P2,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_floor,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,148.92,25.4474496,P2,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_wash,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,108.88,18.6054144,P2,ISO14064_1,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_general,3,4,5,N2O,I50,kg,X51 quantity × converted rate,END_OF_LIFE,87713.997756,1092.477842051,P2,ISO14064_1,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_plastic,3,4,5,CO2,I49,kg,X51 quantity × converted rate,END_OF_LIFE,16707.428144,45945.427396,P2,ISO14064_1,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_plastic,3,4,5,N2O,I50,kg,X51 quantity × converted rate,END_OF_LIFE,16707.428144,208.09101753352,P2,ISO14064_1,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,hvac,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,111184.6197344,12319.255866572,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,lighting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,97286.5422676,10779.34888325,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,loading,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,137105.2047357,15191.256684716,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,other_operations,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,27796.1549336,3079.8139666429,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,sorting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,167573.0280103,18567.091503541,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,storage_equipment,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,41694.2324004,4619.7209499643,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,upstream,unallocated_charge,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,32708.57104,3624.109671232,P2,ISO14064_1,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14064-1:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,OPERATION,1264853.63443,4994.1060517104,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,OPERATION,1264853.63443,3388857.6779463,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,OPERATION,1264853.63443,47265.64656083,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,OPERATION,172623.4242,725.27165434131,P2,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,OPERATION,172623.4242,462501.11520388,P2,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,OPERATION,172623.4242,47304.938625239,P2,ISO14083,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,OPERATION,870.793428,2.644778330434,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,OPERATION,870.793428,2333.0723129185,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,OPERATION,870.793428,5.0061875540357,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,OPERATION,2.066403,2686.3239,P2,ISO14083,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,1264853.63443,856305.9105091,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,SUPPLY,173494.217628,117455.58533416,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,OPERATION,172737.190131,682.02978044763,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,OPERATION,172737.190131,462805.92244661,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,OPERATION,172737.190131,6454.9247078079,P2,ISO14083,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,SUPPLY,172737.190131,116943.07771869,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F10,kWh,Q03,SERVICE,111184.6197344,51812.03279623,P2,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F10,kWh,Q03,SERVICE,97286.5422676,45335.528696702,P2,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F10,kWh,Q03,SERVICE,137105.2047357,63891.025406836,P2,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F10,kWh,Q03,SERVICE,27796.1549336,12953.008199058,P2,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F10,kWh,Q03,SERVICE,167573.0280103,78089.0310528,P2,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F10,kWh,Q03,SERVICE,41694.2324004,19429.512298586,P2,ISO14083,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,hvac,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,111184.6197344,12319.255866572,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,lighting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,97286.5422676,10779.34888325,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,loading,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,137105.2047357,15191.256684716,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,other_operations,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,27796.1549336,3079.8139666429,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,sorting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,167573.0280103,18567.091503541,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,upstream,storage_equipment,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,41694.2324004,4619.7209499643,P2,ISO14083,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14083:2023,organization crosswalk only
+REP-TW-25,road,road,1,1,,CH4,F02,L,Q02,SERVICE,1264853.63443,4994.1060517104,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,CO2,F01,L,Q02,SERVICE,1264853.63443,3388857.6779463,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,road,1,1,,N2O,F03,L,Q02,SERVICE,1264853.63443,47265.64656083,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CH4,F20,L,Q02,SERVICE,172623.4242,725.27165434131,P2,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,CO2,F19,L,Q02,SERVICE,172623.4242,462501.11520388,P2,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,offroad,1,1,,N2O,F21,L,Q02,SERVICE,172623.4242,47304.938625239,P2,ISO14067,SYNTHETIC,PARTIAL,OFFROAD,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CH4,F08,L,Q02,SERVICE,870.793428,2.644778330434,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,CO2,F07,L,Q02,SERVICE,870.793428,2333.0723129185,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,stationary,1,1,,N2O,F09,L,Q02,SERVICE,870.793428,5.0061875540357,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,675.01792243866,1808.5410097576,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,675.01792243866,2.6652183301691,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,675.01792243866,25.224387767672,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_specialist,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,675.01792243866,456.98713349097,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,1522.0672534938,4077.9969776327,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,1522.0672534938,6.0096797565113,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,1522.0672534938,56.877326266982,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_incinerate,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,1522.0672534938,1030.4395306153,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2,F01,L,Q02,END_OF_LIFE,882.68335408144,2364.9283840042,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CH4,F02,L,Q02,END_OF_LIFE,882.68335408144,3.4851576185324,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,N2O,F03,L,Q02,END_OF_LIFE,882.68335408144,32.984527461111,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,collection,haul_landfill,3,4,5,CO2e,F15,L,Q08,END_OF_LIFE,882.68335408144,597.57663071314,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,B_board,3,4,1,CO2e,T33,kg,Q09,ACQUISITION,270053.71954293,219553.6739884,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,kraft,3,4,1,CO2e,T34,kg,Q09,ACQUISITION,119595.90509318,145907.00421368,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,refrigerant,1,1,,HFC-134a,G134,kg,Q05,SERVICE,2.066403,2686.3239,P2,ISO14067,SYNTHETIC,PARTIAL,GWP-GHG,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,diesel_wtt,3,4,3,CO2e,F15,L,Q08,ACQUISITION,1264853.63443,856305.9105091,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,hub,diesel_wtt,3,4,3,CO2e,F15,L,Q08,ACQUISITION,173494.217628,117455.58533416,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,maintenance,engine_oil,3,4,1,CO2e,T35,kg,Q09,ACQUISITION,3834.993,4180.14237,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CH4,F02,L,Q02,SERVICE,172737.190131,682.02978044763,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,CO2,F01,L,Q02,SERVICE,172737.190131,462805.92244661,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_combustion,3,3,4,N2O,F03,L,Q02,SERVICE,172737.190131,6454.9247078079,P2,ISO14067,SYNTHETIC,PARTIAL,Fguide,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,road,contract_wtt,3,3,4,CO2e,F15,L,Q08,ACQUISITION,172737.190131,116943.07771869,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,water,water_floor,3,4,1,CO2e,T36,m3,Q09,ACQUISITION,175.2,40.8216,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,water,water_wash,3,4,1,CO2e,T36,m3,Q09,ACQUISITION,136.1,31.7113,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,T03 org.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,hvac,2,2,,CO2e,F10,kWh,Q03,SERVICE,111184.6197344,51812.03279623,P2,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,lighting,2,2,,CO2e,F10,kWh,Q03,SERVICE,97286.5422676,45335.528696702,P2,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,loading,2,2,,CO2e,F10,kWh,Q03,SERVICE,137105.2047357,63891.025406836,P2,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,other_operations,2,2,,CO2e,F10,kWh,Q03,SERVICE,27796.1549336,12953.008199058,P2,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,sorting,2,2,,CO2e,F10,kWh,Q03,SERVICE,167573.0280103,78089.0310528,P2,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,grid,storage_equipment,2,2,,CO2e,F10,kWh,Q03,SERVICE,41694.2324004,19429.512298586,P2,ISO14067,SYNTHETIC,PARTIAL,GRID25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,maintenance,hydraulic_oil,3,4,1,CO2e,U41,kg,X51 quantity × converted rate,ACQUISITION,619.2,867.4992,P2,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,PE,3,4,1,CO2e,U37,kg,X51 quantity × converted rate,ACQUISITION,83924.534537008,248842.78262347,P2,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,PP,3,4,1,CO2e,U38,kg,X51 quantity × converted rate,ACQUISITION,35967.657658718,92709.217215752,P2,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,legacy_film,3,4,1,CO2e,U40,kg,X51 quantity × converted rate,ACQUISITION,7310.32,21320.585781942,P2,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,packaging,wood_dunnage,3,4,1,CO2e,U39,kg,X51 quantity × converted rate,ACQUISITION,41962.267268504,11309.005591894,P2,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_floor,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,148.92,25.4474496,P2,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,sewer,sewer_wash,3,4,5,CO2e,U43,m3,X51 quantity × converted rate,SERVICE,108.88,18.6054144,P2,ISO14067,SYNTHETIC,PARTIAL,UK25,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_general,3,4,5,N2O,I50,kg,X51 quantity × converted rate,END_OF_LIFE,87713.997756,1092.477842051,P2,ISO14067,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_plastic,3,4,5,CO2,I49,kg,X51 quantity × converted rate,END_OF_LIFE,16707.428144,45945.427396,P2,ISO14067,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,treatment,incinerate_plastic,3,4,5,N2O,I50,kg,X51 quantity × converted rate,END_OF_LIFE,16707.428144,208.09101753352,P2,ISO14067,SYNTHETIC,PARTIAL,TWIP,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,hvac,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,111184.6197344,12319.255866572,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,lighting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,97286.5422676,10779.34888325,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,loading,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,137105.2047357,15191.256684716,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,other_operations,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,27796.1549336,3079.8139666429,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,sorting,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,167573.0280103,18567.091503541,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only
+REP-TW-25,upstream,storage_equipment,3,4,3,CO2e,F28b,kWh,Q08,ACQUISITION,41694.2324004,4619.7209499643,P2,ISO14067,SYNTHETIC,PARTIAL,HIST-CFP-2,profile_delta.activity_key,ISO 14067:2018,organization crosswalk only

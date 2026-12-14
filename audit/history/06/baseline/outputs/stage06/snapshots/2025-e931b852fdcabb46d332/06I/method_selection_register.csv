@@ -1,0 +1,9 @@
+phase,method,basis,status
+06B,月分區欄位投影、分段聚合與一趟一標籤,12 月耗用／里程／tkm 及 B1–B3 同界對帳,PASS
+06C,年度企業與代表性分流,Scope 熱點同界，未知排放維持空值,PASS
+06D,StandardScaler、PCA、K-means,共同特徵空間、車輛重抽與奇偶月 ARI,PASS
+06E,Baseline、MLR、Ridge、RF、XGBoost,共同切分，驗證 MAE 選模，獨立未見車輛比較,PASS
+06F,HistGradientBoosting Quantile、Permutation、PDP,驗證集無需擴寬，報告原始交叉及有限共同支持,PASS
+06G,Isolation Forest、Residual MAD,不使用真值設定驗證門檻，測試集連續分數 ROC/AP,PASS
+06H,雙案例管理與場景登錄,逐項註記活動、物理限制及補件,PASS
+06I,唯讀指紋、Pytest、重播及發行封存,評估輸入及模型輸出實測一致,PASS

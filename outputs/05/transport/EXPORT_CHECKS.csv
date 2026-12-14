@@ -1,0 +1,22 @@
+rule,actual,expected,result
+export ghg_inventory_annual,True,True,PASS
+export ghg_inventory_monthly,True,True,PASS
+export ghg_month_site_pool,True,True,PASS
+export cfp_month_site,True,True,PASS
+export cfp_lifecycle_stages,True,True,PASS
+export cfp_process_summary,True,True,PASS
+export transport_chain_annual,True,True,PASS
+export transport_fleet_cross,True,True,PASS
+export transport_monthly,True,True,PASS
+export power_summary,True,True,PASS
+export packaging_material_summary,True,True,PASS
+export water_wastewater_summary,True,True,PASS
+export waste_material_summary,True,True,PASS
+export waste_treatment_summary,True,True,PASS
+cross-filter keys,0,0,PASS
+cross-filter weights,0,0,PASS
+service refusal,2,2,PASS
+sankey mass,True,True,PASS
+sample,48,48,PASS
+case distinction,0,0,PASS
+metric IDs,210,210,PASS

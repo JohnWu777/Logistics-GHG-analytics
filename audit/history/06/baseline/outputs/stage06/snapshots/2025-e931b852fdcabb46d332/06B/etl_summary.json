@@ -1,0 +1,19 @@
+{
+  "rep_operations": 64637,
+  "rep_fuel_forecast": 56874,
+  "rep_fuel_audit": 56874,
+  "rep_anomaly_truth": 56874,
+  "excluded_records": 8275,
+  "shipment_trip_links": 607522,
+  "facility_electricity": 288,
+  "indirect_activity": 60,
+  "refrigerant_activity": 72,
+  "demand": 12,
+  "data_quality_summary": 12,
+  "rep_vehicle_annual": 120,
+  "rep_vehicle_monthly": 1361,
+  "vehicle_register": 160,
+  "facility_register": 6,
+  "kerry_annual_activity": 6,
+  "official_benchmark": 48
+}

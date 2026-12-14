@@ -1,0 +1,4 @@
+cluster,vehicles,mean_trip_km,load_rate,empty_rate,action,electrification_screen,decision,case_id,activity_year,data_classification,source_version
+1,55,69.0038769335,0.503436150887,0.147419280981,檢視時窗與回程配對後安排回程集貨,可先核對短程回站、逐日排班、充電時間、實際車型負載、配電與續航,candidate for testing,REP-TW-25,2025,SYNTHETIC,2025-c4241a1e1a20a333b9a8
+2,46,167.289187986,0.368637102664,0.0863741053469,先核對載重與容積瓶頸，再試行跨訂單整併,先取得車輛日行程、補能計畫與續航餘裕,candidate for testing,REP-TW-25,2025,SYNTHETIC,2025-c4241a1e1a20a333b9a8
+3,19,275.156170854,0.192038494528,0.0986332832311,先核對載重與容積瓶頸，再試行跨訂單整併,先取得車輛日行程、補能計畫與續航餘裕,candidate for testing,REP-TW-25,2025,SYNTHETIC,2025-c4241a1e1a20a333b9a8

@@ -1,0 +1,9 @@
+﻿case_id,facility_id,basis,numerator,denominator,intensity,unit
+REP-TW-25,,road/operational distance,3442865.36768,6251588.563,0.550718482668,kgCO2e/vehicle-km
+REP-TW-25,,road/controlled register,3442.86536768,124,27.7650432877,tCO2e/vehicle/year
+REP-TW-25,H01,site purchased electricity/load + unload,47975.4382954,63968.499,0.749985368508,kgCO2e/handled-t
+REP-TW-25,H02,site purchased electricity/load + unload,48781.8552816,63938.914,0.762944695645,kgCO2e/handled-t
+REP-TW-25,H03,site purchased electricity/load + unload,47759.5326718,63647.175,0.750379457875,kgCO2e/handled-t
+REP-TW-25,H04,site purchased electricity/load + unload,47718.224675,63579.882,0.750523957798,kgCO2e/handled-t
+REP-TW-25,H05,site purchased electricity/load + unload,46821.4915489,62225.192,0.75245234356,kgCO2e/handled-t
+REP-TW-25,H06,site purchased electricity/load + unload,47695.7900822,62354.614,0.764911961161,kgCO2e/handled-t

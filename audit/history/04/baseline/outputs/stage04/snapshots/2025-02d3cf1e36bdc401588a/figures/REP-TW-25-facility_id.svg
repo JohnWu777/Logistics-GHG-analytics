@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#153745">
+<text x="24.00" y="35.00" text-anchor="start" font-size="23" font-weight="700">依場站歸屬</text>
+<text x="24.00" y="62.00" text-anchor="start" font-size="15" font-weight="400">REP-TW-25　2025　模擬案例；車輛依車籍站歸屬</text>
+<text x="85.00" y="91.00" text-anchor="start" font-size="13" font-weight="400">tCO₂e</text>
+<path d="M85 340.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="344.00" text-anchor="end" font-size="12" font-weight="400">0</text>
+<path d="M85 280.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="284.50" text-anchor="end" font-size="12" font-weight="400">284</text>
+<path d="M85 221.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="225.00" text-anchor="end" font-size="12" font-weight="400">569</text>
+<path d="M85 161.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="165.50" text-anchor="end" font-size="12" font-weight="400">853</text>
+<path d="M85 102.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="106.00" text-anchor="end" font-size="12" font-weight="400">1,138</text>
+<rect x="111.95" y="140.57" width="74.43" height="199.43" fill="#287775"/>
+<text x="149.17" y="364.00" text-anchor="middle" font-size="12" font-weight="400">H01</text>
+<text x="149.17" y="133.57" text-anchor="middle" font-size="12" font-weight="400">953.21</text>
+<rect x="240.28" y="127.50" width="74.43" height="212.50" fill="#287775"/>
+<text x="277.50" y="364.00" text-anchor="middle" font-size="12" font-weight="400">H02</text>
+<text x="277.50" y="120.50" text-anchor="middle" font-size="12" font-weight="400">1,015.66</text>
+<rect x="368.62" y="194.09" width="74.43" height="145.91" fill="#287775"/>
+<text x="405.83" y="364.00" text-anchor="middle" font-size="12" font-weight="400">H03</text>
+<text x="405.83" y="187.09" text-anchor="middle" font-size="12" font-weight="400">697.41</text>
+<rect x="496.95" y="140.49" width="74.43" height="199.51" fill="#287775"/>
+<text x="534.17" y="364.00" text-anchor="middle" font-size="12" font-weight="400">H04</text>
+<text x="534.17" y="133.49" text-anchor="middle" font-size="12" font-weight="400">953.56</text>
+<rect x="625.28" y="155.11" width="74.43" height="184.89" fill="#287775"/>
+<text x="662.50" y="364.00" text-anchor="middle" font-size="12" font-weight="400">H05</text>
+<text x="662.50" y="148.11" text-anchor="middle" font-size="12" font-weight="400">883.69</text>
+<rect x="753.62" y="175.65" width="74.43" height="164.35" fill="#287775"/>
+<text x="790.83" y="364.00" text-anchor="middle" font-size="12" font-weight="400">H06</text>
+<text x="790.83" y="168.65" text-anchor="middle" font-size="12" font-weight="400">785.54</text>
+</g></svg>

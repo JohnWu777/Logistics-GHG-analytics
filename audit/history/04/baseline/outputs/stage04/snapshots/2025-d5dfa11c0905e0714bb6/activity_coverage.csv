@@ -1,0 +1,20 @@
+﻿case_id,emission_source,unit,matched_activity,matched_records,known_input_quantity,pct_of_known_input,basis
+KERRY-TW-25,diesel,L,14161910,1,14161910,100,public_activity_annual/O003
+KERRY-TW-25,diesel_wtt,L,14161910,1,14161910,100,public_activity_annual/O003
+KERRY-TW-25,electricity,kWh,45558823,1,45558823,100,public_activity_annual/O009
+KERRY-TW-25,gasoline,L,42905,1,42905,100,public_activity_annual/O006
+KERRY-TW-25,gasoline_wtt,L,42905,1,42905,100,public_activity_annual/O006
+KERRY-TW-25,natural_gas,m3,0,1,0,,public_activity_annual/O076
+KERRY-TW-25,purchased_electricity_wtt,kWh,45558823,1,45558823,100,public_activity_annual/O009
+REP-TW-25,diesel_wtt,L,1438347.85206,61234,1438347.85206,100,scope3_activities.quantity by process
+REP-TW-25,electricity,kWh,615348.353122,2190,615348.353122,100,electricity_records.total
+REP-TW-25,offroad,L,172623.4242,2190,172623.4242,100,fuel_records.consumption by use_type
+REP-TW-25,purchased_electricity_wtt,kWh,615348.353122,2190,615348.353122,100,scope3_activities.quantity by process
+REP-TW-25,refrigerant,kg,2.066403,72,2.066403,100,withheld simulated leakage (check only)
+REP-TW-25,road,L,1264853.63443,56874,1264853.63443,100,fuel_records.consumption by use_type
+REP-TW-25,stationary,L,870.793428,2170,870.793428,100,fuel_records.consumption by use_type
+KERRY-TW-25,waste_incinerated,t,0,0,1430.04,0,eligible activity / independently recorded quantity
+KERRY-TW-25,waste_landfilled,t,0,0,28.41,0,eligible activity / independently recorded quantity
+REP-TW-25,contracted_road,tkm,0,0,1477768.04374,0,eligible activity / independently recorded quantity
+REP-TW-25,incineration_unspecified_facility,t,0,0,208.8428518,0,eligible activity / independently recorded quantity
+REP-TW-25,packaging,t,0,0,607.5428416,0,eligible activity / independently recorded quantity

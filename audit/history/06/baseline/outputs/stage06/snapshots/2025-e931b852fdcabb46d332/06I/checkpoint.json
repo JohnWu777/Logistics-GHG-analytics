@@ -1,0 +1,89 @@
+{
+  "phase": "06I",
+  "status": "PASS",
+  "inputs": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "input_current_sha256": {
+    "03": "a94490335dedb713fe21b791fe8440c107fc54298c9a754247198075c048a31a",
+    "04": "77067d963f5ab0ceea6a78166bcc48bbd75d8f846ad716d9ad62d2668b2af452",
+    "05": "a1350c7646c9f71ac17f507fcb1098c3762c86e986e3ed653642d3ca08d15991"
+  },
+  "input_manifest_sha256": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+    "05": "447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795"
+  },
+  "program_sha256": {
+    "scripts/run_stage06.sh": "0fcc95cb8e27964a3eec85316bf6a72a543d32f753702d4c725832829f90cf78",
+    "scripts/verify_stage06_release.py": "03088b9a76430b9437f78ae198e66c711e10e4c3b2d750017fac01246be195b2",
+    "src/analytics/common.py": "f0a579b56cc18bac92d6f9cc8e734245b67d57b84a8ac341c2483023648f9702",
+    "src/analytics/pipeline.py": "6ea8f2d52b1350715722145f228da60d06dfa6e0691550dd25de52809201a466",
+    "src/analytics/reporting.py": "faf500c276b9ff9af653bfd9b325a520ce0516efdd6b9c247d4b3270bc19219a",
+    "src/analytics/validation.py": "c351130699eb44e47ce0d0461b50aa992e9de9a7892036082b0edea6f01929f4",
+    "tests/test_stage06.py": "8158ce75faf741645e89efaeebaa3d41dbbbd3d27760785b09fc5a0310b17d7a"
+  },
+  "previous_checkpoint_sha256": "e158da5f6dc91acaca9b74039aa33cb188e54e2b671c1d5ef83acc7c20ef1e33",
+  "environment": {
+    "python_version": "3.12.16",
+    "packages": {
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "duckdb": "2.0.1",
+      "fonttools": "4.69.1",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.31.0",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "plotly": "7.2.0",
+      "pluggy": "1.7.0",
+      "pyarrow": "26.0.1",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "xgboost": "3.4.1"
+    },
+    "libomp_sha256": "7fe04d06d824817d39e4c99ec44e837fd6b5f0f75f2cc3e77a384c298f3f1709",
+    "seed": 20261209
+  },
+  "output_files": {
+    "historical_integrity.json": "ec398e89fa0e030635071c50f9e27652003df185b93f90f13bcc9cd5e2b8b602",
+    "method_selection_register.csv": "28c9b33c7b13cf4b2d3a3794f51a4900d4acd01cb7b3bb78d7792d359a1f773c",
+    "pytest.log": "6308a2a9509c0e9244054a3f16c2422cdb203d1307d6aca5a0e024dab0bd9a6b",
+    "pytest.xml": "f40b2aa639b3d7240b0ec6eb2ff05683945e1630779add5773e22d3cf550f599",
+    "release_dataset_manifest.csv": "f4b7a19016ca5f9109a1426ddcc38b53eb78a2f2825a06e10deae2552285fd09",
+    "reports/Stage06-Anomaly-Detection-Report.md": "1978865fb827ee3ee6ed4ec45da54c636a8c582120dad93018fe48799c9bafd2",
+    "reports/Stage06-Data-Preparation-Report.md": "26de51a7a56b0d4e481730b0b80db8a1c22988137d17fae6c9b92930e7ba4181",
+    "reports/Stage06-EDA-Report.md": "b91983c3e2c6b60bbc43529faaef509538b7591433299f119a6fd7c4e4674450",
+    "reports/Stage06-Executive-Summary.md": "66e28c3dbff4c154ac7b73e364673a034ff6ccc6f54d6384e9bc83af263a3d1e",
+    "reports/Stage06-Fuel-Model-Cards.md": "df548f94b52e208c739a1f424c773241dfe05f7dead44d90de4999dd74edd60b",
+    "reports/Stage06-Fuel-Prediction-Report.md": "0b4044fbb1ebc6041adef382eb4630b51e751a46bed2b10b320e5e0e5ac3c0b4",
+    "reports/Stage06-Fuel-Uncertainty-Report.md": "ad69733f85ffcc8aaad6316f1e45577e53a0ca81483b6b79513255f5e931808b",
+    "reports/Stage06-Integrated-Management-Insights.md": "241be389b3d1fa35c0f0f5f5adeb2fb4cc60e3148e5faea42fefcd0ea883f571",
+    "reports/Stage06-KERRY-Carbon-Diagnostics.md": "ad29e587312bf831f1f398a1318fda8fc6fba2fefeba18584d9fc4719dc2a007",
+    "reports/Stage06-Model-Interpretation-Report.md": "dbded8c28388e06d65f881507214033d33c988c24473fffb854d4a7924d2ee24",
+    "reports/Stage06-PCA-Clustering-Report.md": "964d46d2de13fed2fb0d5101cdba1b5c248cb1711630c477638bac0ef502c4b7",
+    "reports/Stage06-REP-Fleet-Analytics.md": "f00ae0c5faf4e77daf54ccaa2e7e72a05c3b458e554252c72c2ee1fb73215d8c",
+    "reports/Stage06-Validation-Report.md": "a6f6710a968db0cdcc4aef0ff7d5e4658e186356c108317c6cf650b4decc3f43",
+    "reproducibility_summary.json": "b97f7b4d7949d574fd45af2fa194c869e77b967025f203b5ff4a45e6a78f64e2",
+    "resource_usage.json": "7d0bc10177104e7f0bbd0eb7e0618feece21c833ddf7dc132b5155d31d8885a3",
+    "stage04_readonly_validation.csv": "e9f637654a19f5f7b2375d8408dd028206d40808a30100fb90372d41ab6675f8",
+    "test_results.csv": "9936079b36e6257f0457195c5c5cafb5566cfadc6aea60f7afcd8cc9021c9dc6",
+    "validation_summary.json": "895589cdd74dfd8aca83c76854ab05addfb7dd61f21192b1aac2ec478e905474"
+  },
+  "datasets": {},
+  "completed_files": 23
+}

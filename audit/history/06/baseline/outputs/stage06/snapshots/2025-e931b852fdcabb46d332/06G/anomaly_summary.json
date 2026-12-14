@@ -1,0 +1,139 @@
+{
+  "metrics": [
+    {
+      "method": "isolation_forest",
+      "rows": 9201,
+      "positives": 133,
+      "flagged": 179,
+      "audit_fraction": 0.01945440713,
+      "threshold": 0.613283162498,
+      "precision": 0.178770949721,
+      "recall": 0.240601503759,
+      "f1": 0.205128205128,
+      "roc_auc": 0.802089310174,
+      "average_precision": 0.136535574869,
+      "baseline_prevalence": 0.014454950549,
+      "label_metric_status": "PASS"
+    },
+    {
+      "method": "residual_mad",
+      "rows": 9201,
+      "positives": 133,
+      "flagged": 170,
+      "audit_fraction": 0.018476252581,
+      "threshold": 19.688135374368,
+      "precision": 0.205882352941,
+      "recall": 0.263157894737,
+      "f1": 0.23102310231,
+      "roc_auc": 0.889415311548,
+      "average_precision": 0.194775734279,
+      "baseline_prevalence": 0.014454950549,
+      "label_metric_status": "PASS"
+    }
+  ],
+  "precision_at_k": [
+    {
+      "method": "isolation_forest",
+      "k": 25,
+      "audited": 25,
+      "injected_found": 8,
+      "precision_at_k": 0.32,
+      "fraction_reviewed": 0.002717095968
+    },
+    {
+      "method": "isolation_forest",
+      "k": 50,
+      "audited": 50,
+      "injected_found": 13,
+      "precision_at_k": 0.26,
+      "fraction_reviewed": 0.005434191936
+    },
+    {
+      "method": "isolation_forest",
+      "k": 100,
+      "audited": 100,
+      "injected_found": 19,
+      "precision_at_k": 0.19,
+      "fraction_reviewed": 0.010868383871
+    },
+    {
+      "method": "isolation_forest",
+      "k": 200,
+      "audited": 200,
+      "injected_found": 35,
+      "precision_at_k": 0.175,
+      "fraction_reviewed": 0.021736767743
+    },
+    {
+      "method": "isolation_forest",
+      "k": 185,
+      "audited": 185,
+      "injected_found": 32,
+      "precision_at_k": 0.172972972973,
+      "fraction_reviewed": 0.020106510162
+    },
+    {
+      "method": "residual_mad",
+      "k": 25,
+      "audited": 25,
+      "injected_found": 16,
+      "precision_at_k": 0.64,
+      "fraction_reviewed": 0.002717095968
+    },
+    {
+      "method": "residual_mad",
+      "k": 50,
+      "audited": 50,
+      "injected_found": 24,
+      "precision_at_k": 0.48,
+      "fraction_reviewed": 0.005434191936
+    },
+    {
+      "method": "residual_mad",
+      "k": 100,
+      "audited": 100,
+      "injected_found": 29,
+      "precision_at_k": 0.29,
+      "fraction_reviewed": 0.010868383871
+    },
+    {
+      "method": "residual_mad",
+      "k": 200,
+      "audited": 200,
+      "injected_found": 37,
+      "precision_at_k": 0.185,
+      "fraction_reviewed": 0.021736767743
+    },
+    {
+      "method": "residual_mad",
+      "k": 185,
+      "audited": 185,
+      "injected_found": 36,
+      "precision_at_k": 0.194594594595,
+      "fraction_reviewed": 0.020106510162
+    }
+  ],
+  "split_truth": [
+    {
+      "index": 0,
+      "temporal": "test",
+      "count": 9201,
+      "sum": 133
+    },
+    {
+      "index": 1,
+      "temporal": "train",
+      "count": 38686,
+      "sum": 555
+    },
+    {
+      "index": 2,
+      "temporal": "validation",
+      "count": 8987,
+      "sum": 144
+    }
+  ],
+  "residual_center_l": -0.033625789542568896,
+  "scaled_mad_l": 0.37931634474725245,
+  "threshold_audit_fraction": 0.02
+}

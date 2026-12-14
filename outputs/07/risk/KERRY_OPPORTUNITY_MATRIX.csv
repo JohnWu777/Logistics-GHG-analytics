@@ -1,0 +1,4 @@
+case_id,priority,scope,need,decision,release_version
+KERRY-TW-25,1,S4 年度購電,各電號、轉售電核對與契約電價,僅試算年度節電及變動費,T05.3-2025-v1
+KERRY-TW-25,2,S4a–e 設備,分表、工時及設備基線,拒算設備成效,T05.3-2025-v1
+KERRY-TW-25,3,服務與其他措施,運距、貨量、用途、物料與查驗邊界,拒算服務及投資排序,T05.3-2025-v1

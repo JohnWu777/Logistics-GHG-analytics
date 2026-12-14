@@ -1,0 +1,15 @@
+{
+  "case_id": "REP-TW-25",
+  "floor_count": 0,
+  "p05_l": 7.052201740098266,
+  "p50_l": 7.377395849896233,
+  "p95_l": 8.691306456260294,
+  "predicted_l": 7.694387527230044,
+  "result_class": "MODEL_PREDICTION",
+  "scheme": "temporal",
+  "source_version": "2025-e931b852fdcabb46d332",
+  "stage06_saved_l": 7.694387527230044,
+  "trip_id": "20251107-H01-001-1",
+  "vehicle_id": "V0013",
+  "year": 2025
+}

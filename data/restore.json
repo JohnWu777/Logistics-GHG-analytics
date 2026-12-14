@@ -1,0 +1,66 @@
+{
+  "data/annual/processed/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/audit/case_id=REP-TW-25/year_month=2025-07/unserved_demand.parquet": [
+    {
+      "path": "data/annual/processed/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/audit/case_id=REP-TW-25/year_month=2025-06/unserved_demand.parquet",
+      "sha256": "9662b0f7264543a42282bddc6b7422ad28f506798e26f435d23ea6ee47cf301e"
+    }
+  ],
+  "data/annual/processed/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/audit/case_id=REP-TW-25/year_month=2025-08/unserved_demand.parquet": [
+    {
+      "path": "data/annual/processed/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/audit/case_id=REP-TW-25/year_month=2025-06/unserved_demand.parquet",
+      "sha256": "9662b0f7264543a42282bddc6b7422ad28f506798e26f435d23ea6ee47cf301e"
+    }
+  ],
+  "data/annual/synthetic/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/case_id=REP-TW-25/year_month=2025-07/unserved_demand.csv": [
+    {
+      "path": "data/annual/synthetic/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/case_id=REP-TW-25/year_month=2025-06/unserved_demand.csv",
+      "sha256": "9982b246584aa65fca84b91206a9c3052bcc4b83fc2c1e55279a3a20131a60f7"
+    }
+  ],
+  "data/annual/synthetic/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/case_id=REP-TW-25/year_month=2025-08/unserved_demand.csv": [
+    {
+      "path": "data/annual/synthetic/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/case_id=REP-TW-25/year_month=2025-06/unserved_demand.csv",
+      "sha256": "9982b246584aa65fca84b91206a9c3052bcc4b83fc2c1e55279a3a20131a60f7"
+    }
+  ],
+  "audit/history/05/baseline/outputs/stage05/snapshots/2025-030c4bf416c084aa4e53/track_a_track_b_reconciliation.csv": [
+    {
+      "path": "data/parts/b74c770644a7b4de2c7d2a4c8b8a1971349d1507dec8a4a6f047a5b6ce81e659/000.part",
+      "sha256": "b4a33fe040634b36d5627802cd3e4beca1330c80e0f337e244abdb21aec31bf0"
+    },
+    {
+      "path": "data/parts/b74c770644a7b4de2c7d2a4c8b8a1971349d1507dec8a4a6f047a5b6ce81e659/001.part",
+      "sha256": "f437862074a08def7eac4a8d1baf0ccd4b31f8ddb5b1e6a0cf65f85b99fd61d6"
+    },
+    {
+      "path": "data/parts/b74c770644a7b4de2c7d2a4c8b8a1971349d1507dec8a4a6f047a5b6ce81e659/002.part",
+      "sha256": "6fbb4afd959af7d01822f0787f46d9d06d9147ebbcfb22c50db11c0ca3cf6ef6"
+    },
+    {
+      "path": "data/parts/b74c770644a7b4de2c7d2a4c8b8a1971349d1507dec8a4a6f047a5b6ce81e659/003.part",
+      "sha256": "09ec9c7d034afab22f4a103b06d98cf98198241f19a3ef2886d07bb53fad69f8"
+    }
+  ],
+  "audit/history/05/baseline/outputs/stage05/snapshots/2025-c4241a1e1a20a333b9a8/track_a_track_b_reconciliation.csv": [
+    {
+      "path": "data/parts/8ce7c5c7bc8f4700fc39605d2a66500b796b97d19c358d40d285263e8929c21c/000.part",
+      "sha256": "a24af8918beb703f006325c2c6a55323d3d27398753c1a9b5ff4dfd9e19bd40f"
+    },
+    {
+      "path": "data/parts/8ce7c5c7bc8f4700fc39605d2a66500b796b97d19c358d40d285263e8929c21c/001.part",
+      "sha256": "8e981251e67c1442599a536aacdd95d0ab0c595df5e84e25df4939ab0422eebe"
+    },
+    {
+      "path": "data/parts/8ce7c5c7bc8f4700fc39605d2a66500b796b97d19c358d40d285263e8929c21c/002.part",
+      "sha256": "3e336e100dca73a192e0ba4e5898fd06204552f26fa4a592a524c04e18cf1ca4"
+    },
+    {
+      "path": "data/parts/8ce7c5c7bc8f4700fc39605d2a66500b796b97d19c358d40d285263e8929c21c/003.part",
+      "sha256": "6b69884dda589356233e87ecc3afe999a04feb303f96e6eea8e36050131380a7"
+    },
+    {
+      "path": "data/parts/8ce7c5c7bc8f4700fc39605d2a66500b796b97d19c358d40d285263e8929c21c/004.part",
+      "sha256": "8e2882c30662b49ed0ab16ee76ef4dc50d0269ceeef0b7e6e84c6e162fadca38"
+    }
+  ]
+}

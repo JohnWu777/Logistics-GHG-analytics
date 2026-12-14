@@ -1,0 +1,32 @@
+table,field,type,unit_or_domain,nullable,key,release_version
+JOINT_MONTE_CARLO_DRAWS,case_id,str,REP-TW-25,False,True,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,profile,str,P1 / P2,False,True,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,scenario,str,S6 / S7,False,True,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,price_case,str,adverse / reference / favorable,False,True,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,implementation_rate,float64,fraction,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,ev_kwh_per_km,float64,kWh/km,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,baseline_diesel_l,float64,L,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,scenario_diesel_l,float64,L,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,diesel_saved_l,float64,L,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,station_electricity_saved_kwh,float64,kWh,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,ev_km,float64,km,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,ev_charging_kwh,float64,kWh,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,refrigerant_reduction_kg,float64,kg refrigerant,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,carbon_reduction_tCO2e,float64,tCO2e,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,diesel_saved_TWD,float64,TWD,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,station_saved_TWD,float64,TWD,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,ev_charge_TWD,float64,TWD,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,net_energy_saved_TWD,float64,TWD,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,TWD_per_positive_t,float64,TWD/tCO2e,True,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,null_reason,object,MISSING / NONPOSITIVE_OR_TOLERANCE,True,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,quadrant,str,Q1–Q4 / boundary,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,target,bool,boolean,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,release_version,str,T05.3-2025-v1,False,False,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,draw_id,int64,0–4999,False,True,T05.3-2025-v1
+JOINT_MONTE_CARLO_DRAWS,carbon_residual_t,float64,tCO2e,False,False,T05.3-2025-v1
+PAIRED_DRAWS,draw_id,int64,0–4999,False,True,T05.3-2025-v1
+PAIRED_DRAWS,profile,str,P1 / P2,False,True,T05.3-2025-v1
+PAIRED_DRAWS,price_case,str,adverse / reference / favorable,False,True,T05.3-2025-v1
+PAIRED_DRAWS,carbon_delta_t,float64,tCO2e,False,False,T05.3-2025-v1
+PAIRED_DRAWS,energy_delta_TWD,float64,TWD,False,False,T05.3-2025-v1
+PAIRED_DRAWS,quadrant,str,Q1–Q4 / boundary,False,False,T05.3-2025-v1

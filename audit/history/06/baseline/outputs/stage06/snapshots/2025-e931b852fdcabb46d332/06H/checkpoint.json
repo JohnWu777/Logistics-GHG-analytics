@@ -1,0 +1,70 @@
+{
+  "phase": "06H",
+  "status": "PASS",
+  "inputs": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "input_current_sha256": {
+    "03": "a94490335dedb713fe21b791fe8440c107fc54298c9a754247198075c048a31a",
+    "04": "77067d963f5ab0ceea6a78166bcc48bbd75d8f846ad716d9ad62d2668b2af452",
+    "05": "a1350c7646c9f71ac17f507fcb1098c3762c86e986e3ed653642d3ca08d15991"
+  },
+  "input_manifest_sha256": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+    "05": "447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795"
+  },
+  "program_sha256": {
+    "src/analytics/common.py": "f0a579b56cc18bac92d6f9cc8e734245b67d57b84a8ac341c2483023648f9702",
+    "src/analytics/management_insights.py": "d80d4d66d2dd120821e05cae41da8c00c7858611eaeb1e2e1658e2f5ac05d09b"
+  },
+  "previous_checkpoint_sha256": "306d10c6ae610d8af2cceca447d4c5532edd6e4f4ab1930cb6057571b42d2a76",
+  "environment": {
+    "python_version": "3.12.16",
+    "packages": {
+      "cloudpickle": "3.1.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "duckdb": "2.0.1",
+      "fonttools": "4.69.1",
+      "iniconfig": "2.3.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.31.0",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pillow": "13.0.0",
+      "plotly": "7.2.0",
+      "pluggy": "1.7.0",
+      "pyarrow": "26.0.1",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "xgboost": "3.4.1"
+    },
+    "libomp_sha256": "7fe04d06d824817d39e4c99ec44e837fd6b5f0f75f2cc3e77a384c298f3f1709",
+    "seed": 20261209
+  },
+  "output_files": {
+    "case_analysis_feasibility_matrix.csv": "0c887a58d0103822ee2dfc716f2c59da331caf5065496254e8ff5bde417e581e",
+    "compact_summary.json": "cf993acaa831ddc373b0960668a02520ef4b0db6304a4e5b4117c185510c0c6f",
+    "decarbonization_opportunity_register.csv": "3668d9e23901dbe90f0bdd06178204d394866a5a7ec0b22b438d8a4eb365b979",
+    "kerry_annual_carbon_management.csv": "6d4bb7f1cec17019e2fcb6171500d568d48ef40ad14338338c3389542e94fbf5",
+    "kerry_annual_carbon_management.parquet": "1115d5870f96841a9fc370cad2e8f1b27a46a05b67f2d4b27338e4bcb77ae570",
+    "kerry_data_gap_priorities.csv": "cf5c0529becaf60780024dfae3a9bb6b3d17bb8a4a15006bd059069366675f31",
+    "management_recommendation_matrix.csv": "6eacd66dfe02f64e19ed68e0bc694942663e37f42ac39a6b9a8abaf2d150dbf1",
+    "resource_usage.json": "d4555c2ae26dda1e02c5e9c82d0f254a4dce88670ef65c38f29fb4001724c425",
+    "scenario_parameter_candidates.csv": "9500e3cd676f30d452a6dab77b5783bb08898212be68127e24b899bcf9e5aa3a"
+  },
+  "datasets": {},
+  "completed_files": 9
+}

@@ -1,0 +1,3 @@
+case_id,boundary_id,population,period_start,period_end,case_kind
+KERRY-TW-25,KERRY-DOMESTIC-WORKING-V1,Kerry TJ working boundary; activity scope varies by disclosure,2025-01-01,2025-12-31,OBSERVED
+REP-TW-25,REP-DOMESTIC-V1,Independent fictitious logistics network,2025-01-01,2025-12-31,SYNTHETIC

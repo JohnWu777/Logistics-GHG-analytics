@@ -1,0 +1,8 @@
+suite,passed,failed
+tests.test_stage04,40,0
+tests.test_stage05,34,0
+tests.test_task01_methodology,12,0
+tests.test_task02,12,0
+tests.test_task03,18,0
+DATA_QUALITY_RESULTS,143,0
+EXPORT_CHECKS,21,0

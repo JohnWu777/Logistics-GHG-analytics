@@ -1,0 +1,227 @@
+original,sha256,component,action,review
+public/.gitattributes,cc5569403b253a8e7f72de4d8c16054cd36abbc68065e21678e5ed5ace1b42d6,FILE,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/anomaly_records_manifest.json,1bfeaaa62d9314ed5f201576bf118706d4981fcb4083d006700b9f02f0466867,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_01.json,cabe06a6e361d65cc12b514f386ab145e51f2dadd679b8a186ca40b1b977c767,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_02.json,4145cff4d54eb07c8f03cf4d755654709d1fb8e5050f3b947e4e499a505e3435,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_03.json,086e795ae910c98c89b18667a3568a7339c2ae50a3084aaad7c47e3939a1f8e4,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_04.json,b49a57d70da60e5e1934363f3a528ab24592ae4c7a54a51a9acfc07159b8b95d,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_05.json,787d3977c83ccc87d918f142800436f9287df1a6a0bfb989b60f5a51a5506bbd,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_06.json,1502fecd1e43bb0224c27efacfc8d933f5e6098476345f536b627f475f27939b,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_07.json,07f91226c99273113ed03048d45ded51f5c163244a48005c467dfdb440c8d678,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_08.json,b4bc5df5afcc4727d2fc57005b680468f49ffe4804eeb46ec24c13b80dc43a42,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_09.json,0868e4b4138dd45a5723b16bbf242e2d33c0ddf2fcec8e681a4a5632aa01a1b9,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/isolation_forest_10.json,5d880f98171b8043f3ce32e6107b1e0b246e01dad0c1b008b8c271308a5b2486,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_01.json,201b9be5f61991d9ccd0eee73359f58dc2f6cccaa8e2e5314ec3b6396b972d9e,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_02.json,a447e70477a7f1616f5d04980b5493f00815ea44173b1359dca38852eaa1442f,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_03.json,05b6c5c417c6afcb96f6b2e2eb47234f18efcdd347f8971ab431d693fb77f64b,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_04.json,c478d3a1669fb172b5477799eb2bdcdbe98874dbaab47ab807ad673437f6aef6,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_05.json,14ed02c25c4ace6323364ab564ae6a2ac4da49937561519d74304a23a5c2e3eb,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_06.json,bbc8dc004e0720ea272d568761c49f99042b62ea2af357d0c7071dc49f0a85b1,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_07.json,5616193ca3a9784c619d4098d11cd169ffdf6f48b30802a2df3e280667004ec0,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_08.json,400d1e6c9cb75da8aca410a77690ae8d329eefaeb93937edbe0ac5947a18ae28,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_09.json,7d2a648cdcaebd71121bf59109d28d29c164e85d872a9e2231297f1d5645087b,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/chunks/residual_mad_10.json,d3ba84c7dd7c140ebe7c9f8890bd727c95f53848883999d7b7cedfc89c6018e6,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/data/stage06/dlca_stage06_ml.json,07dd5845f948e2da8a6cf7ac6007db15084efde26bb7386dedff5452d5d1721f,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+public/favicon.png,e83dfb12d209c2da1390e424398f81e745992339073f7e6ef38ae8b5aea1b522,FILE,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Icon(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Sidebar(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,CaseSelector(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Header(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,StatusBadge(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,KpiCard(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Card(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,DonutChart(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,ParetoChart(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,TrendChart(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Unavailable(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,ScenarioStrip(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Recommendations(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Overview(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,組織溫室氣體排放,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,服務碳足跡強度,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,總運輸活動量,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,平均燃油效率,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Scope 排放結構,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,排放源 Pareto,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Top 3 減碳建議,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,月度排放趨勢,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,車隊營運效率,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,S0–S7 減碳情境快覽,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,DataTag(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,DetailLink(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,ResearchDesign(),保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,研究背景與目的,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Real-first Hybrid 策略,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,雙案例比較,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,ResearchWorkflow(),保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Stage 01–08 研究流程,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Gate A–E 驗收節點,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,BoundaryTab(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Track A · 組織型盤查,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Track B · 服務碳足跡,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,服務生命週期與跨軌對帳,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,StandardsTab(),保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,標準適用矩陣,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,DataEngineeringTab(),保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,資料工程與追溯流程,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,核心邏輯資料表,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,ER Diagram · Table detail,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,SyntheticDataTab(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,生成與品質驗證,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,六個虛構據點路網,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,車型規格與距離矩陣,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,MethodologyPage(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,InventoryMetric(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,InventorySummary(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,活動 → 排放源 → Scope → 小計,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,OrganizationBoundary(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,納入,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,分類對照,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,SourceRegister(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Emission Source Register,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,逐列追溯,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,GwpRegistry(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,GHG Scope 1 · AR5 / AR6 Comparison,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,差異貢獻與係數台帳,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,GwpCalculator(_,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,GWP Calculator 全球暖化潛勢換算器,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,HotspotsTab(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,月份,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,CalculationTab(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,柴油 CO₂ 方法比較,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,冷媒物料流,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,OfficialBenchmark(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,KERRY · 自行核算與官方揭露並列,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,不可比較原因,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,InventoryQuality(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,盤查完整性與缺口,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,Audit readiness,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,InventoryPage(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,PlaceholderPage(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/App.tsx,677014192bb4ef12d06fe3a8a08146c9ab4dcc75b51e7495eb5dc0f68e4549ef,App(),保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/DecarbonizationPage.tsx,6c819de5529284dff5f5dc5ae0f895dbc6cd1f16103b065accc005470bcfd74a,Card(,simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/DecarbonizationPage.tsx,6c819de5529284dff5f5dc5ae0f895dbc6cd1f16103b065accc005470bcfd74a,Badge(,simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/DecarbonizationPage.tsx,6c819de5529284dff5f5dc5ae0f895dbc6cd1f16103b065accc005470bcfd74a,DataError(,simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/DecarbonizationPage.tsx,6c819de5529284dff5f5dc5ae0f895dbc6cd1f16103b065accc005470bcfd74a,Trace(,simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/DecarbonizationPage.tsx,6c819de5529284dff5f5dc5ae0f895dbc6cd1f16103b065accc005470bcfd74a,DecarbonizationPage(,simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/DecarbonizationPage.tsx,6c819de5529284dff5f5dc5ae0f895dbc6cd1f16103b065accc005470bcfd74a,Accounting Framework Not Applicable,simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Card(,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Badge(,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Metric(,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Empty(,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,KerryUnavailable(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,KERRY-TW-25 · 公開年度活動,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,資料缺口與 ML 拒算,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Eda(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,車型,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Correlation Heatmap,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Network(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,H01–H06 互動路網,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,路線與據點營運,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Segmentation(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,PCA / K-means 結果,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,群組剖面與 B2 占比,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Prediction(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Model Comparison,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Evaluation & Diagnostics,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Interval(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,P05 / P50 / P95 Prediction Band,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Coverage Diagnostics,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,CurveChart(,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,RecordPlot(,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Histogram(,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Anomaly(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Model Evaluation,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Confusion Matrix & Top-K,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Audit Records,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Interpretation(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Permutation Importance,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Interpretation Guardrails,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Linear Diagnostics & Restricted PDP,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Governance(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Applicability Matrix,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,Data Contract & Lineage,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/FleetAnalyticsPage.tsx,2e965d43e4d911a31b7c27ed62de0f1ab98d62230a5c3da00483878a69816cf7,FleetAnalyticsPage(,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Card(,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Badge(,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Fact(,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Certificate(),04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Official Certificate Summary,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Use & Interpretation,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,KerryLifeCycleBoundary(),04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Life Cycle System Boundary,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,KerryFreightAllocation(),04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Freight Activity & Allocation,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Allocation Method Matrix,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Accounting(),04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Emission Accounting Flow,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Visualization Gate,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Waste(),04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Included / Excluded Process Matrix,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,B1 / B2 / B3 vs Historical PCR,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Evidence(),04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Sources(),04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Source Documents,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Rules(),04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Integration Rules,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,Future Data Interface,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/KerryOfficialReferencePage.tsx,9ee95bb165f23ed951d7392a7649aefa60fc5a6b584ac361bff48492687790e0,KerryOfficialReferencePage(,04-2 · 歷史說明，移除未複核數字,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Card(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Badge(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Metric(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Empty(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Overview(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,B1 / B2 / B3 貢獻比較,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,月度排放與強度趨勢,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,FrameworkAlignment(),footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Boundary Alignment Matrix,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Source & References,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,BoundaryTab(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,物流服務流程,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,方法與適用標準,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,ActivityTab(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,空車活動與道路能源鏈,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,車公里、裝載率、燃料與 km/L,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,活動量公式,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,ServiceSankey(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,FlowTab(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,排放池 → 營運,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,B2 排放池 Pareto,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,AllocationTab(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,全年道路 WTW 分配池守恆,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,替代分配方法比較,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,營運群組與計算器,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,AnalysisTab(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,路線,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,據點營運強度,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,排放量 vs 強度,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,服務明細追溯,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,WasteTab(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,活動量與處理方式,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Review Gate · F30 / F31 / F32,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,OfficialTab(),footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,台灣公路貨運碳足跡比較,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Official External Benchmark,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,ReconcileTab(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,Track A → B2 服務排放對帳,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,對帳覆蓋與限制,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/ServiceCarbonPage.tsx,62c386a63581b82a85278654a06ebca46cb7185c273b6b0e0b17388204850bc6,ServiceCarbonPage(,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/components/InteractiveSankey.tsx,8e344305b56dda754267efdbce5bfa1a69f06c4a34b0faeb2cdfd3de9c2cce93,relatedLinks(seed,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/components/InteractiveSankey.tsx,8e344305b56dda754267efdbce5bfa1a69f06c4a34b0faeb2cdfd3de9c2cce93,formatAmount(value,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/components/InteractiveSankey.tsx,8e344305b56dda754267efdbce5bfa1a69f06c4a34b0faeb2cdfd3de9c2cce93,InteractiveSankey(,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/components/InteractiveSankey.tsx,8e344305b56dda754267efdbce5bfa1a69f06c4a34b0faeb2cdfd3de9c2cce93,moveTooltip(event,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/data/DLCA_scope1_ar5_ar6_comparison_figma.json,e44271984901c8e15d4cc2f1d6487d07e59ed36137749de3dc4a4d2e5c56fe88,FILE,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/data/dlca_stage04_sankey.json,0ebe2870fda2f9fdddd40de858f8945b599ca32bc48d7eec859c1ea873ac35fe,FILE,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/data/fleet_ml_stage06.json,c69dea59b36d4b6ab2b39bda167d180f5d8c949f5b807763459a56474b9ea3c9,FILE,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/data/mlDataAdapter.ts,112981a716333d34c829a8277ef0ab4610efc0857a8cef5d436e1a6739a334ed,fetchJson,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/data/mlDataAdapter.ts,112981a716333d34c829a8277ef0ab4610efc0857a8cef5d436e1a6739a334ed,sha256Hex(buffer,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/data/mlDataAdapter.ts,112981a716333d34c829a8277ef0ab4610efc0857a8cef5d436e1a6739a334ed,loadMlSummary(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/data/mlDataAdapter.ts,112981a716333d34c829a8277ef0ab4610efc0857a8cef5d436e1a6739a334ed,loadManifest(),fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/data/mlDataAdapter.ts,112981a716333d34c829a8277ef0ab4610efc0857a8cef5d436e1a6739a334ed,loadAnomalyRecords(method,fleet.* · T04 摘要與本機稽核明細取代舊切片,SOURCE_SCAN / semantic equivalence not certified
+src/data/service_carbon_stage05.json,9c285e6e509dc2d8f15f11d58da47f7920eb8ab19011dd704420fd49ecd25b84,FILE,footprint.* · cat / pcr / life / total / trace / tickets / tce,SOURCE_SCAN / semantic equivalence not certified
+src/data/t053Adapter.ts,be451511b08989c36e28075a0c79062913f5ade75779c75c83b3f7370ec81db3,readJson(name,simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/data/t053Adapter.ts,be451511b08989c36e28075a0c79062913f5ade75779c75c83b3f7370ec81db3,containsVersion(value,simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/data/t053Adapter.ts,be451511b08989c36e28075a0c79062913f5ade75779c75c83b3f7370ec81db3,loadT053Bundle(),simulator.* · T05.2/T05.3,SOURCE_SCAN / semantic equivalence not certified
+src/index.css,fd80c82027b8c6a83b9160898e308db0fb26180f08feedb16be4855c0f708678,FILE,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/main.tsx,5f49dce6e6cc4b5d678cf529ef892af0ab7dfa6afb300b11ad559224019b8b05,FILE,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified
+src/vite-env.d.ts,65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5,FILE,保留導覽與適用樣式，改由 adapter 及工作區處理,SOURCE_SCAN / semantic equivalence not certified

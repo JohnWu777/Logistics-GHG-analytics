@@ -1,0 +1,19 @@
+﻿metric,seconds,samples,max_seconds,target_seconds,status,rss_mib
+Chrome cold startup incl. server,2.50561429199297,,,10.0,MEASURED,
+Streamlit health,0.5974707920104265,,,10.0,MEASURED,
+Month filter plus page navigation,0.7220255830325186,,,2.0,PASS,
+Scenario selection and recompute,0.9052487090229988,,,4.0,PASS,
+"2D play, pause, replay and seek",2.974685875000432,,,8.0,PASS,
+Cached overview,0.45117300003767014,,,2.0,PASS,
+Cached executive,0.34470133401919156,,,2.0,PASS,
+Streamlit memory snapshot,,,,,MEASURED,277.4
+Chrome memory snapshot,,,,,MEASURED,780.4
+Projected full year operational query,0.01887,5.0,0.1254,,MEASURED,
+Projected single-month query,0.01738,5.0,0.01817,,MEASURED,
+Full organization scope query,0.04008,5.0,0.04376,,MEASURED,
+Engine S6 detailed activity reconstruction,0.00866,5.0,0.00934,2.0,PASS,
+"Complete exploratory design 1,000 draws",0.10933,3.0,0.1108,,MEASURED,
+Six validated model files cold load,0.09328,1.0,0.09328,,MEASURED,
+Single dispatch point and quantiles,0.02411,10.0,0.05506,1.0,PASS,
+Projected individual shipment lookup,0.11018,5.0,0.11177,,MEASURED,
+Python analysis process peak RSS,,,,,MEASURED,347.0

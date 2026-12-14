@@ -1,0 +1,2 @@
+case_id,accounting_framework,period,known_kg,toc_kg,hoc_kg,engineering_tkm,outbound_t,road_kg_per_tkm,hub_kg_per_t,chain_kg_per_engineering_tkm,standard_intensity,standard_distance,status
+REP-TW-25,ISO14083,2025,5788833.392168213,4884309.29572158,904524.096446632,12492587.624364961,189857.138,0.3909765888850322,4.7642353928596135,0.4633814519641985,,UNVERIFIED,PARTIAL

@@ -1,0 +1,17 @@
+type,low_TWD,high_TWD,per,source_id,locator,decision
+diesel,25.4,25.4,L,diesel,T05 2025,reference
+station,1.75,7.03,kWh,station,T05 2025 p3,reference
+charging,2.67,12.47,kWh,charging,T05 2025 p11,reference
+pack film,1389,1739,offer,FILMPRICE,17×500×400m offer / Dec 2026,net quantity not established
+wood pallet,588,1110,item,PALPRICE,range inc tax / Dec 2026,no size or load match
+incinerator,3500,7500,t,FEES,p1 新店 1151027,no named processor
+water,7.35,12.075,m3,TWATER,p50 volume tariff brackets,fixed fees not included
+sewer,10.6,10.6,m3,WATERPRICE,revised A(Q),"excludes B(COD) and C(SS), industrial park"
+charger grant,72000,720000,outlet,CAP,p13 slow/fast subsidy,not CAPEX
+repair,,,unknown,quote required,2025 missing,HOLD
+waste transport,,,unknown,quote required,2025 missing,HOLD
+oil/filters/tyres,,,unknown,quote required,2025 missing,HOLD
+investment,,,unknown,quote required,2025 missing,HOLD
+maintenance,,,unknown,quote required,2025 missing,HOLD
+life,,,unknown,quote required,2025 missing,HOLD
+discount,,,unknown,quote required,2025 missing,HOLD

@@ -1,0 +1,39 @@
+{
+  "version": "T04-2025-v1",
+  "features": [
+    "record_date",
+    "planned_km",
+    "planned_order_t",
+    "planned_stops",
+    "planned_route",
+    "planned_empty_return",
+    "home_id",
+    "vehicle_type",
+    "age_years",
+    "planned_order_capacity_ratio"
+  ],
+  "required_context": [
+    "case_id",
+    "control",
+    "fuel",
+    "scheme",
+    "version",
+    "vehicle_id",
+    "capacity_t"
+  ],
+  "types": {
+    "record_date": "2025 ISO date",
+    "planned_km": "positive km",
+    "planned_order_t": "positive trip total t",
+    "planned_order_capacity_ratio": "planned_order_t / rated tonnes; not concurrent load",
+    "age_years": "nonnegative whole years",
+    "planned_empty_return": "boolean",
+    "planned_route": "ordered > separated known stops",
+    "planned_stops": "integer including endpoints",
+    "vehicle_type": "registered category",
+    "home_id": "origin"
+  },
+  "scope": "REP-TW-25 operational diesel only",
+  "additional_features": false,
+  "checks": "predict.validate + exact archived trip match, registered type, date, volume, leg weight, allowed model and split. Replay only. Tests in tests/test_task04.py"
+}

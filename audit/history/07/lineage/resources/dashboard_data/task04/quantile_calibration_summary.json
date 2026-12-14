@@ -1,0 +1,64 @@
+{
+  "actual": {
+    "nominal_coverage": 0.9,
+    "calibration_partition": "validation",
+    "validation_rows": 8987,
+    "lower_bound_l": 0.0,
+    "widening_l": 0.0,
+    "test_participated": false,
+    "method": "Nonnegative widening after nonnegative rearrangement of three raw quantiles"
+  },
+  "selection": {
+    "temporal_actual": {
+      "selected": "M3",
+      "selection_rows": 8987,
+      "train_rows": 38686,
+      "criterion": "validation MAE",
+      "test_used": false
+    },
+    "temporal_normal-v1": {
+      "selected": "N1",
+      "selection_rows": 4191,
+      "train_rows": 38131,
+      "criterion": "validation MAE",
+      "test_used": false,
+      "calibration_rows": 4652,
+      "rates": [
+        -0.024819443604121662,
+        -0.0018016099555576413,
+        0.02773304949194531
+      ],
+      "calibration_types": [
+        "heavy",
+        "light",
+        "medium"
+      ],
+      "split": "date < Oct 10"
+    },
+    "grouped_vehicle_actual": {
+      "selected": "M0",
+      "selection_rows": 9177,
+      "train_rows": 39766,
+      "criterion": "validation MAE",
+      "test_used": false
+    },
+    "grouped_vehicle_normal-v1": {
+      "selected": "N1",
+      "selection_rows": 4936,
+      "train_rows": 39181,
+      "criterion": "validation MAE",
+      "test_used": false,
+      "calibration_rows": 4105,
+      "rates": [
+        -0.020043780734223842,
+        -0.003893665671155954,
+        0.013854434332015065
+      ],
+      "calibration_types": [
+        "light",
+        "medium"
+      ],
+      "split": "alternate sorted validation vehicles"
+    }
+  }
+}

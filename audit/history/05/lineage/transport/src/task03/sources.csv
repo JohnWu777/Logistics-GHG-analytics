@@ -1,0 +1,11 @@
+source_id,version,locator,url,applicability
+DESIGN03,2025-v1,src/task03/iso14064_1.py,,REP synthetic only
+B67,5544259,B6.7 QRG maintenance and capacities,https://mart.cummins.com/imagelibrary/data/assetfiles/0059586.pdf,medium proxy 15 qt pan 14.2 L plus 0.95 L filter normal mileage
+ISX,2013,ISX15 QRG normal duty stamped steel,https://mart.cummins.com/imagelibrary/data/assetfiles/0032935.pdf,heavy proxy 43.5 L per 30000 mi research only
+RIMULA,2026-06-13,Shell R4 X SDS 9 physical properties,https://www.epc.shell.com/DocumentRetrieve?docType=.pdf&documentId=101095672,881 kg/m3 at 15 C proxy not proof of 2025 brand
+EPAL03,EPAL1,weight and dimensions,https://www.epal-pallets.org/eu-en/epal-euro-pallet-qr/datasheet,25kg approximate weight no lifetime evidence
+MOENV-REUSE,public,附表廢潤滑油,https://recycle.moenv.gov.tw/News/2467/%E5%BE%AA7216_%E6%A2%9D%E5%88%97%E5%BC%8F%E6%B3%95%E8%A6%8F%E6%96%87%E5%AD%97_%E7%92%B0%E5%A2%83%E9%83%A8%E4%BA%8B%E6%A5%AD%E5%BB%A2%E6%A3%84%E7%89%A9%E5%86%8D%E5%88%A9%E7%94%A8%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95_.pdf,route candidate only not permit evidence
+TIRE,WR_P_156,廢輪胎處理量資料,https://data.moenv.gov.tw/dataset/detail/WR_P_156,recovery pathway only not site or mass evidence
+FORK,technical analogue,2000h inspection or replacement,https://manuals.plus/m/3b11aaa9239fe52f3dcdd261f0d4b0f913ca2358fa1469239ede3d9e322073b9,analogue only interval and tank size are assumptions
+T02,9a68894,releases/task02/RELEASE.json,,inherited S03 S04 S06 corporate and REP keys
+S05,2025-c4241a1e1a20a333b9a8,outputs/stage05/CURRENT.json,,legacy allocation comparison only

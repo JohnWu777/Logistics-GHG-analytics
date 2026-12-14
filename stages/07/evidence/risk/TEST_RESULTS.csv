@@ -1,0 +1,194 @@
+runtime,name,result,release_version
+pytest,test_parent,PASS,T05.3-2025-v1
+pytest,test_grain,PASS,T05.3-2025-v1
+pytest,test_joint[P1-S6-adverse],PASS,T05.3-2025-v1
+pytest,test_joint[P1-S6-reference],PASS,T05.3-2025-v1
+pytest,test_joint[P1-S6-favorable],PASS,T05.3-2025-v1
+pytest,test_joint[P1-S7-adverse],PASS,T05.3-2025-v1
+pytest,test_joint[P1-S7-reference],PASS,T05.3-2025-v1
+pytest,test_joint[P1-S7-favorable],PASS,T05.3-2025-v1
+pytest,test_joint[P2-S6-adverse],PASS,T05.3-2025-v1
+pytest,test_joint[P2-S6-reference],PASS,T05.3-2025-v1
+pytest,test_joint[P2-S6-favorable],PASS,T05.3-2025-v1
+pytest,test_joint[P2-S7-adverse],PASS,T05.3-2025-v1
+pytest,test_joint[P2-S7-reference],PASS,T05.3-2025-v1
+pytest,test_joint[P2-S7-favorable],PASS,T05.3-2025-v1
+pytest,test_display[P1-S6-adverse],PASS,T05.3-2025-v1
+pytest,test_display[P1-S6-reference],PASS,T05.3-2025-v1
+pytest,test_display[P1-S6-favorable],PASS,T05.3-2025-v1
+pytest,test_display[P1-S7-adverse],PASS,T05.3-2025-v1
+pytest,test_display[P1-S7-reference],PASS,T05.3-2025-v1
+pytest,test_display[P1-S7-favorable],PASS,T05.3-2025-v1
+pytest,test_display[P2-S6-adverse],PASS,T05.3-2025-v1
+pytest,test_display[P2-S6-reference],PASS,T05.3-2025-v1
+pytest,test_display[P2-S6-favorable],PASS,T05.3-2025-v1
+pytest,test_display[P2-S7-adverse],PASS,T05.3-2025-v1
+pytest,test_display[P2-S7-reference],PASS,T05.3-2025-v1
+pytest,test_display[P2-S7-favorable],PASS,T05.3-2025-v1
+pytest,test_middle[P1-S6-adverse],PASS,T05.3-2025-v1
+pytest,test_middle[P1-S6-reference],PASS,T05.3-2025-v1
+pytest,test_middle[P1-S6-favorable],PASS,T05.3-2025-v1
+pytest,test_middle[P1-S7-adverse],PASS,T05.3-2025-v1
+pytest,test_middle[P1-S7-reference],PASS,T05.3-2025-v1
+pytest,test_middle[P1-S7-favorable],PASS,T05.3-2025-v1
+pytest,test_middle[P2-S6-adverse],PASS,T05.3-2025-v1
+pytest,test_middle[P2-S6-reference],PASS,T05.3-2025-v1
+pytest,test_middle[P2-S6-favorable],PASS,T05.3-2025-v1
+pytest,test_middle[P2-S7-adverse],PASS,T05.3-2025-v1
+pytest,test_middle[P2-S7-reference],PASS,T05.3-2025-v1
+pytest,test_middle[P2-S7-favorable],PASS,T05.3-2025-v1
+pytest,test_pairs[P1-adverse],PASS,T05.3-2025-v1
+pytest,test_pairs[P1-reference],PASS,T05.3-2025-v1
+pytest,test_pairs[P1-favorable],PASS,T05.3-2025-v1
+pytest,test_pairs[P2-adverse],PASS,T05.3-2025-v1
+pytest,test_pairs[P2-reference],PASS,T05.3-2025-v1
+pytest,test_pairs[P2-favorable],PASS,T05.3-2025-v1
+pytest,test_edges,PASS,T05.3-2025-v1
+pytest,test_convergence,PASS,T05.3-2025-v1
+pytest,test_k,PASS,T05.3-2025-v1
+pytest,test_rank,PASS,T05.3-2025-v1
+pytest,test_stress,PASS,T05.3-2025-v1
+pytest,test_package_data,PASS,T05.3-2025-v1
+Chrome,navigation,PASS,T05.3-2025-v1
+Chrome,REP,PASS,T05.3-2025-v1
+Chrome,intensity,PASS,T05.3-2025-v1
+Chrome,download,PASS,T05.3-2025-v1
+Chrome,KERRY,PASS,T05.3-2025-v1
+Chrome,case lock,PASS,T05.3-2025-v1
+Chrome,KERRY S2,PASS,T05.3-2025-v1
+Chrome,P2 KERRY,PASS,T05.3-2025-v1
+Chrome,P2 REP,PASS,T05.3-2025-v1
+Chrome,reset,PASS,T05.3-2025-v1
+Chrome,sankey,PASS,T05.3-2025-v1
+Chrome,gas tool,PASS,T05.3-2025-v1
+Chrome,chain,PASS,T05.3-2025-v1
+Chrome,cfp,PASS,T05.3-2025-v1
+Chrome,subcontract,PASS,T05.3-2025-v1
+Chrome,trace,PASS,T05.3-2025-v1
+Chrome,packaging,PASS,T05.3-2025-v1
+Chrome,coverage,PASS,T05.3-2025-v1
+Chrome,waste weight and carbon,PASS,T05.3-2025-v1
+Chrome,Kerry service blocked,PASS,T05.3-2025-v1
+Chrome,Kerry scenario blocked,PASS,T05.3-2025-v1
+Chrome,S0 initial,PASS,T05.3-2025-v1
+Chrome,preset Low,PASS,T05.3-2025-v1
+Chrome,saving Low,PASS,T05.3-2025-v1
+Chrome,preset High,PASS,T05.3-2025-v1
+Chrome,saving High,PASS,T05.3-2025-v1
+Chrome,preset Middle,PASS,T05.3-2025-v1
+Chrome,saving Middle,PASS,T05.3-2025-v1
+Chrome,KERRY isolation,PASS,T05.3-2025-v1
+Chrome,heat cells,PASS,T05.3-2025-v1
+Chrome,K high price,PASS,T05.3-2025-v1
+Chrome,heat linked to rate,PASS,T05.3-2025-v1
+Chrome,custom saving,PASS,T05.3-2025-v1
+Chrome,K tariff retained,PASS,T05.3-2025-v1
+Chrome,rate retained,PASS,T05.3-2025-v1
+Chrome,activity fixed,PASS,T05.3-2025-v1
+Chrome,P2 saving,PASS,T05.3-2025-v1
+Chrome,S4 download,PASS,T05.3-2025-v1
+Chrome,scope bar 1,PASS,T05.3-2025-v1
+Chrome,scope bar 2,PASS,T05.3-2025-v1
+Chrome,scope bar 3,PASS,T05.3-2025-v1
+Chrome,S0 reset,PASS,T05.3-2025-v1
+Chrome,zero quotient blocked,PASS,T05.3-2025-v1
+Chrome,K audit isolation,PASS,T05.3-2025-v1
+Chrome,S0 rate,PASS,T05.3-2025-v1
+Chrome,case separation,PASS,T05.3-2025-v1
+Chrome,REP isolation,PASS,T05.3-2025-v1
+Chrome,KPI P1S6adverse,PASS,T05.3-2025-v1
+Chrome,bins P1S6adverse,PASS,T05.3-2025-v1
+Chrome,paired P1S6adverse,PASS,T05.3-2025-v1
+Chrome,KPI P1S7adverse,PASS,T05.3-2025-v1
+Chrome,bins P1S7adverse,PASS,T05.3-2025-v1
+Chrome,paired P1S7adverse,PASS,T05.3-2025-v1
+Chrome,KPI P1S6reference,PASS,T05.3-2025-v1
+Chrome,bins P1S6reference,PASS,T05.3-2025-v1
+Chrome,paired P1S6reference,PASS,T05.3-2025-v1
+Chrome,KPI P1S7reference,PASS,T05.3-2025-v1
+Chrome,bins P1S7reference,PASS,T05.3-2025-v1
+Chrome,paired P1S7reference,PASS,T05.3-2025-v1
+Chrome,KPI P1S6favorable,PASS,T05.3-2025-v1
+Chrome,bins P1S6favorable,PASS,T05.3-2025-v1
+Chrome,paired P1S6favorable,PASS,T05.3-2025-v1
+Chrome,KPI P1S7favorable,PASS,T05.3-2025-v1
+Chrome,bins P1S7favorable,PASS,T05.3-2025-v1
+Chrome,paired P1S7favorable,PASS,T05.3-2025-v1
+Chrome,S0 selection,PASS,T05.3-2025-v1
+Chrome,S1 selection,PASS,T05.3-2025-v1
+Chrome,S2 selection,PASS,T05.3-2025-v1
+Chrome,S3 selection,PASS,T05.3-2025-v1
+Chrome,S4 selection,PASS,T05.3-2025-v1
+Chrome,S4a selection,PASS,T05.3-2025-v1
+Chrome,S4b selection,PASS,T05.3-2025-v1
+Chrome,S4c selection,PASS,T05.3-2025-v1
+Chrome,S4d selection,PASS,T05.3-2025-v1
+Chrome,S4e selection,PASS,T05.3-2025-v1
+Chrome,S5 selection,PASS,T05.3-2025-v1
+Chrome,S6 selection,PASS,T05.3-2025-v1
+Chrome,S7 selection,PASS,T05.3-2025-v1
+Chrome,S8 selection,PASS,T05.3-2025-v1
+Chrome,S8a selection,PASS,T05.3-2025-v1
+Chrome,S8b selection,PASS,T05.3-2025-v1
+Chrome,S8c selection,PASS,T05.3-2025-v1
+Chrome,S8d selection,PASS,T05.3-2025-v1
+Chrome,S8e selection,PASS,T05.3-2025-v1
+Chrome,S8f selection,PASS,T05.3-2025-v1
+Chrome,S8-A selection,PASS,T05.3-2025-v1
+Chrome,S8-B selection,PASS,T05.3-2025-v1
+Chrome,S8-C selection,PASS,T05.3-2025-v1
+Chrome,S8-D selection,PASS,T05.3-2025-v1
+Chrome,S8-E selection,PASS,T05.3-2025-v1
+Chrome,S8-F selection,PASS,T05.3-2025-v1
+Chrome,no EV,PASS,T05.3-2025-v1
+Chrome,combined comparison,PASS,T05.3-2025-v1
+Chrome,S8 historical child,PASS,T05.3-2025-v1
+Chrome,S8 current child,PASS,T05.3-2025-v1
+Chrome,comparison download,PASS,T05.3-2025-v1
+Chrome,Tornado,PASS,T05.3-2025-v1
+Chrome,S6,PASS,T05.3-2025-v1
+Chrome,S3 sign,PASS,T05.3-2025-v1
+Chrome,high,PASS,T05.3-2025-v1
+Chrome,chain base,PASS,T05.3-2025-v1
+Chrome,REP filters retained,PASS,T05.3-2025-v1
+Chrome,CFP P2 base,PASS,T05.3-2025-v1
+Chrome,profile preserves local options,PASS,T05.3-2025-v1
+Chrome,KPI P2S6adverse,PASS,T05.3-2025-v1
+Chrome,bins P2S6adverse,PASS,T05.3-2025-v1
+Chrome,paired P2S6adverse,PASS,T05.3-2025-v1
+Chrome,KPI P2S7adverse,PASS,T05.3-2025-v1
+Chrome,bins P2S7adverse,PASS,T05.3-2025-v1
+Chrome,paired P2S7adverse,PASS,T05.3-2025-v1
+Chrome,KPI P2S6reference,PASS,T05.3-2025-v1
+Chrome,bins P2S6reference,PASS,T05.3-2025-v1
+Chrome,paired P2S6reference,PASS,T05.3-2025-v1
+Chrome,KPI P2S7reference,PASS,T05.3-2025-v1
+Chrome,bins P2S7reference,PASS,T05.3-2025-v1
+Chrome,paired P2S7reference,PASS,T05.3-2025-v1
+Chrome,KPI P2S6favorable,PASS,T05.3-2025-v1
+Chrome,bins P2S6favorable,PASS,T05.3-2025-v1
+Chrome,paired P2S6favorable,PASS,T05.3-2025-v1
+Chrome,KPI P2S7favorable,PASS,T05.3-2025-v1
+Chrome,bins P2S7favorable,PASS,T05.3-2025-v1
+Chrome,paired P2S7favorable,PASS,T05.3-2025-v1
+Chrome,framework sync,PASS,T05.3-2025-v1
+Chrome,seed,PASS,T05.3-2025-v1
+Chrome,source audit,PASS,T05.3-2025-v1
+Chrome,registry,PASS,T05.3-2025-v1
+Chrome,locator,PASS,T05.3-2025-v1
+Chrome,letter,PASS,T05.3-2025-v1
+Chrome,grid PDF,PASS,T05.3-2025-v1
+Chrome,status filter,PASS,T05.3-2025-v1
+Chrome,page 1,PASS,T05.3-2025-v1
+Chrome,page 4,PASS,T05.3-2025-v1
+Chrome,page 5,PASS,T05.3-2025-v1
+Chrome,page 7,PASS,T05.3-2025-v1
+Chrome,page 0,PASS,T05.3-2025-v1
+Chrome,overview drilldown,PASS,T05.3-2025-v1
+Chrome,KERRY overview link,PASS,T05.3-2025-v1
+Chrome,no runtime errors,PASS,T05.3-2025-v1
+Node,29 adapter checks,PASS,T05.3-2025-v1
+Node,52 risk checks,PASS,T05.3-2025-v1
+tsc,--noEmit,PASS,T05.3-2025-v1
+Vite,pnpm run build,PASS,T05.3-2025-v1
+SHA256,replay,PASS,T05.3-2025-v1

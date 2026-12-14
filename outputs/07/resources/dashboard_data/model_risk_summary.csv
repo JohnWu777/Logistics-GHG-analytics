@@ -1,0 +1,7 @@
+model,allowed,risk,next_gate
+M3 temporal,歷史實耗,固定 REP，含注入,新年度前瞻驗證
+M0 grouped,未見車基準,限舊測試車組,補獨立車組與路線
+N1 normal-v1,研究,車組區間欠覆蓋，禁止部署,重車獨立校準及外部測試
+Isolation Forest / MAD,排序,誤報漏報均高,人工結案、再驗門檻
+P05/P50/P95,逐趟,不加總，不套正常情境,按車型檢查覆蓋
+PCA / K=3,描述,不代表因果,更換母體後重驗穩定性

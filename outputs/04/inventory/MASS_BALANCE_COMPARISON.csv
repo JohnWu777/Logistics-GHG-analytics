@@ -1,0 +1,7 @@
+case_id,emission_source,litres,factor_co2_kg,legacy_fixture_kg,legacy_delta_kg,released_balance_kg,reason
+KERRY-TW-25,diesel,14161910.0,37943281.444981344,,,,Q04: F22-F27 FIXTURE_ONLY / batch carbon data absent
+KERRY-TW-25,gasoline,42905.0,94435.69802740919,,,,Q04: F22-F27 FIXTURE_ONLY / batch carbon data absent
+REP-TW-25,contract_combustion,172737.1901310021,462805.9224466059,,,,Q04: F22-F27 FIXTURE_ONLY / batch carbon data absent
+REP-TW-25,offroad,172623.42420000018,462501.1152038808,457244.92602096044,-5256.189182920381,,Q04: F22-F27 FIXTURE_ONLY / batch carbon data absent
+REP-TW-25,road,1264853.634429995,3388857.6779463356,3350344.3068782063,-38513.371068129316,,Q04: F22-F27 FIXTURE_ONLY / batch carbon data absent
+REP-TW-25,stationary,870.7934279999992,2333.072312918532,2306.557632086399,-26.51468083213331,,Q04: F22-F27 FIXTURE_ONLY / batch carbon data absent

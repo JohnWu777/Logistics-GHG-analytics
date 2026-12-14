@@ -1,0 +1,19 @@
+id,priority,module,case_id,status,reason,required_evidence,action
+D01,P0,footprint.*,KERRY-TW-25,NOT_CALCULATED,年度燃料與購電不能歸到特定服務,逐車逐趟與運單重量距離及委外契約和站表,保留方法及缺口並隔離企業實績
+D02,P0,inventory.summary,KERRY-TW-25,PARTIAL,P0 購電未核入且 P1 與 P2 非企業契約證明,逐電號合約及法人場址對照,分口徑顯示
+D03,P0,inventory.benchmark,KERRY-TW-25,NOT_COMPARABLE,母公司和企業報告範圍及非 CO₂ 覆蓋未核齊,原清冊和查驗邊界,僅並列無偏差率
+D04,P0,footprint.activity,REP-TW-25,PARTIAL,工程距離與服務活動量口徑不同,SFD 路網限制與 DAF 驗證,只列工程里程及歷史零擔
+D05,P0,footprint.allocation,REP-TW-25,NOT_CALCULATED,無整車及同區跨區獨立分母,分組契約及服務量,不以運單數推定
+D06,P1,footprint-reference,KERRY-TW-25,BLOCKED,V2 證書摘要尚未由封存證據獨立確認,證書原件及年度與 PCR 版本,保留來源與歷史方法而隱藏未核數字
+D07,P1,simulator.uncertainty,KERRY-TW-25,NOT_CALCULATED,企業只有 S4 節電與電價格點,企業參數與抽樣研究授權,不推論聯合機率
+D08,P1,simulator.cost,SHARED,BLOCKED,僅變動能源費,投資與維保及期間和契約電價,不算回收或 NPV
+D09,P1,fleet.*,KERRY-TW-25,NOT_CALCULATED,缺企業車隊及逐趟標籤,發車前特徵與實耗及驗收,禁止套用 REP 模型
+D10,P1,fleet.interval,REP-TW-25,BLOCKED,車組 normal-v1 重車覆蓋為零,獨立模型驗證及新授權,僅回放原結果
+D11,P1,footprint.waste,REP-TW-25,PARTIAL,包材功能等效與廢棄物流向證據不完整,規格與目的地及處理證據,已知部分列示而不扣抵
+D12,P2,twin,SHARED,BLOCKED,缺現行逐時資料和同步契約,另行授權時序資料與設計,保留原導覽不示意播放
+D13,P0,05.5F,SHARED,BLOCKED,官方 V2 URL 回報不可用且 Arc 工作階段逾期,可開啟且可編輯的獨立安全副本和零點數條件,未寫雲端
+D14,P1,simulator.overview,SHARED,NOT_CALCULATED,P0 沒有與現行策略一致的完整試算矩陣,僅在另案核准時補口徑,禁止退回 P1
+D15,P1,footprint.analysis,REP-TW-25,CONDITIONAL,舊整趟重量逐段體積及任意輸入估算無現行核准結果,相容的分配與替代研究,改用逐票查詢與 TCE 守恆
+D16,P1,05.5B,SHARED,CONDITIONAL,輸出對應資料組與舊元件盤點尚未全部逐控件等價驗證,逐欄業務審查及逐控制項差異確認,不可宣稱全展示通過
+D17,P1,simulator.sensitivity,REP-TW-25,NOT_CALCULATED,單因子實驗固定 P1,須另有 P2 實驗,不可用 P1 代填
+D18,P1,05.5D,SHARED,CONDITIONAL,逐筆查詢依賴本機服務,核准的目標主機與私有資料契約,僅本機提供而不公開

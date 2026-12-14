@@ -1,0 +1,315 @@
+table,field,type,unit,key,foreign_key,nullable,grain,definition,action
+anomaly_truth,case_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,case_id,REUSE
+anomaly_truth,trip_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,trip_id,REUSE
+anomaly_truth,normal_litres,DOUBLE,L,,,YES,Stage03 快照內原生列，依案例與原始鍵,normal_litres,REUSE
+anomaly_truth,extra_litres,DOUBLE,L,,,YES,Stage03 快照內原生列，依案例與原始鍵,extra_litres,REUSE
+anomaly_truth,injected,BOOLEAN,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,injected,REUSE
+cases,case_id,VARCHAR,—,PRI,,NO,一個母體及工作邊界版本,案例鍵,REUSE
+cases,boundary_id,VARCHAR,—,,,NO,一個母體及工作邊界版本,邊界版號,REUSE
+cases,population,VARCHAR,—,,,NO,一個母體及工作邊界版本,法人與服務母體,REUSE
+cases,period_start,DATE,—,,,NO,一個母體及工作邊界版本,起日,REUSE
+cases,period_end,DATE,—,,,NO,一個母體及工作邊界版本,迄日,REUSE
+cases,case_kind,VARCHAR,—,,,NO,一個母體及工作邊界版本,企業或代表性或測試,REUSE
+dispatch_plan,case_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,case_id,REUSE
+dispatch_plan,trip_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,trip_id,REUSE
+dispatch_plan,record_date,DATE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,record_date,REUSE
+dispatch_plan,planned_km,DOUBLE,km,,,YES,Stage03 快照內原生列，依案例與原始鍵,planned_km,REUSE
+dispatch_plan,vehicle_type,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,vehicle_type,REUSE
+dispatch_plan,age_years,INTEGER,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,age_years,REUSE
+dispatch_plan,planned_order_t,DOUBLE,t,,,YES,Stage03 快照內原生列，依案例與原始鍵,planned_order_t,REUSE
+dispatch_plan,planned_stops,INTEGER,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,planned_stops,REUSE
+dispatch_plan,home_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,home_id,REUSE
+dispatch_plan,planned_route,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,planned_route,REUSE
+dispatch_plan,planned_empty_return,BOOLEAN,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,planned_empty_return,REUSE
+electricity_records,electricity_id,VARCHAR,—,PRI,,NO,每個電表帳期與讀值項一列,電力紀錄鍵,REUSE
+electricity_records,facility_id,VARCHAR,—,,facilities,NO,每個電表帳期與讀值項一列,站所,REUSE
+electricity_records,meter,VARCHAR,—,UNI,,NO,每個電表帳期與讀值項一列,表號,REUSE
+electricity_records,period_start,DATE,—,UNI,,NO,每個電表帳期與讀值項一列,起日,REUSE
+electricity_records,period_end,DATE,—,UNI,,NO,每個電表帳期與讀值項一列,迄日,REUSE
+electricity_records,tariff,VARCHAR,—,,,NO,每個電表帳期與讀值項一列,電價或待核,REUSE
+electricity_records,meter_role,VARCHAR,—,,,NO,每個電表帳期與讀值項一列,總表或分表,REUSE
+electricity_records,purpose,VARCHAR,—,UNI,,NO,每個電表帳期與讀值項一列,充電或場站或混合,REUSE
+electricity_records,raw_value,VARCHAR,raw_unit,,,NO,每個電表帳期與讀值項一列,電表原量,REUSE
+electricity_records,raw_unit,VARCHAR,—,,,NO,每個電表帳期與讀值項一列,原單位,REUSE
+electricity_records,kwh,DOUBLE,kWh,,,NO,每個電表帳期與讀值項一列,標準用量,REUSE
+electricity_records,case_id,VARCHAR,—,PRI,cases,NO,每個電表帳期與讀值項一列,研究案例及邊界版本,REUSE
+electricity_records,source_id,VARCHAR,—,,source_registry,NO,每個電表帳期與讀值項一列,憑證或生成參數版本,REUSE
+electricity_records,data_class,VARCHAR,—,,,NO,每個電表帳期與讀值項一列,活動或推導分類,REUSE
+emission_factors,factor_id,VARCHAR,—,PRI,,NO,每個來源版次、技術、氣體與生命週期一列,係數版本鍵,REUSE
+emission_factors,source_id,VARCHAR,—,,source_registry,NO,每個來源版次、技術、氣體與生命週期一列,依據,REUSE
+emission_factors,technology,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,技術及活動,REUSE
+emission_factors,gas,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,氣體或CO2e,REUSE
+emission_factors,value,DOUBLE,numerator/denominator,,,YES,每個來源版次、技術、氣體與生命週期一列,核准前可空,REUSE
+emission_factors,numerator,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,分子單位,REUSE
+emission_factors,denominator,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,分母單位,REUSE
+emission_factors,lifecycle,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,生命週期,REUSE
+emission_factors,edition,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,版次,REUSE
+emission_factors,gwp_basis,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,內含或另乘,REUSE
+emission_factors,geography,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,適用地域,REUSE
+emission_factors,status,VARCHAR,—,,,NO,每個來源版次、技術、氣體與生命週期一列,核定條件,REUSE
+equipment,equipment_id,VARCHAR,—,PRI,,NO,每個版本的一台固定或非道路設備,設備版本鍵,REUSE
+equipment,facility_id,VARCHAR,—,,facilities,NO,每個版本的一台固定或非道路設備,場址,REUSE
+equipment,kind,VARCHAR,—,,,NO,每個版本的一台固定或非道路設備,發電機堆高機或冷凍設備,REUSE
+equipment,valid_from,DATE,—,,,NO,每個版本的一台固定或非道路設備,有效起日,REUSE
+equipment,valid_to,DATE,—,,,YES,每個版本的一台固定或非道路設備,有效迄日,REUSE
+equipment,case_id,VARCHAR,—,PRI,cases,NO,每個版本的一台固定或非道路設備,研究案例及邊界版本,REUSE
+equipment,source_id,VARCHAR,—,,source_registry,NO,每個版本的一台固定或非道路設備,憑證或生成參數版本,REUSE
+equipment,data_class,VARCHAR,—,,,NO,每個版本的一台固定或非道路設備,活動或推導分類,REUSE
+facilities,facility_id,VARCHAR,—,PRI,,NO,每個有效版本的場址,場址版本鍵,REUSE
+facilities,label,VARCHAR,—,,,NO,每個有效版本的場址,匿名站名,REUSE
+facilities,control,VARCHAR,—,,,NO,每個有效版本的場址,確認或待核或排除,REUSE
+facilities,service,VARCHAR,—,,,NO,每個有效版本的場址,常溫低溫或共用,REUSE
+facilities,valid_from,DATE,—,,,NO,每個有效版本的場址,有效起日,REUSE
+facilities,valid_to,DATE,—,,,YES,每個有效版本的場址,有效迄日,REUSE
+facilities,case_id,VARCHAR,—,PRI,cases,NO,每個有效版本的場址,研究案例及邊界版本,REUSE
+facilities,source_id,VARCHAR,—,,source_registry,NO,每個有效版本的場址,憑證或生成參數版本,REUSE
+facilities,data_class,VARCHAR,—,,,NO,每個有效版本的場址,活動或推導分類,REUSE
+fuel_records,fuel_id,VARCHAR,—,PRI,,NO,每筆實耗量或採購紀錄；以 kind 選取,活動鍵,REUSE
+fuel_records,vehicle_id,VARCHAR,—,,vehicles,YES,每筆實耗量或採購紀錄；以 kind 選取,車輛,REUSE
+fuel_records,equipment_id,VARCHAR,—,,equipment,YES,每筆實耗量或採購紀錄；以 kind 選取,設備,REUSE
+fuel_records,trip_id,VARCHAR,—,,trips,YES,每筆實耗量或採購紀錄；以 kind 選取,派車,REUSE
+fuel_records,record_date,DATE,—,,,NO,每筆實耗量或採購紀錄；以 kind 選取,日期,REUSE
+fuel_records,kind,VARCHAR,—,,,NO,每筆實耗量或採購紀錄；以 kind 選取,實耗或購油或彙總,REUSE
+fuel_records,fuel,VARCHAR,—,,,NO,每筆實耗量或採購紀錄；以 kind 選取,燃料品名,REUSE
+fuel_records,use_type,VARCHAR,—,,,NO,每筆實耗量或採購紀錄；以 kind 選取,道路固定非道路或未分,REUSE
+fuel_records,raw_value,VARCHAR,raw_unit,,,NO,每筆實耗量或採購紀錄；以 kind 選取,單據原量,REUSE
+fuel_records,raw_unit,VARCHAR,—,,,NO,每筆實耗量或採購紀錄；以 kind 選取,原始單位,REUSE
+fuel_records,litres,DOUBLE,L,,,NO,每筆實耗量或採購紀錄；以 kind 選取,標準公升,REUSE
+fuel_records,ticket,VARCHAR,—,UNI,,NO,每筆實耗量或採購紀錄；以 kind 選取,原始憑單行號,REUSE
+fuel_records,case_id,VARCHAR,—,PRI,cases,NO,每筆實耗量或採購紀錄；以 kind 選取,研究案例及邊界版本,REUSE
+fuel_records,source_id,VARCHAR,—,,source_registry,NO,每筆實耗量或採購紀錄；以 kind 選取,憑證或生成參數版本,REUSE
+fuel_records,data_class,VARCHAR,—,,,NO,每筆實耗量或採購紀錄；以 kind 選取,活動或推導分類,REUSE
+gwp_factors,gwp_id,VARCHAR,—,PRI,,NO,單物種與版本及100年時距,GWP版本鍵,REUSE
+gwp_factors,source_id,VARCHAR,—,,source_registry,NO,單物種與版本及100年時距,依據,REUSE
+gwp_factors,species,VARCHAR,—,,,NO,單物種與版本及100年時距,氣體或混配,REUSE
+gwp_factors,edition,VARCHAR,—,,,NO,單物種與版本及100年時距,評估報告,REUSE
+gwp_factors,horizon_years,INTEGER,年,,,NO,單物種與版本及100年時距,時間尺度,REUSE
+gwp_factors,gwp,DOUBLE,kgCO2e/kg gas,,,NO,單物種與版本及100年時距,每公斤氣體當量,REUSE
+material_movements,movement_id,VARCHAR,—,PRI,,NO,每次冷媒移轉一個事件,移轉鍵,REUSE
+material_movements,balance_id,VARCHAR,—,,refrigerant_records,NO,每次冷媒移轉一個事件,物種與期間,REUSE
+material_movements,equipment_id,VARCHAR,—,,equipment,YES,每次冷媒移轉一個事件,設備,REUSE
+material_movements,record_date,DATE,—,,,NO,每次冷媒移轉一個事件,日期,REUSE
+material_movements,from_pool,VARCHAR,—,,,NO,每次冷媒移轉一個事件,外界庫存或設備,REUSE
+material_movements,to_pool,VARCHAR,—,,,NO,每次冷媒移轉一個事件,外界庫存或設備,REUSE
+material_movements,reason,VARCHAR,—,,,NO,每次冷媒移轉一個事件,購入充填維修回收退役等,REUSE
+material_movements,mass_kg,DOUBLE,kg,,,NO,每次冷媒移轉一個事件,實際移轉質量,REUSE
+material_movements,ticket,VARCHAR,—,UNI,,NO,每次冷媒移轉一個事件,單據行號,REUSE
+material_movements,case_id,VARCHAR,—,PRI,cases,NO,每次冷媒移轉一個事件,研究案例及邊界版本,REUSE
+material_movements,source_id,VARCHAR,—,,source_registry,NO,每次冷媒移轉一個事件,憑證或生成參數版本,REUSE
+material_movements,data_class,VARCHAR,—,,,NO,每次冷媒移轉一個事件,活動或推導分類,REUSE
+official_benchmark,benchmark_id,VARCHAR,—,PRI,,NO,每個發布版本、期間及指標一列,基準鍵,REUSE
+official_benchmark,source_id,VARCHAR,—,,source_registry,NO,每個發布版本、期間及指標一列,發布版本,REUSE
+official_benchmark,period,VARCHAR,—,,,NO,每個發布版本、期間及指標一列,活動期間或核准事件,REUSE
+official_benchmark,boundary_id,VARCHAR,—,,,NO,每個發布版本、期間及指標一列,披露邊界,REUSE
+official_benchmark,metric,VARCHAR,—,,,NO,每個發布版本、期間及指標一列,披露指標,REUSE
+official_benchmark,reported_value,VARCHAR,unit,,,NO,每個發布版本、期間及指標一列,保留原精度,REUSE
+official_benchmark,unit,VARCHAR,—,,,NO,每個發布版本、期間及指標一列,原單位,REUSE
+official_benchmark,data_class,VARCHAR,—,,,NO,每個發布版本、期間及指標一列,僅BENCHMARK,REUSE
+official_benchmark,comparability,VARCHAR,—,,,NO,每個發布版本、期間及指標一列,比較資格,REUSE
+public_activity_annual,observation_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,observation_id,REUSE
+public_activity_annual,case_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,case_id,REUSE
+public_activity_annual,company,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,company,REUSE
+public_activity_annual,activity_year,INTEGER,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,activity_year,REUSE
+public_activity_annual,metric,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,metric,REUSE
+public_activity_annual,raw_value,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,raw_value,REUSE
+public_activity_annual,raw_unit,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,raw_unit,REUSE
+public_activity_annual,quantity,DOUBLE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,quantity,REUSE
+public_activity_annual,unit,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,unit,REUSE
+public_activity_annual,value_status,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,value_status,REUSE
+public_activity_annual,source_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,source_id,REUSE
+public_activity_annual,locator,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,locator,REUSE
+public_activity_annual,boundary_grain,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,boundary_grain,REUSE
+public_activity_annual,version_role,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,version_role,REUSE
+public_activity_annual,data_class,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,data_class,REUSE
+public_activity_annual,qualification,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,qualification,REUSE
+public_activity_annual,eligible_annual_input,BOOLEAN,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,eligible_annual_input,REUSE
+refrigerant_records,balance_id,VARCHAR,—,PRI,,NO,站所×物種×盤存期間的一組庫存邊界,結存鍵,REUSE
+refrigerant_records,facility_id,VARCHAR,—,UNI,facilities,NO,站所×物種×盤存期間的一組庫存邊界,盤存場址,REUSE
+refrigerant_records,species,VARCHAR,—,UNI,,NO,站所×物種×盤存期間的一組庫存邊界,冷媒或混配品,REUSE
+refrigerant_records,period_start,DATE,—,UNI,,NO,站所×物種×盤存期間的一組庫存邊界,起日,REUSE
+refrigerant_records,period_end,DATE,—,UNI,,NO,站所×物種×盤存期間的一組庫存邊界,迄日,REUSE
+refrigerant_records,stock_open_kg,DOUBLE,kg,,,NO,站所×物種×盤存期間的一組庫存邊界,瓶存期初,REUSE
+refrigerant_records,stock_close_kg,DOUBLE,kg,,,NO,站所×物種×盤存期間的一組庫存邊界,瓶存期末,REUSE
+refrigerant_records,charge_open_kg,DOUBLE,kg,,,NO,站所×物種×盤存期間的一組庫存邊界,設備期初,REUSE
+refrigerant_records,charge_close_kg,DOUBLE,kg,,,NO,站所×物種×盤存期間的一組庫存邊界,設備期末,REUSE
+refrigerant_records,case_id,VARCHAR,—,PRI,cases,NO,站所×物種×盤存期間的一組庫存邊界,研究案例及邊界版本,REUSE
+refrigerant_records,source_id,VARCHAR,—,,source_registry,NO,站所×物種×盤存期間的一組庫存邊界,憑證或生成參數版本,REUSE
+refrigerant_records,data_class,VARCHAR,—,,,NO,站所×物種×盤存期間的一組庫存邊界,活動或推導分類,REUSE
+results,result_id,VARCHAR,—,PRI,,NO,單案例情境、活動、氣體與排放階段,結果鍵,REUSE
+results,activity_key,VARCHAR,—,UNI,,NO,單案例情境、活動、氣體與排放階段,表名與主鍵,REUSE
+results,formula_id,VARCHAR,—,,,NO,單案例情境、活動、氣體與排放階段,公式台帳鍵,REUSE
+results,factor_id,VARCHAR,—,,emission_factors,YES,單案例情境、活動、氣體與排放階段,活動係數,REUSE
+results,gwp_id,VARCHAR,—,,gwp_factors,YES,單案例情境、活動、氣體與排放階段,氣體權重,REUSE
+results,scenario,VARCHAR,—,UNI,,NO,單案例情境、活動、氣體與排放階段,比較情境,REUSE
+results,stage,VARCHAR,—,UNI,,NO,單案例情境、活動、氣體與排放階段,排放階段,REUSE
+results,gas,VARCHAR,—,UNI,,NO,單案例情境、活動、氣體與排放階段,氣體,REUSE
+results,kgco2e,DOUBLE,kgCO2e,,,NO,單案例情境、活動、氣體與排放階段,排放結果,REUSE
+results,case_id,VARCHAR,—,PRI,cases,NO,單案例情境、活動、氣體與排放階段,研究案例及邊界版本,REUSE
+results,source_id,VARCHAR,—,,source_registry,NO,單案例情境、活動、氣體與排放階段,憑證或生成參數版本,REUSE
+results,data_class,VARCHAR,—,,,NO,單案例情境、活動、氣體與排放階段,活動或推導分類,REUSE
+road_network,case_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,case_id,REUSE
+road_network,origin_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,origin_id,REUSE
+road_network,destination_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,destination_id,REUSE
+road_network,distance_m,INTEGER,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,distance_m,REUSE
+road_network,speed_kmh,INTEGER,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,speed_kmh,REUSE
+scope3_activities,activity_id,VARCHAR,—,PRI,,NO,一筆委外或上游活動或處理方式,間接活動鍵,REUSE
+scope3_activities,category,VARCHAR,—,UNI,,NO,一筆委外或上游活動或處理方式,GHGP類別,REUSE
+scope3_activities,process,VARCHAR,—,UNI,,NO,一筆委外或上游活動或處理方式,處理技術與路段,REUSE
+scope3_activities,record_date,DATE,—,,,NO,一筆委外或上游活動或處理方式,日期,REUSE
+scope3_activities,raw_value,VARCHAR,raw_unit,,,NO,一筆委外或上游活動或處理方式,原量,REUSE
+scope3_activities,raw_unit,VARCHAR,—,,,NO,一筆委外或上游活動或處理方式,原單位,REUSE
+scope3_activities,quantity,DOUBLE,unit,,,NO,一筆委外或上游活動或處理方式,標準活動量,REUSE
+scope3_activities,unit,VARCHAR,—,,,NO,一筆委外或上游活動或處理方式,標準單位,REUSE
+scope3_activities,factor_id,VARCHAR,—,,emission_factors,YES,一筆委外或上游活動或處理方式,相容係數,REUSE
+scope3_activities,ticket,VARCHAR,—,UNI,,NO,一筆委外或上游活動或處理方式,憑證行號,REUSE
+scope3_activities,case_id,VARCHAR,—,PRI,cases,NO,一筆委外或上游活動或處理方式,研究案例及邊界版本,REUSE
+scope3_activities,source_id,VARCHAR,—,,source_registry,NO,一筆委外或上游活動或處理方式,憑證或生成參數版本,REUSE
+scope3_activities,data_class,VARCHAR,—,,,NO,一筆委外或上游活動或處理方式,活動或推導分類,REUSE
+segment_operations,case_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,case_id,REUSE
+segment_operations,segment_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,segment_id,REUSE
+segment_operations,depart_at,TIMESTAMP WITH TIME ZONE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,depart_at,REUSE
+segment_operations,arrive_at,TIMESTAMP WITH TIME ZONE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,arrive_at,REUSE
+segment_operations,load_t,DOUBLE,t,,,YES,Stage03 快照內原生列，依案例與原始鍵,load_t,REUSE
+segment_operations,load_m3,DOUBLE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,load_m3,REUSE
+segment_operations,tkm,DOUBLE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,tkm,REUSE
+segment_operations,empty,BOOLEAN,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,empty,REUSE
+segment_operations,observed_litres,DOUBLE,L,,,YES,Stage03 快照內原生列，依案例與原始鍵,observed_litres,REUSE
+shipment_events,case_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,case_id,REUSE
+shipment_events,shipment_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,shipment_id,REUSE
+shipment_events,trip_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,trip_id,REUSE
+shipment_events,loading_seq,INTEGER,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,loading_seq,REUSE
+shipment_events,unloading_seq,INTEGER,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,unloading_seq,REUSE
+shipment_events,origin_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,origin_id,REUSE
+shipment_events,destination_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,destination_id,REUSE
+shipment_events,load_at,TIMESTAMP WITH TIME ZONE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,load_at,REUSE
+shipment_events,unload_at,TIMESTAMP WITH TIME ZONE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,unload_at,REUSE
+shipments,shipment_id,VARCHAR,—,PRI,,NO,一張唯一託運票,票鍵,REUSE
+shipments,weight_t,DOUBLE,t,,,NO,一張唯一託運票,實際託運重量,REUSE
+shipments,volume_m3,DOUBLE,m³,,,YES,一張唯一託運票,實測體積,REUSE
+shipments,service,VARCHAR,—,,,NO,一張唯一託運票,溫層與服務種類,REUSE
+shipments,case_id,VARCHAR,—,PRI,cases,NO,一張唯一託運票,研究案例及邊界版本,REUSE
+shipments,source_id,VARCHAR,—,,source_registry,NO,一張唯一託運票,憑證或生成參數版本,REUSE
+shipments,data_class,VARCHAR,—,,,NO,一張唯一託運票,活動或推導分類,REUSE
+source_registry,source_id,VARCHAR,—,PRI,,NO,一份有版本的來源／查詢摘錄,來源版本鍵,REUSE
+source_registry,title,VARCHAR,—,,,NO,一份有版本的來源／查詢摘錄,文件或假設名稱,REUSE
+source_registry,locator,VARCHAR,—,,,NO,一份有版本的來源／查詢摘錄,頁表或參數列,REUSE
+source_registry,uri,VARCHAR,—,,,NO,一份有版本的來源／查詢摘錄,官方網址或專案相對位置,REUSE
+source_registry,edition,VARCHAR,—,,,NO,一份有版本的來源／查詢摘錄,版次,REUSE
+source_registry,retrieved_at,VARCHAR,—,,,NO,一份有版本的來源／查詢摘錄,取得日期,REUSE
+source_registry,sha256,VARCHAR,—,,,YES,一份有版本的來源／查詢摘錄,原件或交付物指紋,REUSE
+source_registry,rights,VARCHAR,—,,,NO,一份有版本的來源／查詢摘錄,使用及重發條件,REUSE
+trip_segments,segment_id,VARCHAR,—,PRI,,NO,兩次裝卸事件間的一段,區段鍵,REUSE
+trip_segments,trip_id,VARCHAR,—,UNI,trips,NO,兩次裝卸事件間的一段,趟次,REUSE
+trip_segments,seq,INTEGER,—,UNI,,NO,兩次裝卸事件間的一段,自一連續序號,REUSE
+trip_segments,origin_id,VARCHAR,—,,facilities,NO,兩次裝卸事件間的一段,起站,REUSE
+trip_segments,destination_id,VARCHAR,—,,facilities,NO,兩次裝卸事件間的一段,迄站,REUSE
+trip_segments,distance_km,DOUBLE,km,,,NO,兩次裝卸事件間的一段,實駛距離,REUSE
+trip_segments,mode,VARCHAR,—,,,NO,兩次裝卸事件間的一段,公路或水運,REUSE
+trip_segments,case_id,VARCHAR,—,PRI,cases,NO,兩次裝卸事件間的一段,研究案例及邊界版本,REUSE
+trip_segments,source_id,VARCHAR,—,,source_registry,NO,兩次裝卸事件間的一段,憑證或生成參數版本,REUSE
+trip_segments,data_class,VARCHAR,—,,,NO,兩次裝卸事件間的一段,活動或推導分類,REUSE
+trip_shipments,link_id,VARCHAR,—,PRI,,NO,每段每票一次；分票可跨段,關聯鍵,REUSE
+trip_shipments,segment_id,VARCHAR,—,UNI,trip_segments,NO,每段每票一次；分票可跨段,透過區段決定趟次,REUSE
+trip_shipments,shipment_id,VARCHAR,—,UNI,shipments,NO,每段每票一次；分票可跨段,託運票,REUSE
+trip_shipments,onboard_t,DOUBLE,t,,,NO,每段每票一次；分票可跨段,此段託運量,REUSE
+trip_shipments,case_id,VARCHAR,—,PRI,cases,NO,每段每票一次；分票可跨段,研究案例及邊界版本,REUSE
+trip_shipments,source_id,VARCHAR,—,,source_registry,NO,每段每票一次；分票可跨段,憑證或生成參數版本,REUSE
+trip_shipments,data_class,VARCHAR,—,,,NO,每段每票一次；分票可跨段,活動或推導分類,REUSE
+trips,trip_id,VARCHAR,—,PRI,,NO,每一派車任務,趟次鍵,REUSE
+trips,vehicle_id,VARCHAR,—,,vehicles,NO,每一派車任務,承運車,REUSE
+trips,start_at,VARCHAR,—,,,NO,每一派車任務,起運時間,REUSE
+trips,end_at,VARCHAR,—,,,NO,每一派車任務,結束時間,REUSE
+trips,service,VARCHAR,—,,,NO,每一派車任務,常溫低溫或共用,REUSE
+trips,contract,VARCHAR,—,,,NO,每一派車任務,自營或委外,REUSE
+trips,route,VARCHAR,—,,,NO,每一派車任務,路線群,REUSE
+trips,case_id,VARCHAR,—,PRI,cases,NO,每一派車任務,研究案例及邊界版本,REUSE
+trips,source_id,VARCHAR,—,,source_registry,NO,每一派車任務,憑證或生成參數版本,REUSE
+trips,data_class,VARCHAR,—,,,NO,每一派車任務,活動或推導分類,REUSE
+unserved_demand,case_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,case_id,REUSE
+unserved_demand,demand_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,demand_id,REUSE
+unserved_demand,shipment_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,shipment_id,REUSE
+unserved_demand,record_date,DATE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,record_date,REUSE
+unserved_demand,origin_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,origin_id,REUSE
+unserved_demand,destination_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,destination_id,REUSE
+unserved_demand,raw_weight_kg,INTEGER,kg,,,YES,Stage03 快照內原生列，依案例與原始鍵,raw_weight_kg,REUSE
+unserved_demand,volume_m3,DOUBLE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,volume_m3,REUSE
+unserved_demand,carrier,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,carrier,REUSE
+unserved_demand,reason,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,reason,REUSE
+vehicle_design,case_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,case_id,REUSE
+vehicle_design,vehicle_id,VARCHAR,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,vehicle_id,REUSE
+vehicle_design,capacity_m3,DOUBLE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,capacity_m3,REUSE
+vehicle_design,empty_km_l,DOUBLE,見Stage03欄名／來源契約,,,YES,Stage03 快照內原生列，依案例與原始鍵,empty_km_l,REUSE
+vehicles,vehicle_id,VARCHAR,—,PRI,,NO,每個有效版本的車輛,車輛版本鍵,REUSE
+vehicles,facility_id,VARCHAR,—,,facilities,NO,每個有效版本的車輛,歸屬站,REUSE
+vehicles,vehicle_type,VARCHAR,—,,,NO,每個有效版本的車輛,車型,REUSE
+vehicles,capacity_t,DOUBLE,t,,,NO,每個有效版本的車輛,額定載重,REUSE
+vehicles,model_year,INTEGER,—,,,NO,每個有效版本的車輛,出廠年,REUSE
+vehicles,control,VARCHAR,—,,,NO,每個有效版本的車輛,自有租賃或承攬,REUSE
+vehicles,valid_from,DATE,—,,,NO,每個有效版本的車輛,有效起日,REUSE
+vehicles,valid_to,DATE,—,,,YES,每個有效版本的車輛,有效迄日,REUSE
+vehicles,case_id,VARCHAR,—,PRI,cases,NO,每個有效版本的車輛,研究案例及邊界版本,REUSE
+vehicles,source_id,VARCHAR,—,,source_registry,NO,每個有效版本的車輛,憑證或生成參數版本,REUSE
+vehicles,data_class,VARCHAR,—,,,NO,每個有效版本的車輛,活動或推導分類,REUSE
+accounting_frameworks,accounting_framework,TEXT,代碼／文字,PK1,,NO,每體系一列,accounting_framework,NEW
+activity_links,case_id,TEXT,代碼／文字,PK1,,NO,每案例與原始活動一列,case_id,NEW
+activity_links,activity_key,TEXT,代碼／文字,PK2,,NO,每案例與原始活動一列,activity_key,NEW
+activity_links,source_table,TEXT,代碼／文字,,,NO,每案例與原始活動一列,source_table,NEW
+activity_links,source_pk,TEXT,代碼／文字,,,NO,每案例與原始活動一列,source_pk,NEW
+activity_links,snapshot_id,TEXT,代碼／文字,,,NO,每案例與原始活動一列,snapshot_id,NEW
+activity_links,source_id,TEXT,代碼／文字,,,NO,每案例與原始活動一列,source_id,NEW
+activity_links,data_class,TEXT,代碼／文字,,,NO,每案例與原始活動一列,data_class,NEW
+accounting_results,case_id,TEXT,代碼／文字,PK1,activity_links.case_id,NO,每活動×體系×計算成分／版本一列,case_id,NEW
+accounting_results,result_id,TEXT,代碼／文字,PK2,,NO,每活動×體系×計算成分／版本一列,result_id,NEW
+accounting_results,activity_key,TEXT,代碼／文字,,activity_links.activity_key,NO,每活動×體系×計算成分／版本一列,activity_key,NEW
+accounting_results,accounting_framework,TEXT,代碼／文字,,accounting_frameworks.accounting_framework,NO,每活動×體系×計算成分／版本一列,accounting_framework,NEW
+accounting_results,standard_version,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,standard_version,NEW
+accounting_results,boundary_id,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,boundary_id,NEW
+accounting_results,source_version,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,source_version,NEW
+accounting_results,formula_id,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,formula_id,NEW
+accounting_results,factor_version,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,factor_version,NEW
+accounting_results,gwp_basis,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,gwp_basis,NEW
+accounting_results,energy_stage,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,energy_stage,NEW
+accounting_results,lifecycle_stage,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,lifecycle_stage,NEW
+accounting_results,allocation_key,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,allocation_key,NEW
+accounting_results,functional_unit,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,functional_unit,NEW
+accounting_results,quality,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,quality,NEW
+accounting_results,conformity,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,conformity,NEW
+accounting_results,status,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,status,NEW
+accounting_results,kgco2e,REAL,kgCO2e,,,YES,每活動×體系×計算成分／版本一列,kgco2e,NEW
+accounting_results,evidence,TEXT,代碼／文字,,,NO,每活動×體系×計算成分／版本一列,evidence,NEW
+framework_reconciliation,case_id,TEXT,代碼／文字,PK1,accounting_results.case_id,NO,每案例、結果對及差異原因一列,case_id,NEW
+framework_reconciliation,lhs,TEXT,代碼／文字,PK2,accounting_results.result_id,NO,每案例、結果對及差異原因一列,lhs,NEW
+framework_reconciliation,rhs,TEXT,代碼／文字,PK3,accounting_results.result_id,NO,每案例、結果對及差異原因一列,rhs,NEW
+framework_reconciliation,reason,TEXT,代碼／文字,PK4,,NO,每案例、結果對及差異原因一列,reason,NEW
+framework_reconciliation,delta_kg,REAL,kgCO2e,,,YES,每案例、結果對及差異原因一列,delta_kg,NEW
+framework_reconciliation,evidence,TEXT,代碼／文字,,,NO,每案例、結果對及差異原因一列,evidence,NEW
+operation_categories,case_id,TEXT,代碼／文字或序號,PK1,,NO,同案例、期別與同質運輸／場站類別,case_id,NEW
+operation_categories,category_id,TEXT,代碼／文字或序號,PK2,,NO,同案例、期別與同質運輸／場站類別,category_id,NEW
+operation_categories,kind,TEXT,代碼／文字或序號,,,NO,同案例、期別與同質運輸／場站類別,kind,NEW
+operation_categories,service,TEXT,代碼／文字或序號,,,NO,同案例、期別與同質運輸／場站類別,service,NEW
+operation_categories,operator_id,TEXT,代碼／文字或序號,,,NO,同案例、期別與同質運輸／場站類別,operator_id,NEW
+operation_categories,period,TEXT,代碼／文字或序號,,,NO,同案例、期別與同質運輸／場站類別,period,NEW
+operation_categories,activity_unit,TEXT,代碼／文字或序號,,,NO,同案例、期別與同質運輸／場站類別,activity_unit,NEW
+transport_chain_elements,case_id,TEXT,代碼／文字或序號,PK1,operation_categories.case_id,NO,案例、運輸鏈與順序,case_id,NEW
+transport_chain_elements,chain_id,TEXT,代碼／文字或序號,PK2,,NO,案例、運輸鏈與順序,chain_id,NEW
+transport_chain_elements,sequence_no,INTEGER,代碼／文字或序號,PK3,,NO,案例、運輸鏈與順序,sequence_no,NEW
+transport_chain_elements,category_id,TEXT,代碼／文字或序號,,operation_categories.category_id,NO,案例、運輸鏈與順序,category_id,NEW
+transport_chain_elements,activity_key,TEXT,代碼／文字或序號,,activity_links.activity_key,NO,案例、運輸鏈與順序,activity_key,NEW
+transport_chain_elements,distance_method,TEXT,代碼／文字或序號,,,NO,案例、運輸鏈與順序,distance_method,NEW
+process_activity,case_id,TEXT,代碼／文字或序號,PK1,activity_links.case_id,NO,每活動一列增量證據,case_id,NEW
+process_activity,activity_key,TEXT,代碼／文字或序號,PK2,activity_links.activity_key,NO,每活動一列增量證據,activity_key,NEW
+process_activity,process,TEXT,代碼／文字或序號,,,NO,每活動一列增量證據,process,NEW
+process_activity,service,TEXT,代碼／文字或序號,,,NO,每活動一列增量證據,service,NEW
+process_activity,period,TEXT,代碼／文字或序號,,,NO,每活動一列增量證據,period,NEW
+process_activity,operator_id,TEXT,代碼／文字或序號,,,NO,每活動一列增量證據,operator_id,NEW
+process_activity,quantity,REAL,依 unit／weight_unit,,,YES,每活動一列增量證據,quantity,NEW
+process_activity,unit,TEXT,代碼／文字或序號,,,NO,每活動一列增量證據,unit,NEW
+process_activity,route_or_technology,TEXT,代碼／文字或序號,,,NO,每活動一列增量證據,route_or_technology,NEW
+process_activity,evidence,TEXT,代碼／文字或序號,,,NO,每活動一列增量證據,evidence,NEW
+allocation_records,case_id,TEXT,代碼／文字或序號,PK1,accounting_results.case_id,NO,結果、受益方與分配版本,case_id,NEW
+allocation_records,result_id,TEXT,代碼／文字或序號,PK2,accounting_results.result_id,NO,結果、受益方與分配版本,result_id,NEW
+allocation_records,beneficiary_id,TEXT,代碼／文字或序號,PK3,,NO,結果、受益方與分配版本,beneficiary_id,NEW
+allocation_records,weight,REAL,依 unit／weight_unit,,,NO,結果、受益方與分配版本,weight,NEW
+allocation_records,weight_unit,TEXT,代碼／文字或序號,,,NO,結果、受益方與分配版本,weight_unit,NEW
+allocation_records,allocation_version,TEXT,代碼／文字或序號,PK4,,NO,結果、受益方與分配版本,allocation_version,NEW
+allocation_records,allocated_kg,REAL,kgCO2e,,,YES,結果、受益方與分配版本,allocated_kg,NEW

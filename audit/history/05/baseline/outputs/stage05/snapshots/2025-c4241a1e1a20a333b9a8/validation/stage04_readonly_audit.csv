@@ -1,0 +1,34 @@
+check,input_or_selector,expected,actual,absolute_tolerance,status
+01 unit normalisation,0.32 MWh to kWh,320,320.0,1e-12,PASS
+02 heat,1000 L diesel; 8636 kcal/L,0.0361572048,0.036157204799999995,1e-12,PASS
+03 kg to t,max absolute difference all inventory rows,0,0.0,1e-12,PASS
+04 factor dimension,F01 CO2 requested per litre,True,True,0,PASS
+05 GWP double conversion,integrated EF with GWP=28,True,True,0,PASS
+06 integrated CO2e,"100 kWh with F10, kgCO2e",46.6,46.6,1e-12,PASS
+07 fuel factor,"1000 L road diesel, kg CO2",2679.2488756800003,2679.24887568,0.001,PASS
+08 fuel carbon,100 L; 0.84 kg/L; wC=.86; oxidised=1,264.88,264.88,1e-10,PASS
+09 equal non-CO2 in alternative,"same case,gas,activity,baseline vs mass_balance",0,0,0,PASS
+10 normal flows / transfers,"open 10+20, in 5, out 2, close 8+22",3,3.0,0,PASS
+10a unmatched transfer,"transfer ticket, H1 out 2 only",True,True,0,PASS
+11 negative residual,"open 1+2, close 1+3",True,True,0,PASS
+11a opening continuity,"previous close (1,2), current opening (2,2)",True,True,0,PASS
+12 withheld leakage,sum of 72 independently closed inventories in kg,2.066403,2.066403,1e-07,PASS
+12a site/month variance,max absolute reconstructed minus truth (kg),0,1.56819002228e-15,1e-07,PASS
+13 canonical pool,electricity_total independent monthly reconciliation,615348.353122,615348.353122,1e-05,PASS
+14 canonical pool,road_fuel independent monthly reconciliation,1264853.63443,1264853.63443,1e-05,PASS
+15 controlled fleet membership,distinct direct fuel vehicle IDs intersect contractor register,0,0,0,PASS
+16 separate upstream,upstream rows in scope 1 or 2,0,0,0,PASS
+17 missing material bridge,packaging t to m2,True,True,0,PASS
+18 missing input,unknown diesel L,True,True,0,PASS
+18a blocked F32,landfill factor with no value,True,True,0,PASS
+18b denominator,natural gas 0/0 has unknown coverage,True,True,0,PASS
+19 isolation,"all inventory rows: wrong year, company subannual grain or synthetic classification",0,0,0,PASS
+20 baseline conservation,REP annual Scope totals vs monthly kgCO2e,5285370.229145,5285370.229146199,0.0001,PASS
+21 unique activity result,case/activity/scenario/stage/gas duplicates,0,0,0,PASS
+21a foreign keys,unresolved non-null factor IDs,0,0,0,PASS
+22 benchmark lock,different population with nonzero official,"(None, None, None)","(None, None, None)",0,PASS
+23 full replay,release ledger vs independently replayed and sealed SHA-256,1ed84e2cb177328288f6720fcf1dd6c09d11e5505888919a1d2f6451332d6684,1ed84e2cb177328288f6720fcf1dd6c09d11e5505888919a1d2f6451332d6684,0,PASS
+23a release seal,hashes of released payloads vs file_hashes,0,0,0,PASS
+23b manifest,CURRENT.file_manifest_sha256,7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8,7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8,0,PASS
+24 original input integrity,364 input sizes and SHA-256,0,0,0,PASS
+24a input manifest,accepted SHA-256,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,0,PASS

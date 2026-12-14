@@ -1,0 +1,11 @@
+case_id,year,metric,value,unit,source,locator,grain,data_class,use
+KERRY-TW-25,2025,diesel,14161910,L,K25,PDF p40,公司年量,OBSERVED,保留用途及場址分配限制
+KERRY-TW-25,2025,gasoline,42905,L,K25,PDF p40,公司年量,OBSERVED,保留用途及場址分配限制
+KERRY-TW-25,2025,electricity,45558823,kWh,K25,PDF p40,公司年量,OBSERVED,保留用途及場址分配限制
+KERRY-TW-25,2025,scope1,51598.3400,tCO2e,TWSE,2608/114/1151212,母公司,BENCHMARK,範圍待對帳，禁止反推活動量
+KERRY-TW-25,2025,scope1,51619.78,tCO2e,K25,PDF pp39–41,企業報告母體,BENCHMARK,範圍待對帳，禁止反推活動量
+KERRY-TW-25,2025,scope2,21594.8800,tCO2e,TWSE,2608/114/1151212,母公司,BENCHMARK,範圍待對帳，禁止反推活動量
+KERRY-TW-25,2025,scope2,21594.88,tCO2e,K25,PDF pp39–41,企業報告母體,BENCHMARK,範圍待對帳，禁止反推活動量
+KERRY-TW-25,2025,scope3,15392.3600,tCO2e,TWSE,2608/114/1151212,母公司,BENCHMARK,範圍待對帳，禁止反推活動量
+KERRY-TW-25,2025,scope3,15392.11,tCO2e,K25,PDF pp39–41,企業報告母體,BENCHMARK,範圍待對帳，禁止反推活動量
+KERRY-TW-25,2025,wastewater_discharge_proxy,134.09,百萬L,K25,PDF p41,年度,ESTIMATED,取水量代理排水，處理路徑待證

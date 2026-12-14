@@ -1,0 +1,13 @@
+{
+  "organization": "task03/accounting_framework_summary.known_t",
+  "scope": "task03/ghg_inventory_by_scope.known_t",
+  "chain": "task03/transport_chain_annual.chain_kg_per_engineering_tkm",
+  "service": "task03/cfp_annual.partial_kg_per_tkm",
+  "legacy": {
+    "B1": null,
+    "B2": null,
+    "B3": null
+  },
+  "scenario": "scenario_results.comparable_reduction_kg",
+  "ML": "STATIC_REPLAY_ONLY"
+}

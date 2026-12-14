@@ -1,0 +1,10 @@
+{
+  "version": "T04-2025-v1",
+  "base": "1d90769bfe329e291403fe3551b298ae3fd665db",
+  "manifest": "releases/task04/2025-v1/TASK04_RELEASE_MANIFEST.csv",
+  "manifest_sha256": "65247332a9965dac73a1e3be50dbdc78f1bdff98e013532a5a4b69990686ce79",
+  "dashboard_index": "releases/task04/2025-v1/dashboard_data/dataset_index.json",
+  "local_zip": "releases/task04/Dashboard_Data_T04_2025-v1.zip",
+  "zip_sha256": "e9eddd8f093399389cf3f45d2d1031113d4bd0130b8ccbdfb1816ce120ea3eb4",
+  "status": "CONDITIONAL"
+}

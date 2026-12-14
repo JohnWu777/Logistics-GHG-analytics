@@ -1,0 +1,74 @@
+id,group,status,priority,evidence
+ENV-01,environment,PASS,P0,"MacBookAir10,1, Apple M1, macOS 14.6.1, arm64, 8 GiB RAM"
+ENV-02,environment,PASS,P0,Specified project read via local terminal; initial worktree clean
+ENV-03,environment,PASS,P0,"Created, read back and removed a test file under the designated evidence directory"
+ENV-04,environment,PASS,P0,Local Python arithmetic returned 332833500 in both interpreters
+ENV-05,environment,PASS,P0,"7.04 GiB available at evidence collection, sufficient for preflight"
+ENV-06,environment,NOT APPLICABLE,P2,Formal workload peak disk usage outside preflight scope; initial filesystem usage reported at 95%
+PY-01,python,PASS,P0,"Historical Python 3.15.2, pip 26.3 and pip check"
+PY-02,python,PASS,P0,"Main Python 3.12.16, pip 26.2.2, explicit executable and prefix, arm64"
+PKG-01,packages,PASS,P0,Binary-only pip dry-run with Stage 03 constraints: 15 wheels
+PKG-02,packages,PASS,P0,"Post-install pip check passed, all prior pins preserved"
+PKG-03,packages,NOT APPLICABLE,P2,Alternate isolated Python 3.12 environment
+PKG-04,packages,PASS,P0,numpy 2.5.5
+PKG-05,packages,PASS,P0,pandas 3.1.2
+PKG-06,packages,PASS,P0,duckdb 2.0.1
+PKG-07,packages,PASS,P0,pyarrow 26.0.1
+PKG-08,packages,PASS,P0,pytest 9.2.0
+PKG-09,packages,PASS,P0,scikit-learn 1.9.1
+PKG-10,packages,PASS,P0,scipy 1.18.1
+PKG-11,packages,PASS,P0,xgboost 3.4.1
+PKG-12,packages,PASS,P0,matplotlib 3.11.2
+PKG-13,packages,PASS,P0,joblib 1.6.0
+PKG-14,packages,PASS,P0,threadpoolctl 3.8.0
+PKG-15,packages,PASS,P0,plotly 7.2.0
+PKG-16,packages,PASS,P0,XGBoost loaded using the scikit-learn wheel OpenMP runtime scoped to the Python process
+DATA-03,inputs,PASS,P0,Stage 03: 364 manifest members; 99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+DATA-04,inputs,PASS,P0,Stage 04: 44 manifest members; 7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8
+DATA-05,inputs,PASS,P0,Stage 05: 68 manifest members; 447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795
+DATA-10,inputs,PASS,P0,"vehicles: 160 rows, 1 files, schema and 3 sample rows read"
+DATA-11,inputs,PASS,P0,"public_activity_annual: 88 rows, 1 files, schema and 3 sample rows read"
+DATA-12,inputs,PASS,P0,"anomaly_truth: 56874 rows, 12 files, schema and 3 sample rows read"
+DATA-13,inputs,PASS,P0,"emission_inventory: 619069 rows, 1 files, schema and 3 sample rows read"
+DATA-14,inputs,PASS,P0,"dispatch_plan: 64637 rows, 12 files, schema and 3 sample rows read"
+DATA-15,inputs,PASS,P0,"trips: 64637 rows, 12 files, schema and 3 sample rows read"
+DATA-16,inputs,PASS,P0,"fuel_records: 61234 rows, 12 files, schema and 3 sample rows read"
+DATA-17,inputs,PASS,P0,"trip_segments: 134260 rows, 12 files, schema and 3 sample rows read"
+DATA-18,inputs,PASS,P0,"segment_operations: 134260 rows, 12 files, schema and 3 sample rows read"
+DATA-19,inputs,PASS,P0,"shipments: 607522 rows, 12 files, schema and 3 sample rows read"
+DATA-20,inputs,PASS,P0,"trip_shipments: 617833 rows, 12 files, schema and 3 sample rows read"
+DATA-21,inputs,PASS,P0,"trip_emissions: 64637 rows, 1 files, schema and 3 sample rows read"
+DATA-22,inputs,PASS,P0,"transport_segment_emissions: 134260 rows, 1 files, schema and 3 sample rows read"
+DATA-23,inputs,PASS,P0,"shipment_carbon_footprint: 607522 rows, 1 files, schema and 3 sample rows read"
+DATA-25,inputs,PASS,P0,All monthly inputs and truth partitions cover January–December 2025
+DATA-26,inputs,PASS,P0,832 injected labels; case_id/trip_id unique and all map to one observed road fuel record
+DATA-27,inputs,PASS,P0,Five sample rows read from each formal-data join
+DATA-28,inputs,NOT APPLICABLE,P2,Subsequent accepted revision
+DATA-29,inputs,PASS,P2,Bounded PyArrow column batches passed after initial DuckDB sample joins exhausted scratch space
+ML-01,smoke,PASS,P0,"Pandas, DuckDB and Parquet I/O: 96 rows, 2 columns; Pandas/PyArrow and DuckDB write/read round-trip"
+ML-02,smoke,PASS,P0,"StandardScaler: shape=(72, 4); column means=0, standard deviations=1"
+ML-03,smoke,PASS,P0,"PCA: shape=(72, 2); explained variance sum=0.612238"
+ML-04,smoke,PASS,P0,K-means: 3 clusters; inertia=155.672506
+ML-05,smoke,PASS,P0,Multiple Linear Regression: 24 finite predictions; sample mean=0.068497
+ML-06,smoke,PASS,P0,Ridge Regression: 24 finite predictions; sample mean=0.062247
+ML-07,smoke,PASS,P0,Random Forest Regression: 24 finite predictions; sample mean=0.230881
+ML-08,smoke,PASS,P0,XGBoost Regression: 24 finite predictions; sample mean=-0.012369
+ML-09,smoke,PASS,P0,Quantile Regression: 24 finite predictions; sample mean=0.086942
+ML-10,smoke,PASS,P0,Isolation Forest: 96 finite anomaly scores
+ML-11,smoke,PASS,P0,Residual Analysis: mean=-0.006817; RMSE=0.212691
+ML-12,smoke,PASS,P0,ROC-AUC: AUC=1.000000; API check on fixed-seed synthetic data
+ML-13,smoke,PASS,P0,"Precision-Recall Curve: 94 points, 93 finite thresholds"
+ML-14,smoke,PASS,P0,Permutation Importance: 4 features by 3 repeats; all scores finite
+ML-15,smoke,PASS,P0,Partial Dependence Plot: 12 finite grid values and marginal predictions
+ML-16,smoke,PASS,P0,Matplotlib Chart Output: smoke_pdp.png; 19474 bytes
+ML-17,smoke,PASS,P0,Joblib Round-trip: 29425 bytes; 24 predictions exactly identical
+ML-18,smoke,PASS,P0,Pytest: 1 passed in 0.76s; child peak RSS 169.20 MiB; CPU 1.0112s
+ML-19,smoke,PASS,P0,SciPy: 2 × 2 linear system solved
+ML-20,smoke,PASS,P0,Plotly: one trace serialized to JSON
+ML-21,smoke,PASS,P0,Threadpoolctl: openmp=1
+GIT-01,git,PASS,P0,Correct GitHub origin
+GIT-02,git,PASS,P0,git fetch succeeded and Stage 05 local/remote baselines matched
+GIT-03,git,PASS,P0,Remote Stage 06 branch absent before probe
+GIT-04,git,PASS,P0,git push --dry-run accepted release branch
+GIT-05,git,PASS,P0,Real authenticated push to Stage 06
+GIT-06,git,PASS,P0,Independent GitHub probe SHA verification

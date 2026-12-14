@@ -1,0 +1,12 @@
+material,method,facility_type,quantity,co2_kg,n2o_co2e_kg,known_kg,unit,kgCO2e_per_kg,biogenic_CO2_kg,credit_kg
+filter,specialist,licensed_proxy,181.8,,,,kg,,,
+general,incinerate,municipal_incinerator,87713.997756,,1092.477842051,1092.477842051,kg,0.012455,,
+inert,landfill,inert_landfill,6265.285554,,,,kg,,,
+paper,recycle,material_recovery,62652.85554,,,,kg,,,
+plastic,incinerate,municipal_incinerator,16707.428144,45945.427396,208.09101753352,46153.518413534,kg,2.762455,,
+plastic,recycle,material_recovery,25061.142216,,,,kg,,,
+retired_pallet,reuse,wood_shop,8225,,,,kg,,,
+used_engine_oil,recycle,material_recovery,3451.4937,,,,kg,,,
+used_hydraulic_oil,recycle,material_recovery,557.28,,,,kg,,,
+used_tyre,recycle,material_recovery,12570,,,,kg,,,
+wood,reuse,wood_shop,10442.14259,,,,kg,,,

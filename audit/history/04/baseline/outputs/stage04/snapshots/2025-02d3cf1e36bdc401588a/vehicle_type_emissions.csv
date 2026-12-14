@@ -1,0 +1,7 @@
+﻿case_id,vehicle_type,scope,emission_source,result_rows,kgco2e,tco2e
+REP-TW-25,heavy,1,road,2388,202076.472293,202.076472293
+REP-TW-25,heavy,3,diesel_wtt,796,50260.2510176,50.2602510176
+REP-TW-25,light,1,road,102213,931711.746767,931.711746767
+REP-TW-25,light,3,diesel_wtt,34071,231734.381233,231.734381233
+REP-TW-25,medium,1,road,66021,2309077.14862,2309.07714862
+REP-TW-25,medium,3,diesel_wtt,22007,574311.278259,574.311278259

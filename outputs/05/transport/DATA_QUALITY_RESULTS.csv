@@ -1,0 +1,144 @@
+rule,actual,expected,result
+T02 index,f1b98a8cd8051bcb02fb519fa9480e2bde883e119f97d2eda62281a72af60664,f1b98a8cd8051bcb02fb519fa9480e2bde883e119f97d2eda62281a72af60664,PASS
+Task02 protected,85,85,PASS
+S03 S04 S06 hashes,440,440,PASS
+S05,447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795,447b283ec082fee62f03c494a2dd8240019955781735180c23b587449d634795,PASS
+S05 service_emissions_summary.csv,dc164d92571fd535d56525a14503bed7e83f1c5c648df0c095d7756473cc9433,dc164d92571fd535d56525a14503bed7e83f1c5c648df0c095d7756473cc9433,PASS
+S05 track_a_track_b_reconciliation.csv,8ce7c5c7bc8f4700fc39605d2a66500b796b97d19c358d40d285263e8929c21c,8ce7c5c7bc8f4700fc39605d2a66500b796b97d19c358d40d285263e8929c21c,PASS
+methodology/task01/ACCOUNTING_FRAMEWORK_REGISTRY.csv,cee54d5c941f4934c5e1617f7c55f70479e882645b02d9c80bb1c4e083cd84c3,cee54d5c941f4934c5e1617f7c55f70479e882645b02d9c80bb1c4e083cd84c3,PASS
+methodology/task01/ALLOCATION_METHODS.md,92c425b67769a6b9591dda8ba65e53a59f60326c42a0ad00d3004564c3190595,92c425b67769a6b9591dda8ba65e53a59f60326c42a0ad00d3004564c3190595,PASS
+methodology/task01/CROSS_FRAMEWORK_RECONCILIATION_SPEC.md,ffb7f192485ebfe2741db55656c4d53d8a2c492d4814645e9c26d3ffc90f2a0a,ffb7f192485ebfe2741db55656c4d53d8a2c492d4814645e9c26d3ffc90f2a0a,PASS
+methodology/task01/DATA_DICTIONARY.csv,c74d1ab634a41a2ab418cf758c8952dc79836a15c80a25a0f0fdba8f945315e5,c74d1ab634a41a2ab418cf758c8952dc79836a15c80a25a0f0fdba8f945315e5,PASS
+methodology/task01/EMISSION_FACTOR_REGISTER.csv,d281fc2395955993c718a28d20f5e7c2c54f8b21288337afa6f1a3f34d2b8fc0,d281fc2395955993c718a28d20f5e7c2c54f8b21288337afa6f1a3f34d2b8fc0,PASS
+methodology/task01/ER_DIAGRAM.md,ddc11d76c539ae1c2d4f301495d72213d391d58b1de237a1e6302794f2a1d17f,ddc11d76c539ae1c2d4f301495d72213d391d58b1de237a1e6302794f2a1d17f,PASS
+methodology/task01/FORMULA_REGISTER.csv,c3c934339e159f12342a7734d321d650984293142e1d2325f5daa711a60a721f,c3c934339e159f12342a7734d321d650984293142e1d2325f5daa711a60a721f,PASS
+methodology/task01/FORMULA_SPECIFICATION.md,803c8a7d62da722d0de54d335fb9fa214cd77a997b83940bb2d91c70f4e8a97c,803c8a7d62da722d0de54d335fb9fa214cd77a997b83940bb2d91c70f4e8a97c,PASS
+methodology/task01/FUNCTIONAL_UNIT_SPECIFICATION.md,5a210f64be5999e476562ddc6268382d07ed639d2b2b2197bcaf5396f8f92cb1,5a210f64be5999e476562ddc6268382d07ed639d2b2b2197bcaf5396f8f92cb1,PASS
+methodology/task01/GWP_REGISTER.csv,4fc4d5a403a3c2f8c1371cbd0071f9d0d8f24ac2610cb4cac75c0c9bd55843ab,4fc4d5a403a3c2f8c1371cbd0071f9d0d8f24ac2610cb4cac75c0c9bd55843ab,PASS
+methodology/task01/LEGACY_BOUNDARY_CROSSWALK.csv,4fa0a5e43e26cd9fd938d9506c2283fcaee38cd115ba7713ceb896dd4b71f276,4fa0a5e43e26cd9fd938d9506c2283fcaee38cd115ba7713ceb896dd4b71f276,PASS
+methodology/task01/MASS_BALANCE_METHODS.md,7dceb4c0c4284a9299b34a702a0a784ac9135b7b7ae9812d0d9ed826e995a080,7dceb4c0c4284a9299b34a702a0a784ac9135b7b7ae9812d0d9ed826e995a080,PASS
+methodology/task01/ORGANIZATIONAL_BOUNDARY.md,b7f4f39a87d3b4aa4a581b86e6bf8e58bc61dbcb4d5bd5bd98bd7d48e1a6d59a,b7f4f39a87d3b4aa4a581b86e6bf8e58bc61dbcb4d5bd5bd98bd7d48e1a6d59a,PASS
+methodology/task01/PCR_APPLICABILITY_REPORT.md,d6b14cc937ce04076901a6f6466bb907b64db3c248ec3f1ba355c1bf8d39a7ae,d6b14cc937ce04076901a6f6466bb907b64db3c248ec3f1ba355c1bf8d39a7ae,PASS
+methodology/task01/REGULATORY_APPLICABILITY_MATRIX.csv,5992db9997a451a62fda1779d3c542e8d8e1b70cffbf74e254c071a85cdcbbad,5992db9997a451a62fda1779d3c542e8d8e1b70cffbf74e254c071a85cdcbbad,PASS
+methodology/task01/RESEARCH_METHODOLOGY.md,1007fa2a6eeb8ce6ef9cc0541890120f0044b1fca4be3258f60adaeb6af91696,1007fa2a6eeb8ce6ef9cc0541890120f0044b1fca4be3258f60adaeb6af91696,PASS
+methodology/task01/SERVICE_PRODUCT_CFP_BOUNDARY.md,b5a6d15131706d9156a4e5c3ec24cf01c0d60cd4dbe6af9e1e0d5c3b93758749,b5a6d15131706d9156a4e5c3ec24cf01c0d60cd4dbe6af9e1e0d5c3b93758749,PASS
+methodology/task01/SOURCE_REGISTRY.csv,718c0f6dd19c3ef1101a087f8a6a687d05abb5ec06623a19b1460141b0a6bcf4,718c0f6dd19c3ef1101a087f8a6a687d05abb5ec06623a19b1460141b0a6bcf4,PASS
+methodology/task01/STAGE01_EVIDENCE_REVIEW.csv,4d664ce0f2cec1fd98aca60eb91ce2eed9050a440e1fff0177f077c61b501393,4d664ce0f2cec1fd98aca60eb91ce2eed9050a440e1fff0177f077c61b501393,PASS
+methodology/task01/STANDARDS_CLAUSE_MAPPING.csv,86e76faf73dfcc2c672fa929762d6a1d0aa76b4cb51842fc32bea72531f975b4,86e76faf73dfcc2c672fa929762d6a1d0aa76b4cb51842fc32bea72531f975b4,PASS
+methodology/task01/STANDARDS_REGISTER.csv,06d317b5805493692a20b3e777341463076f747d48040f86d2bcc5dc2753e62d,06d317b5805493692a20b3e777341463076f747d48040f86d2bcc5dc2753e62d,PASS
+methodology/task01/TASK01_VALIDATION_REPORT.md,b4f4e897f059f6726ee70683e623364091c5cd9946256b4ff36647b342739996,b4f4e897f059f6726ee70683e623364091c5cd9946256b4ff36647b342739996,PASS
+methodology/task01/TASK02_DATA_REQUIREMENTS.csv,c2823ca51677982b4c4cef1752aff16a544bf010f21390cb18a0e73aae4d7a8b,c2823ca51677982b4c4cef1752aff16a544bf010f21390cb18a0e73aae4d7a8b,PASS
+methodology/task01/TRANSPORT_CHAIN_BOUNDARY.md,d091cbdeb42a320c6bb42e25d18d4bea2206be8de6b2b691cfba6e5efd5e25f2,d091cbdeb42a320c6bb42e25d18d4bea2206be8de6b2b691cfba6e5efd5e25f2,PASS
+methodology/task01/schema.sql,1e3d15721056b11123c32fc5cd9df8a8a74ce5e482b2aa03f80841f216f2b761,1e3d15721056b11123c32fc5cd9df8a8a74ce5e482b2aa03f80841f216f2b761,PASS
+PCR3,3880a147b4d52dd79d4032bdf8b85c8abb0b39e5270eb234b55619eeed802080,3880a147b4d52dd79d4032bdf8b85c8abb0b39e5270eb234b55619eeed802080,PASS
+GRID,4a4fa4646c53ef8602878dd65e4879fc72313ded4e345f80644c3cb723b09f1c,4a4fa4646c53ef8602878dd65e4879fc72313ded4e345f80644c3cb723b09f1c,PASS
+K25,ff7cfcc0ba0adcdddf27a7cae6d9e6ca58463ae34366ece7896f73af222067ce,ff7cfcc0ba0adcdddf27a7cae6d9e6ca58463ae34366ece7896f73af222067ce,PASS
+PCRstatus,5aadeffdcb15fd48a8aefe7f52e636e86d857b58dac0807c71029c75abca25e8,5aadeffdcb15fd48a8aefe7f52e636e86d857b58dac0807c71029c75abca25e8,PASS
+TWSE,7917a6121d4e17963092cde9da4e25361cfd40f201848c58a87ce5d16a970f75,7917a6121d4e17963092cde9da4e25361cfd40f201848c58a87ce5d16a970f75,PASS
+HIST-CFP-2,7ff01e207ca021ebc9747b8c739a55897ce5a310e1c70839b542d4a2b13bcff6,7ff01e207ca021ebc9747b8c739a55897ce5a310e1c70839b542d4a2b13bcff6,PASS
+original seed,260802,260802,PASS
+T02 seed,261212,261212,PASS
+count vehicles,160,160,PASS
+count trips,64637,64637,PASS
+count shipments,607522,607522,PASS
+count legs,134260,134260,PASS
+count tce0,1225355,1225355,PASS
+count hub_activity_records,72,72,PASS
+count t02,309542,309542,PASS
+count operation_categories,25,25,PASS
+operational vehicles,124,124,PASS
+carrier vehicles,36,36,PASS
+stations,6,6,PASS
+TCE order,0,0,PASS
+TCE category,0,0,PASS
+TCE keys,0,0,PASS
+T33,"[('0.813', '公斤(kg)')]","[('0.813', '公斤(kg)')]",PASS
+T34,"[('1.22', '公斤(kg)')]","[('1.22', '公斤(kg)')]",PASS
+T35,"[('1.09', '公斤(kg)')]","[('1.09', '公斤(kg)')]",PASS
+T36,"[('0.233', '立方公尺(m3)')]","[('0.233', '立方公尺(m3)')]",PASS
+F10,0.466,0.466,PASS
+org key,0,0,PASS
+scope2 energy,615348.353,615348.353,PASS
+Kerry no changes,0,0,PASS
+hub exclusion,0,0,PASS
+annual categories,25,25,PASS
+physical fuel by key,0,0,PASS
+shipment population,607522,607522,PASS
+annual allocation,True,True,PASS
+service population,0,0,PASS
+shipment keys,0,0,PASS
+shipment mass,0,0,PASS
+N22 independent,True,True,PASS
+CFP allocation,True,True,PASS
+N24 both,0,0,PASS
+chain_inventory matched count,309968,309968,PASS
+lifecycle matched count,315943,315943,PASS
+TOC HOC closure,25,25,PASS
+legacy b1,True,True,PASS
+legacy b2,True,True,PASS
+legacy b3,True,True,PASS
+power key,0,0,PASS
+power date lineage,0,0,PASS
+power hub FK,0,0,PASS
+water key,0,0,PASS
+water date lineage,0,0,PASS
+water hub FK,0,0,PASS
+service_events key,0,0,PASS
+service_events date lineage,0,0,PASS
+service_events hub FK,0,0,PASS
+collection key,0,0,PASS
+collection date lineage,0,0,PASS
+collection hub FK,0,0,PASS
+packaging key,0,0,PASS
+packaging date lineage,0,0,PASS
+packaging hub FK,0,0,PASS
+pallets key,0,0,PASS
+pallets date lineage,0,0,PASS
+pallets hub FK,0,0,PASS
+waste key,0,0,PASS
+waste date lineage,0,0,PASS
+waste hub FK,0,0,PASS
+chain_inventory lineage,0,0,PASS
+chain_inventory key,0,0,PASS
+chain_inventory service guard,0,0,PASS
+lifecycle lineage,0,0,PASS
+lifecycle key,0,0,PASS
+lifecycle service guard,0,0,PASS
+org lineage,0,0,PASS
+org key,0,0,PASS
+meters,0,0,PASS
+F10,0,0,PASS
+packaging,0,0,PASS
+complete batch,0,0,PASS
+pallet balance,0,0,PASS
+turns,0,0,PASS
+retired wood,0,0,PASS
+waste origin,0,0,PASS
+collection,0,0,PASS
+water,0,0,PASS
+wash,0,0,PASS
+original oil,0,0,PASS
+oil mass,0,0,PASS
+trigger,0,0,PASS
+equipment trigger,0,0,PASS
+HFC,0,0,PASS
+no double GWP,0,0,PASS
+AR5,0,0,PASS
+HOLD,0,0,PASS
+KERRY,0,0,PASS
+zero,0,0,PASS
+energy,0,0,PASS
+annual fuel,0,0,PASS
+no duplicated carrier,0,0,PASS
+distance,0,0,PASS
+consignment,0,0,PASS
+denominators,0,0,PASS
+N23,0,0,PASS
+end of life,0,0,PASS
+legacy,0,0,PASS
+TCE,0,0,PASS
+segment FK,0,0,PASS
+TCE membership,0,0,PASS
+all months,0,0,PASS
+no allocation bleed,0,0,PASS
+baseline,0,0,PASS

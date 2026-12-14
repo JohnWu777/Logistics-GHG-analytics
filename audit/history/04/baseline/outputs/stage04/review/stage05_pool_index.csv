@@ -1,0 +1,11 @@
+﻿pool,process,activity_key,link_to_stage03,boundary
+自營道路燃燒,road,fuel_records.fuel_id,trip_id → trip_segments.trip_id → segment_operations.segment_id,趟次實耗與分段實耗同池；含空段
+固定燃燒,stationary,fuel_records.fuel_id,equipment_id → equipment.facility_id,柴油發電機
+非道路燃燒,offroad,fuel_records.fuel_id,equipment_id → equipment.facility_id,柴油堆高機
+場站外購電力,electricity,electricity_records.electricity_id,case_id + facility_id + period_start；shipment_events + shipments,總表與底載／裝卸／充電子表；處理量裝卸各一次
+冷媒逸散,refrigerant,refrigerant_records.balance_id,material_movements.balance_id + equipment_id,站月物種；leakage 僅供對帳
+委外運輸,contracted_road,scope3_activities.activity_id,ticket → trip_segments.segment_id → trips；segment_operations.tkm,未計；空返及 WTW 待證，排放值未知
+燃料上游,diesel_wtt,scope3_activities.activity_id,ticket → fuel_records.fuel_id,能源上游不含終端燃燒，企業另有 gasoline_wtt
+電力上游,purchased_electricity_wtt,scope3_activities.activity_id,ticket → electricity_records.electricity_id,限上游含線損
+包裝耗材,packaging,scope3_activities.activity_id,process + record_date + ticket,未計；保留 t 及原始 kg
+廢棄物,incineration_unspecified_facility,scope3_activities.activity_id,process + record_date + ticket,未計；企業年度 O068／O069 分別焚化／掩埋

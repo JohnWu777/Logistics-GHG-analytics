@@ -1,0 +1,35 @@
+{
+  "acceptance": "PASS",
+  "completed_months": [
+    1
+  ],
+  "environment": {
+    "architecture": "arm64",
+    "duckdb_memory_limit": "512MB",
+    "duckdb_threads": 1,
+    "interpreter": "~/Developer/domestic-logistics-carbon-analytics/.venv312/bin/python",
+    "macos": "14.6.1",
+    "os": "Darwin",
+    "packages": {
+      "duckdb": "2.0.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "pyarrow": "26.0.1",
+      "pytest": "9.2.0"
+    },
+    "python": "3.12.16"
+  },
+  "gate_a": "CONDITIONAL",
+  "gate_b": "CONDITIONAL",
+  "official_company_transaction_coverage": "MISSING",
+  "quality_fail": 0,
+  "quality_pass": 156,
+  "rep_data_quality": "PASS",
+  "reproducibility": {
+    "differences": [],
+    "status": "PASS"
+  },
+  "snapshot_sha256": "a176efa7d464964d95396378e27a06f3a86673fccb112a5c116e387dede2f047",
+  "stage02_commit": "7bc80213293a9eeeb4e76df71aac2ce3af630e63",
+  "violations": 0
+}

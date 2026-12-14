@@ -1,0 +1,42 @@
+{
+  "actual_checks": {
+    "architecture": "arm64",
+    "file_hashes_and_sizes": {
+      "evidence": 4,
+      "processed": 180,
+      "synthetic": 180
+    },
+    "git_base": "3afdc877ae6fab3e2e8409bd079b3bc4afbf9228",
+    "interpreter": ".venv312/bin/python",
+    "macos": "14.6.1",
+    "origin_stage03_at_start": "3afdc877ae6fab3e2e8409bd079b3bc4afbf9228",
+    "packages": {
+      "Pygments": "2.21.0",
+      "duckdb": "2.0.1",
+      "iniconfig": "2.3.1",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pandas": "3.1.2",
+      "pluggy": "1.7.0",
+      "pyarrow": "26.0.1",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "tzdata": "2026.6"
+    },
+    "post_run_hashes": "all 364 files matched again",
+    "preflight_worktree": "clean at initiation",
+    "python": "3.12.16",
+    "snapshot_manifest_sha256": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc"
+  },
+  "inherited": {
+    "evidence": "outputs/stage03/release/full.json; outputs/stage03/release/validation_results.txt",
+    "fixed_seed_replay": 260802,
+    "stage02_formula_and_model_tests": [
+      57,
+      8
+    ],
+    "stage03_full_quality": "1862 PASS",
+    "stage03_tests": 18,
+    "user_read_only_preflight": "14 PASS per handoff"
+  }
+}

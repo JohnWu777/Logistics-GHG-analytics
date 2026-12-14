@@ -1,0 +1,6 @@
+area,decision,conditions
+static data,PASS,"Verify RELEASE.json, ZIP hash, index and null/denominator contract, obtain separate Task 05 authority"
+replay,CONDITIONAL,"Fixed synthetic historical keys only, no executable model in client"
+normal or editable,BLOCKED,"Independent vehicle and route support, physical validation, recalibration and new holdout required"
+KERRY service and ML,BLOCKED,"Need authorized trip, contract and load data"
+certification and Gate D,BLOCKED,"No compliance claim, separate review required"

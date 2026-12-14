@@ -1,0 +1,5 @@
+factor_id,name,value,raw_unit,unit,issued,geography,scope,condition,uncertainty
+T33,瓦楞紙板(B楞),0.813,公斤(kg),kgCO2e/kg,2023,TW,purchased B flute board only,REP design 2025 excluding converted box and transport,embedded GWP and time mismatch
+T34,牛皮紙,1.22,公斤(kg),kgCO2e/kg,2023,TW,purchased kraft paper only,REP 2025 supplier proxy no additional converting,embedded GWP and time mismatch
+T35,潤滑油(未燃燒，2022),1.09,公斤(kg),kgCO2e/kg,2025,TW,engine lubricant upstream only,2022 background density proxy no used oil treatment,embedded GWP and time mismatch
+T36,臺灣自來水(2020),0.233,立方公尺(m3),kgCO2e/m3,2022,TW,Taiwan water supply proxy,REP 2025 non Taipei supply only no discharge,embedded GWP and time mismatch

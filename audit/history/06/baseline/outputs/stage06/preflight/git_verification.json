@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-09T20:44:47+08:00",
+  "origin": "https://github.com/JohnWu777/domestic-logistics-carbon-analytics.git",
+  "base_branch": "stage-05-service-carbon-footprint",
+  "base_sha": "918f0385cd23d717dcee76f9c8378212c43de484",
+  "base_local_sha": "918f0385cd23d717dcee76f9c8378212c43de484",
+  "base_remote_sha": "918f0385cd23d717dcee76f9c8378212c43de484",
+  "base_relation": "identical",
+  "target_branch": "stage-06-eda-machine-learning",
+  "target_preexisting": false,
+  "fetch_status": "PASS",
+  "dry_run_status": "PASS",
+  "actual_push_status": "PASS",
+  "remote_sha_status": "PASS",
+  "authentication_verified_by": "successful authenticated Git push",
+  "local_probe_sha": "c5ee0b068fdf8d6a926dadbe6fbcefdb2d8eb9ae",
+  "remote_probe_sha": "c5ee0b068fdf8d6a926dadbe6fbcefdb2d8eb9ae",
+  "verification_command": "git ls-remote --heads origin refs/heads/stage-06-eda-machine-learning",
+  "verified_full_evidence_sha": "85c9b1d2ab4faf986c0ea6c2e82b38e7afdf43e3"
+}

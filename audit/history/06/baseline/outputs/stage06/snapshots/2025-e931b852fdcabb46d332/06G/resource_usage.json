@@ -1,0 +1,11 @@
+{
+  "before": {
+    "available_disk_bytes": 9599524864,
+    "process_peak_rss_bytes": 352763904
+  },
+  "after": {
+    "available_disk_bytes": 9590472704,
+    "process_peak_rss_bytes": 352763904
+  },
+  "elapsed_seconds": 0.9219162079971284
+}

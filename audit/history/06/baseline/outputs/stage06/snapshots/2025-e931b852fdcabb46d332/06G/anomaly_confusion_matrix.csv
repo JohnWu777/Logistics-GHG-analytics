@@ -1,0 +1,3 @@
+method,tn,fp,fn,tp,case_id,activity_year,data_classification,source_version
+isolation_forest,8921,147,101,32,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+residual_mad,8933,135,98,35,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc

@@ -1,0 +1,16 @@
+month,metric,quantity,unit
+2025-01,trip_count,138,trips
+2025-01,shipment_count,1277,orders
+2025-01,unserved_order_count,83,orders
+2025-01,distance,16594.431,km
+2025-01,empty_distance,1748.683,km
+2025-01,realized_tkm,27595.732448,tkm
+2025-01,contracted_segments,45,segments
+2025-01,road_fuel,3233.674268,L
+2025-01,stationary_fuel,2.740441,L
+2025-01,offroad_fuel,364.158,L
+2025-01,road_segment_fuel,3233.674268,L
+2025-01,electricity_total,3242.356005,kWh
+2025-01,electricity_submeters,3242.356005,kWh
+2025-01,refrigerant_loss,0.016985,kg
+2025-01,injected_trips,1,trips

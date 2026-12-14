@@ -1,0 +1,8 @@
+{
+  "version": "T05-2025-v1",
+  "base": "a514d69627ab752647826bf202f6deab0bc6e064",
+  "source_release": "T03-2025-v1 / T04-2025-v1",
+  "date": "2026-12-13",
+  "mode": "STATIC_REPLAY",
+  "snapshot_sha256": "84a0decba86c774a8bfa89f18b4fb31fe3479179165f5e1a819c0d6b0b229caa"
+}

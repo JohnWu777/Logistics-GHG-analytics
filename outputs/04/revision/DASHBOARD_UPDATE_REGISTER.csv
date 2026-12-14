@@ -1,0 +1,8 @@
+page,data,revision
+overview,snapshot + sensitivity,"annual scopes, Pareto, trend, S0–7, download"
+method,LEGAL_REFERENCE_REGISTER,"L1–7, law, review and limitations"
+inventory,DASHBOARD_FACTOR_TRACEABILITY,"scope, source, formula, Sankey, benchmarks"
+footprint,CATEGORY_RESULTS + LIFECYCLE_RESULTS,"HOC, TOC, TCE samples, N22 and resource flow"
+simulator,SCENARIO_IMPACT_COMPARISON,"control levels, OAT, Monte Carlo and EV"
+audit,EMISSION_FACTOR_REGISTER,"search, status filter, gap and evidence links"
+fleet/twin/reference,historical views,no new inference or deployment

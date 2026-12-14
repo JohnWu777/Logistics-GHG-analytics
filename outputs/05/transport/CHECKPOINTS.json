@@ -1,0 +1,861 @@
+{
+  "03A": {
+    "signature": "4b891699d9b7ed3eb70c3c81970e763e07c483f3c05b8e165b899e88043885d2",
+    "files": {
+      "MATERIAL_BRIDGE.csv": "733471818863a5590c42f46ab42bc017237236e5b6f0d171a0a7292338d6e3bb",
+      "ORGANIZATION_BRIDGE.csv": "09d60cfa21ba61a4869d9aca20376dc1a5559ba31a88584131978baba566ba12",
+      "activities/collection.parquet": "92b30f888417c68780b5af71b674fa7cec9c69dbbaac0d04bfdac79c4d4d6864",
+      "activities/packaging.parquet": "ca7930bdf279f830952bd7ccb04de5aa16223c304e1be2ccaf9f5f2c9d6946b9",
+      "activities/pallets.parquet": "3c500ecc3e74b91a90bc4d6136f4e8ed5e7616dcd82349c28ae0eb891148d5d5",
+      "activities/power.parquet": "4caec7a31169555ae42481a1f0bd017d47008c9c6b99dbea8e33a83da522976e",
+      "activities/service_events.parquet": "e126e2fe2fea5a2211ee71328128e08bc9aaef2a62b45d03ffaa94f45f9be425",
+      "activities/waste.parquet": "d00776c46c226e57c0ee0fe110de2544595ad9f798d479fc0c95e5ec9f9d7e43",
+      "activities/water.parquet": "28e71864cca62bcc2c11c0163fd7788f03159dfc15253e609332d7a9f5eda60e",
+      "private/org.parquet": "efd02377572c71a2d3839911244af1a783bcba85cd06ac396c33fed3de67451d"
+    },
+    "tables": [
+      "activities/collection.parquet",
+      "activities/packaging.parquet",
+      "activities/pallets.parquet",
+      "activities/power.parquet",
+      "activities/service_events.parquet",
+      "activities/waste.parquet",
+      "activities/water.parquet",
+      "private/org.parquet"
+    ],
+    "checks": [
+      [
+        "org key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "scope2 energy",
+        615348.353,
+        615348.353,
+        "PASS"
+      ],
+      [
+        "Kerry no changes",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "hub exclusion",
+        0,
+        0,
+        "PASS"
+      ]
+    ],
+    "handoff": [
+      "private/org.parquet"
+    ]
+  },
+  "03B": {
+    "signature": "7f36bd2a0744dbef3e90b0a6046a858b0ba4d1724ef22296f86420d1143d86a4",
+    "files": {
+      "ENERGY_STAGE_SUMMARY.csv": "40f1d6bd7b23e7d6c48528bc3d258a51dc5b19fa86ccb2e21ac0d6aaea9854bd",
+      "HOC_EMISSIONS.csv": "c64508124d303387f48d6af4345a2986752c06100959853daccd270f80863300",
+      "ISO14083_ANNUAL_SUMMARY.csv": "37de55f03c9077dfb1aae1332d2ec76fee07f4c3dcdc82ede655ec7b9516b17d",
+      "TOC_EMISSIONS.csv": "a5f5890e722b53db978dc1033391d65ee7bb9f1c97b65f30176aefa1603c96c8",
+      "TRANSPORT_MONTHLY.csv": "6f6ea5325dcf89f15b09f26a49b3c7e77e8c702ff89d0379591a71207f001905",
+      "TRANSPORT_PHYSICAL_MONTHLY.csv": "ae294e58f730e4d4aca3a09ad9c3e3a8e0e6936fe63d649e76989a658d5e588b",
+      "TTW_WTT_WTW_SUMMARY.csv": "3772e276f12dfbb5ccc033036edc9751498e0513d3e0e1807d2373a696d21189",
+      "private/categories.parquet": "a0dc11eb57a667f3711a8897167d31a5d41f6e8b4ed036a55c72d21be98a7b2b",
+      "private/chain_inventory.parquet": "36283857cbe1fb9498cd9a6092b2e45c6e1598c19a60831f9f03e904e00bfe83",
+      "private/journey.parquet": "6f46986f311621d563c64d71bd24f0daf1aed1017e8197e914056d97387a4f03",
+      "private/segments.parquet": "b035ddaca90106aa0d9190a4046f9f949aeec46d1e5389c785e99dc808c30458",
+      "private/shipments_chain.parquet": "4514775dac6e14ebc4f5913eca3007eaadf7ee5b6123706cec38189bceddbded",
+      "private/tce_01.parquet": "9d0745515d65e1cc5f2c5c6ad6e181d5b4df9e4381dcd3f17d9339099e875785",
+      "private/tce_02.parquet": "e405cf1b25c970fda82cfe56477638805bd3ed05b14349b379cb50ad87a225a4",
+      "private/tce_03.parquet": "d2f9cd68de59ce87c11c5c33ddbdb4ce4cd88b23ef152cb42cf27096fdc6ba6f",
+      "private/tce_04.parquet": "b3ef0f66223423801a8588f07678f1c2f847151dae80b457bc312680959db578",
+      "private/tce_05.parquet": "c64579c43a1c804e3d9ee4fc1ec033a0c24aacbf45a2d8597955f5e63c693098",
+      "private/tce_06.parquet": "d7afa77e5e6a8c7e46f5c431109a1c15ea18bcf436dd187053d62437848a4929",
+      "private/tce_07.parquet": "90849b601b82670c49165f34c2f9d6457d9eeed0c2a3d185421e89ca1c40cf9d",
+      "private/tce_08.parquet": "4686127ede472f63e36a2818a9346c012b0825630787fffeb71b29dd8c66faf1",
+      "private/tce_09.parquet": "fc73a132cd6cde8e4f6202d3e23ffcdcc14814fbd98fe5f6161815cd395aaefb",
+      "private/tce_10.parquet": "391bbc3abafe0d315f226c01db3f15ccea40c7a0e0b6efb37d362e265abec21d",
+      "private/tce_11.parquet": "66ecace08cde770d5d44d7043df4a9573204535d1ca70d4df01712ac45036575",
+      "private/tce_12.parquet": "74e59f000cee6bbfde13bd10c6438b56c7c5df0474daf3ff7bda6fa76ff6a5a9"
+    },
+    "tables": [
+      "private/categories.parquet",
+      "private/chain_inventory.parquet",
+      "private/journey.parquet",
+      "private/segments.parquet",
+      "private/shipments_chain.parquet",
+      "private/tce_01.parquet",
+      "private/tce_02.parquet",
+      "private/tce_03.parquet",
+      "private/tce_04.parquet",
+      "private/tce_05.parquet",
+      "private/tce_06.parquet",
+      "private/tce_07.parquet",
+      "private/tce_08.parquet",
+      "private/tce_09.parquet",
+      "private/tce_10.parquet",
+      "private/tce_11.parquet",
+      "private/tce_12.parquet"
+    ],
+    "checks": [
+      [
+        "annual categories",
+        25,
+        25,
+        "PASS"
+      ],
+      [
+        "physical fuel by key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "shipment population",
+        607522,
+        607522,
+        "PASS"
+      ],
+      [
+        "annual allocation",
+        true,
+        true,
+        "PASS"
+      ]
+    ],
+    "handoff": [
+      "private/shipments_chain.parquet"
+    ]
+  },
+  "03C": {
+    "signature": "044582f917238fc8b6961ea617002f20a26a7f0cd9c40ff00a254769e33cda6a",
+    "files": {
+      "CFP_PROCESS_COVERAGE.csv": "b31d4705a50791a64fcde8309048fa87033a6491040782037c1936e22018e64d",
+      "CFP_PROCESS_SUMMARY.csv": "d10f6696811a547464d95c39d9fe895940fc2e8662377d3e29111cd7b2d69222",
+      "LIFECYCLE_STAGE_SUMMARY.csv": "0511a8193392271808a6522c2854d52d0b5e15e4fea1ec2face2dccf6bb764cb",
+      "PCR_FUNCTIONAL_UNIT_RESULTS.csv": "254b65aa6993f991e468f55c3303414ea2bd97a6490c60815815d9969d898081",
+      "SERVICE_CFP_RESULTS.csv": "3072f465657d3cfed485bb552dcb92797ca646a3f7556526604b29c971201d46",
+      "private/lifecycle.parquet": "a9b0d9ff5abf63e668c318d21f79c00b69a2ba179278534f18622c81d5a0e264",
+      "private/reference_flow.parquet": "16a564ab3110661fd1ecb4a7a719a3674c9407832115f15ee80728fbebc9cb6f",
+      "private/shipment_cfp.parquet": "373fdd487caa98cd19cafa54fea009caf087945ba5c2b7f9040562cb5e7baec0"
+    },
+    "tables": [
+      "private/lifecycle.parquet",
+      "private/reference_flow.parquet",
+      "private/shipment_cfp.parquet"
+    ],
+    "checks": [
+      [
+        "service population",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "shipment keys",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "shipment mass",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "N22 independent",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "CFP allocation",
+        true,
+        true,
+        "PASS"
+      ]
+    ],
+    "handoff": [
+      "SERVICE_CFP_RESULTS.csv"
+    ]
+  },
+  "03D": {
+    "signature": "04f920375ca4f4fe2970649b6b1be853eb1240b49be65ea6e1a00f57c04f732f",
+    "files": {
+      "ACCOUNTING_FRAMEWORK_SUMMARY.csv": "ba18e2a09238c7ca274288cbc28100478c882accd11bf0083b64cb5145847465",
+      "ALLOCATION_RECONCILIATION.csv": "2799a6ea3d69bb1879f4e7885bdd5e67361c847a210674ac49c411283323bca7",
+      "CROSS_FRAMEWORK_RECONCILIATION.csv": "77e17f0e662ced12a1d3d558e96d60d9c7054fb78303abef0ebbebe64c45af7c",
+      "GHG_GAS_SUMMARY.csv": "ac51f4ca260e39c886b8befa1d970eb638320f4a40870def55958773409f756f",
+      "GWP_VERSION_COMPARISON.csv": "0f4359595d9f0f8fe199d94d7b15648565ee12f646e49e967ae5bb9e84b0f945",
+      "HOTSPOTS.csv": "7f7092a8e491d84dad3aa2d05d2aec387c742d5afc8e771c815cb4b22e942d72",
+      "LEGACY_BOUNDARY_RECONCILIATION.csv": "647881d6eace8b2819b0682057f4ab60f80e9d374e61235d1b26dbb72b484cbc",
+      "LEGACY_TOTALS.csv": "083f518e03d5dad130df7eed3ce758bea4be8efb45249be010441564a762a0ff",
+      "dashboard_data/ghg_inventory_annual.csv": "6d84fde6cdb84fac884b7f66bd634fae27ed1d3dd83398b29e3cbb0bf81ba415",
+      "dashboard_data/ghg_inventory_by_facility.csv": "b3804e730f4f69631c7642532f4d5ef4bfae00c45378dc6d038e0bba18601688",
+      "dashboard_data/ghg_inventory_by_gas.csv": "63fdb37c54c4234a983c28dd43c84b5e216015c0b5de07d4d8a5204765838be8",
+      "dashboard_data/ghg_inventory_by_scope.csv": "adbb1a83d383874d70074cdeecef1812764f5b3d7f1fff1a0957db6607429d8d",
+      "dashboard_data/ghg_inventory_by_source.csv": "1deeed4173ab0b9a6d238469d1032e4bd7a6d78ad3c84b1d2541790d82ed2124",
+      "dashboard_data/ghg_inventory_by_vehicle_type.csv": "57c2dee858631c98d57932266baa28c9c0253689dad4abdf121b481cc377a1c6",
+      "dashboard_data/ghg_inventory_monthly.csv": "aa9b4fffb5ebe468febfea63c31c8f8f1674e5d6d9ecc79d9bd6fdcce79ee7f1",
+      "dashboard_data/ghg_month_site_pool.csv": "0489a0b9b5d84d45b427c4fc0076e3178bbd5ee1657d274d88a2bfa65243f4ff",
+      "dashboard_data/mass_balance_comparison.csv": "417f933e6ad1107027a31f4b12e3c138d21f53bd5966c8d3faac703f1f4639a5",
+      "dashboard_data/official_benchmark_comparison.csv": "c9eaa130a557a2fc29a046661c72f953ba46c78622e5e07b48b21122912ad130",
+      "private/bridge.parquet": "47e19db8cf6c68677f54c7df1ee3a243dcab620e85f9cdb0badd0850a82aa056",
+      "private/legacy_keys.parquet": "c7f2764783015d7afe8316672b426bb95515d8038b93fb8bb3e4a0fe0c198c01"
+    },
+    "tables": [
+      "private/bridge.parquet",
+      "private/legacy_keys.parquet"
+    ],
+    "checks": [
+      [
+        "N24 both",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "chain_inventory matched count",
+        309968,
+        309968,
+        "PASS"
+      ],
+      [
+        "lifecycle matched count",
+        315943,
+        315943,
+        "PASS"
+      ],
+      [
+        "TOC HOC closure",
+        25,
+        25,
+        "PASS"
+      ],
+      [
+        "legacy b1",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "legacy b2",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "legacy b3",
+        true,
+        true,
+        "PASS"
+      ]
+    ],
+    "handoff": [
+      "CROSS_FRAMEWORK_RECONCILIATION.csv"
+    ]
+  },
+  "03E": {
+    "signature": "bf8dcf6eba28a863c747db1e4e07970b5479396c3164134c48f3393be93bc774",
+    "files": {
+      "DATA_QUALITY_RESULTS.csv": "45e9b8f23a01c44c62bd458d51657a1b513044aaf1ac9dd8e184cd2e7a74a3cc"
+    },
+    "tables": [],
+    "checks": [
+      [
+        "power key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "power date lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "power hub FK",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "water key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "water date lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "water hub FK",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "service_events key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "service_events date lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "service_events hub FK",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "collection key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "collection date lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "collection hub FK",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "packaging key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "packaging date lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "packaging hub FK",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "pallets key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "pallets date lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "pallets hub FK",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "waste key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "waste date lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "waste hub FK",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "chain_inventory lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "chain_inventory key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "chain_inventory service guard",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "lifecycle lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "lifecycle key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "lifecycle service guard",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "org lineage",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "org key",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "meters",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "F10",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "packaging",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "complete batch",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "pallet balance",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "turns",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "retired wood",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "waste origin",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "collection",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "water",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "wash",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "original oil",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "oil mass",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "trigger",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "equipment trigger",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "HFC",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "no double GWP",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "AR5",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "HOLD",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "KERRY",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "zero",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "energy",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "annual fuel",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "no duplicated carrier",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "distance",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "consignment",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "denominators",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "N23",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "end of life",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "legacy",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "TCE",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "segment FK",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "TCE membership",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "all months",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "no allocation bleed",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "baseline",
+        0,
+        0,
+        "PASS"
+      ]
+    ],
+    "handoff": [
+      "DATA_QUALITY_RESULTS.csv"
+    ]
+  },
+  "03F": {
+    "signature": "71d0cbbe380ba80c748cca1a28442fbca13875461d7bbd2bcd4502f5a49549d6",
+    "files": {
+      "EXPORT_CHECKS.csv": "f9093019de5806034bd8c7367c3e6a283854ba8d4db0280e8eccf99ee0eed183",
+      "dashboard_data/FIGMA_MAKE_DATA_HANDOFF.md": "83181fd9da55fe10a21ae59a3e1b9f82a4614057356c054fd23eea3c369ff168",
+      "dashboard_data/accounting_framework_summary.csv": "ba18e2a09238c7ca274288cbc28100478c882accd11bf0083b64cb5145847465",
+      "dashboard_data/additional_factors.csv": "0e84f20a7bf62c576fc46a82281f8a18a4f422b5b5477504aede6bf31b76ba67",
+      "dashboard_data/allocation_reconciliation.csv": "2799a6ea3d69bb1879f4e7885bdd5e67361c847a210674ac49c411283323bca7",
+      "dashboard_data/boundary_exclusions.csv": "ee771b99d81cff34118fef17bf16eaf1d0e76648aee5bb61be4486c01095280a",
+      "dashboard_data/case_registry.csv": "baf7e5fa4c461c1617c157f295c1120b5ef6503fe7c0861e57a5d38d6ebfe20e",
+      "dashboard_data/cfp_annual.csv": "3072f465657d3cfed485bb552dcb92797ca646a3f7556526604b29c971201d46",
+      "dashboard_data/cfp_functional_units.csv": "254b65aa6993f991e468f55c3303414ea2bd97a6490c60815815d9969d898081",
+      "dashboard_data/cfp_lifecycle_stages.csv": "0511a8193392271808a6522c2854d52d0b5e15e4fea1ec2face2dccf6bb764cb",
+      "dashboard_data/cfp_month_site.csv": "f407408399508643c7f143b98ca65799f29b4c6e4f81f5aa52b3b0c4cc41fc82",
+      "dashboard_data/cfp_process_coverage.csv": "b31d4705a50791a64fcde8309048fa87033a6491040782037c1936e22018e64d",
+      "dashboard_data/cfp_process_summary.csv": "d10f6696811a547464d95c39d9fe895940fc2e8662377d3e29111cd7b2d69222",
+      "dashboard_data/company_activity.csv": "7eeeaaa141767e6e2747a6d0768a5aadd77ad9b87809d7b150a878e429c71dbf",
+      "dashboard_data/dashboard_data_contract.md": "6540900a5d67eb77a2ada9c06d4fc01842607e6b33c2a29b3f15acb4e7e7d927",
+      "dashboard_data/dashboard_data_dictionary.csv": "66902f76f694b700c3c0b471490bfd05b150cf940269887c92c1fee0b5711455",
+      "dashboard_data/dashboard_manifest.csv": "14938883368e573842752b7b4fe8fc7cc0aa1731adc2185441901f2e0db182e4",
+      "dashboard_data/dashboard_metric_registry.csv": "39613f2360d5a6f4f7c0ea280ff2ee2f85da6b57c05da24c8156031a8a3f6491",
+      "dashboard_data/data_gap_register.csv": "53b6b824005962c52f339dacada4cbabe00b89b4cc2ee33ec90c0ad24480b3cd",
+      "dashboard_data/data_quality_summary.csv": "f57e6bad3be785d0c24b0b06fa240eb3338ea6ea4707f58b8a8dba8369424b45",
+      "dashboard_data/dataset_index.json": "7b771ee20642b7b6dc4564653c06114ba39e9c96157503dd17e0fa84ccb45f1c",
+      "dashboard_data/dimensions.json": "0178219844a20fe07b6631ec6ca61a47b35e60c51707806f85d2d945d275d1ab",
+      "dashboard_data/emission_factor_registry.csv": "336d3928f1cef6b17dd5c3c5a71457e259500dd8cfdd1250502e4ddba020f382",
+      "dashboard_data/energy_stage_summary.csv": "40f1d6bd7b23e7d6c48528bc3d258a51dc5b19fa86ccb2e21ac0d6aaea9854bd",
+      "dashboard_data/fleet_register.csv": "26c001fce021b9074aab23b1c02c6cc5f5268b9cc09bacbd34ce4627329deb97",
+      "dashboard_data/formula_registry.csv": "c3c934339e159f12342a7734d321d650984293142e1d2325f5daa711a60a721f",
+      "dashboard_data/framework_reconciliation.csv": "77e17f0e662ced12a1d3d558e96d60d9c7054fb78303abef0ebbebe64c45af7c",
+      "dashboard_data/gate_summary.csv": "2dc3bcf3e0ef38f4219a9c407cdf7084d7d5e059643fd06de13dcb26a8eee1f5",
+      "dashboard_data/ghg_gas_gwp_comparison.csv": "0f4359595d9f0f8fe199d94d7b15648565ee12f646e49e967ae5bb9e84b0f945",
+      "dashboard_data/ghg_gas_summary.csv": "ac51f4ca260e39c886b8befa1d970eb638320f4a40870def55958773409f756f",
+      "dashboard_data/hotspots.csv": "7f7092a8e491d84dad3aa2d05d2aec387c742d5afc8e771c815cb4b22e942d72",
+      "dashboard_data/hub_summary.csv": "16e6038a9042aeae5eeb461c54bad8a3ff76dc7c8850a305c9ceba17409587af",
+      "dashboard_data/legacy_totals.csv": "083f518e03d5dad130df7eed3ce758bea4be8efb45249be010441564a762a0ff",
+      "dashboard_data/maintenance_material_summary.csv": "a63fc42a5a4b99c38ba1341356f67da9ed1fedda01702bf7350c4e944ed29fc1",
+      "dashboard_data/organization_bridge.csv": "09d60cfa21ba61a4869d9aca20376dc1a5559ba31a88584131978baba566ba12",
+      "dashboard_data/packaging_material_summary.csv": "fe3f70a9b001cefae610d1278ea03b38bb688fe3fd69caa1a8f36408f6464eec",
+      "dashboard_data/pallet_reuse_summary.csv": "6d1d473c19905f5485778626d418b852d51af82c482c925f17aa1fd2b0301279",
+      "dashboard_data/power_summary.csv": "8a3b54b74557a66b8507cc131ea71af4244bfe0339cecb6f90e35c398bcb9e1a",
+      "dashboard_data/quality_uncertainty.csv": "43cdb07ad26de3e1a9709832f47617781074db8471378d825096e7b5b62add6e",
+      "dashboard_data/scenario_baseline_inputs.csv": "fc91f51f7a670cb4532adc5949d3131850c9ae3cf71dc21496ed329588d31572",
+      "dashboard_data/scenario_parameter_registry.json": "9abb5fee1ad4b9d16828c6e14491b81377d26e6ef76ecf023784cb1fad991859",
+      "dashboard_data/shipment_chain_sample.json": "867a647153cbcae9a78b26cb98b0cc51716922f1c82adba1c939b93e166dd075",
+      "dashboard_data/source_registry.csv": "98d2b8ab37757e9c6c686b83d0eb50a8ab9ee9fdf36fb4898bb09235e68819ec",
+      "dashboard_data/synthetic_parameters.csv": "cf6098de526d2e79127ee3a2a23a99a2817e5a929735a6f389bcddc75a1d448d",
+      "dashboard_data/transport_activity_kpis.csv": "2a14fbb1f9fd3e8179783c773badead7fcfb4e14314eafebb6069e55d70124c0",
+      "dashboard_data/transport_by_operator.csv": "6ca912bbaa20578962e14186198ba5c43ca6c2dc654a9b5185ff06b309c843a2",
+      "dashboard_data/transport_by_route.csv": "30fbbcd003320b0783fd4eb2666acb9d036471835fc5dd62bf2a5e5b97b686c7",
+      "dashboard_data/transport_by_vehicle_type.csv": "0439cd7e87b3af3fb289febd128f3ddecb9d548963d24c716f28b8218eefcbd6",
+      "dashboard_data/transport_chain_annual.csv": "37de55f03c9077dfb1aae1332d2ec76fee07f4c3dcdc82ede655ec7b9516b17d",
+      "dashboard_data/transport_energy_stages.csv": "3772e276f12dfbb5ccc033036edc9751498e0513d3e0e1807d2373a696d21189",
+      "dashboard_data/transport_fleet_cross.csv": "4be851c600f33337b2397fcb717e5cd152103c1808c2a0fb93d7a609fd65e1a5",
+      "dashboard_data/transport_hoc_summary.csv": "c64508124d303387f48d6af4345a2986752c06100959853daccd270f80863300",
+      "dashboard_data/transport_monthly.csv": "6f6ea5325dcf89f15b09f26a49b3c7e77e8c702ff89d0379591a71207f001905",
+      "dashboard_data/transport_physical_monthly.csv": "ae294e58f730e4d4aca3a09ad9c3e3a8e0e6936fe63d649e76989a658d5e588b",
+      "dashboard_data/transport_toc_summary.csv": "a5f5890e722b53db978dc1033391d65ee7bb9f1c97b65f30176aefa1603c96c8",
+      "dashboard_data/uncalculated_sources.csv": "066d7a7dc0fef32cbdc608899a07c5829be0c1ef6a48736a34703d0625cf7ca7",
+      "dashboard_data/waste_flow_sankey.json": "f4409e30d76067bd1cefe92c1b8f1e955376ae842d95b60a93e26de69e194e36",
+      "dashboard_data/waste_material_summary.csv": "1e9f3df5ae7f9c35e2e5122075ab04414162caffa1248b253a8fc7bf6daa0c2d",
+      "dashboard_data/waste_treatment_summary.csv": "8832a94efdc8e72dfa78ceeedfc97b53752518c0f9269c9a46e9833cbebcbd08",
+      "dashboard_data/water_wastewater_summary.csv": "aa3c7ca0d2c328659d21b1d8ebf81359a1323abc7b6f05aa8538a32aaacc33af"
+    },
+    "tables": [],
+    "checks": [
+      [
+        "export ghg_inventory_annual",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export ghg_inventory_monthly",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export ghg_month_site_pool",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export cfp_month_site",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export cfp_lifecycle_stages",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export cfp_process_summary",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export transport_chain_annual",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export transport_fleet_cross",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export transport_monthly",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export power_summary",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export packaging_material_summary",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export water_wastewater_summary",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export waste_material_summary",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "export waste_treatment_summary",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "cross-filter keys",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "cross-filter weights",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "service refusal",
+        2,
+        2,
+        "PASS"
+      ],
+      [
+        "sankey mass",
+        true,
+        true,
+        "PASS"
+      ],
+      [
+        "sample",
+        48,
+        48,
+        "PASS"
+      ],
+      [
+        "case distinction",
+        0,
+        0,
+        "PASS"
+      ],
+      [
+        "metric IDs",
+        210,
+        210,
+        "PASS"
+      ]
+    ],
+    "handoff": [
+      "dashboard_data/dataset_index.json"
+    ]
+  }
+}

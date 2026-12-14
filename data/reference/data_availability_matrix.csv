@@ -1,0 +1,337 @@
+﻿company,year,selected,track,metric,requirement,status,source_id,locator_or_search_scope,observation_or_benchmark_ids,use_path,evidence_and_limit
+嘉里大榮物流,2023,N,A/B,diesel,年度柴油總量,AVAILABLE,K23,42,O001,DIRECT_ANNUAL,13984193 L；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2023,N,A/B,gasoline,年度汽油總量,AVAILABLE,K23,42,O004,DIRECT_ANNUAL,61310 L；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2023,N,A/B,electricity,年度外購電力,AVAILABLE,K23,42,O007,DIRECT_ANNUAL,47366851 kWh；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2023,N,A,natural_gas,天然氣耗用,MISSING,K23,PDF 3、42–43、104,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A,stationary,其他固定燃燒能源及設備別用量,MISSING,K23,PDF 3、42–43、104,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,K23,PDF 3、42–43、104,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,K23,PDF 3、42–43、104,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A,ref_type,冷媒種類／代號及使用量,PARTIAL,K25,41（K25跨年氣體表）,,HOLD,有HFC類別或冷媒設備敘述；未取得同年度逐型號使用公斤。
+嘉里大榮物流,2023,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,K23,PDF 3、42–43、104,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,K23,PDF 3、42–43、104,,DESCRIPTIVE,有營運網絡、車輛或車型資訊，未取得可連結行程之逐車額定載重與控制權。
+嘉里大榮物流,2023,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,K23,PDF 3、42–43、104,,DESCRIPTIVE,可識別部分場址，但逐址控制權與常溫功能尚未對齊。
+嘉里大榮物流,2023,N,B,vkm,實車行駛里程 vehicle-km,PARTIAL,K23,104,,HOLD,日總里程／管理指標與年度可用數值分開；未取得年度實車公里。
+嘉里大榮物流,2023,N,B,loads,載貨／空駛公里及裝載率,MISSING,K23,104,,SYNTHETIC_DEMO,年報告僅見59元/tkm；未取得分段實重、裝載公里及絕對tkm。
+嘉里大榮物流,2023,N,B,mass,託運貨物實重,MISSING,K23,PDF 3、42–43、104,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,K23,104,,SYNTHETIC_DEMO,年報告僅見59元/tkm；未取得分段實重、裝載公里及絕對tkm。
+嘉里大榮物流,2023,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,K23,PDF 3、42–43、104,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,B,shipments,逐票訂單與趟次的關聯,MISSING,K23,PDF 3、42–43、104,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A/B,outsource,委外運輸量、距離與能源,MISSING,K23,PDF 3、42–43、104,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A,waste,廢棄物重量與處理,PARTIAL,K23,43,,DIRECT_PART,年度廢棄物原量與處理見活動表；回收、焚化與掩埋需採相應邊界。
+嘉里大榮物流,2023,N,A/B,packaging,包裝耗材材質及重量,MISSING,K23,PDF 3、42–43、104,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,K23,PDF 3、42–43、104,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,K23,PDF 3、42–43、104,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2023,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,K25,41,B001|B002|B003|B004,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+嘉里大榮物流,2023,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+嘉里大榮物流,2023,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+嘉里大榮物流,2023,N,A/B,factor,適用直接燃燒及用電係數,PARTIAL,GRIDhist,電力PDF 14,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+嘉里大榮物流,2023,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+嘉里大榮物流,2023,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,K23,PDF 3、42–43、104,,DESCRIPTIVE,嘉里大榮；台灣本島及離島；企業網絡、母公司與各指標範圍須分讀；缺完整服務與組織交集名單。
+嘉里大榮物流,2024,N,A/B,diesel,年度柴油總量,AVAILABLE,K24,44,O002,DIRECT_ANNUAL,14597095 L；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2024,N,A/B,gasoline,年度汽油總量,AVAILABLE,K24,44,O005,DIRECT_ANNUAL,57397 L；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2024,N,A/B,electricity,年度外購電力,AVAILABLE,K24,44,O008,DIRECT_ANNUAL,49603291 kWh；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2024,N,A,natural_gas,天然氣耗用,MISSING,K24,PDF 3、44–46、105,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,A,stationary,其他固定燃燒能源及設備別用量,PARTIAL,SGS24,2,,ESTIMATE_IF_ANCHORED,2024查驗有固定與移動排放；2025報告辨識柴油堆高機及總油量。未見用途別公升。
+嘉里大榮物流,2024,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,PARTIAL,SGS24,2,,ESTIMATE_IF_ANCHORED,2024查驗有固定與移動排放；2025報告辨識柴油堆高機及總油量。未見用途別公升。
+嘉里大榮物流,2024,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,K24,PDF 3、44–46、105,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,A,ref_type,冷媒種類／代號及使用量,PARTIAL,K25,41（K25跨年氣體表）,,HOLD,有HFC類別或冷媒設備敘述；未取得同年度逐型號使用公斤。
+嘉里大榮物流,2024,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,K24,PDF 3、44–46、105,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,K24,PDF 3、44–46、105,,DESCRIPTIVE,有營運網絡、車輛或車型資訊，未取得可連結行程之逐車額定載重與控制權。
+嘉里大榮物流,2024,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,K24,PDF 3、44–46、105,,DESCRIPTIVE,可識別部分場址，但逐址控制權與常溫功能尚未對齊。
+嘉里大榮物流,2024,N,B,vkm,實車行駛里程 vehicle-km,PARTIAL,K24,105,,HOLD,日總里程／管理指標與年度可用數值分開；未取得年度實車公里。
+嘉里大榮物流,2024,N,B,loads,載貨／空駛公里及裝載率,MISSING,K24,105,,SYNTHETIC_DEMO,年報告僅見53元/tkm；未取得分段實重、裝載公里及絕對tkm。
+嘉里大榮物流,2024,N,B,mass,託運貨物實重,MISSING,K24,PDF 3、44–46、105,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,K24,105,,SYNTHETIC_DEMO,年報告僅見53元/tkm；未取得分段實重、裝載公里及絕對tkm。
+嘉里大榮物流,2024,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,K24,PDF 3、44–46、105,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,B,shipments,逐票訂單與趟次的關聯,MISSING,K24,PDF 3、44–46、105,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,A/B,outsource,委外運輸量、距離與能源,MISSING,K24,PDF 3、44–46、105,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,A,waste,廢棄物重量與處理,AVAILABLE,K24,46,,DIRECT_PART,年度廢棄物原量與處理見活動表；回收、焚化與掩埋需採相應邊界。
+嘉里大榮物流,2024,N,A/B,packaging,包裝耗材材質及重量,MISSING,K24,PDF 3、44–46、105,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,K24,PDF 3、44–46、105,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,K24,PDF 3、44–46、105,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2024,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,K25,41,B005|B006|B007|B008|B021|B022|B023|B024|B025|B026|B027,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+嘉里大榮物流,2024,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+嘉里大榮物流,2024,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+嘉里大榮物流,2024,N,A/B,factor,適用直接燃燒及用電係數,AVAILABLE,GRIDhist,電力PDF 14,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+嘉里大榮物流,2024,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+嘉里大榮物流,2024,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,K24,PDF 3、44–46、105,,DESCRIPTIVE,嘉里大榮；台灣本島及離島；企業網絡、母公司與各指標範圍須分讀；缺完整服務與組織交集名單。
+嘉里大榮物流,2025,Y,A/B,diesel,年度柴油總量,AVAILABLE,K25,40,O003,DIRECT_ANNUAL,14161910 L；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2025,Y,A/B,gasoline,年度汽油總量,AVAILABLE,K25,40,O006,DIRECT_ANNUAL,42905 L；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2025,Y,A/B,electricity,年度外購電力,AVAILABLE,K25,40,O009,DIRECT_ANNUAL,45558823 kWh；公司能源用量；柴油依發票，2025電力扣除轉售。
+嘉里大榮物流,2025,Y,A,natural_gas,天然氣耗用,NOT APPLICABLE,K25,40,O076,NO_ACTIVITY,公司明載當年未使用天然氣。
+嘉里大榮物流,2025,Y,A,stationary,其他固定燃燒能源及設備別用量,PARTIAL,K25,32、40,,ESTIMATE_IF_ANCHORED,2024查驗有固定與移動排放；2025報告辨識柴油堆高機及總油量。未見用途別公升。
+嘉里大榮物流,2025,Y,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,PARTIAL,K25,32、40,,ESTIMATE_IF_ANCHORED,2024查驗有固定與移動排放；2025報告辨識柴油堆高機及總油量。未見用途別公升。
+嘉里大榮物流,2025,Y,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,K25,PDF 3、5、9、12、32、40–42、48、66、99、101,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+嘉里大榮物流,2025,Y,A,ref_type,冷媒種類／代號及使用量,PARTIAL,K25,40–41,,HOLD,HFCs為tCO2e結果，缺按冷媒代號之公斤流量及期初／期末存量。
+嘉里大榮物流,2025,Y,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,K25,40–41,,SYNTHETIC_DEMO,HFCs為tCO2e結果，缺按冷媒代號之公斤流量及期初／期末存量。
+嘉里大榮物流,2025,Y,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,K25,5、32,,DESCRIPTIVE,"網絡逾3,000輛、新購15輛油電混合車；未取得個體逐車主檔。"
+嘉里大榮物流,2025,Y,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,K25,3、5、9、40,,DESCRIPTIVE,"網絡近150處；常溫低溫混合倉儲逾28,000坪，電表、車輛與場址控制權待對照。"
+嘉里大榮物流,2025,Y,B,vkm,實車行駛里程 vehicle-km,PARTIAL,K25,99,,HOLD,日總里程／管理指標與年度可用數值分開；未取得年度實車公里。
+嘉里大榮物流,2025,Y,B,loads,載貨／空駛公里及裝載率,MISSING,K25,99,,SYNTHETIC_DEMO,年報告僅見45元/tkm；未取得分段實重、裝載公里及絕對tkm。
+嘉里大榮物流,2025,Y,B,mass,託運貨物實重,MISSING,K25,9、99,,SYNTHETIC_DEMO,公司揭露件數或每日里程管理，缺訂單實重、逐段實載及逐票逐趟關聯。
+嘉里大榮物流,2025,Y,B,tkm,年度常溫運輸活動量 tkm,MISSING,K25,99,,SYNTHETIC_DEMO,年報告僅見45元/tkm；未取得分段實重、裝載公里及絕對tkm。
+嘉里大榮物流,2025,Y,B,trips,逐趟路段、里程及燃料紀錄,MISSING,K25,9、99,,SYNTHETIC_DEMO,公司揭露件數或每日里程管理，缺訂單實重、逐段實載及逐票逐趟關聯。
+嘉里大榮物流,2025,Y,B,shipments,逐票訂單與趟次的關聯,MISSING,K25,9、99,,SYNTHETIC_DEMO,公司揭露件數或每日里程管理，缺訂單實重、逐段實載及逐票逐趟關聯。
+嘉里大榮物流,2025,Y,A/B,outsource,委外運輸量、距離與能源,MISSING,K25,40–41、99,,ESTIMATE_IF_ANCHORED,組織揭露範疇三及部分類別，缺委外／人員移動之路段、運具與活動量。
+嘉里大榮物流,2025,Y,A,waste,廢棄物重量與處理,AVAILABLE,K25,42,,DIRECT_PART,年度廢棄物原量與處理見活動表；回收、焚化與掩埋需採相應邊界。
+嘉里大榮物流,2025,Y,A/B,packaging,包裝耗材材質及重量,PARTIAL,K25,32、48,,ESTIMATE_IF_ANCHORED,"膠膜減少3,227箱；文具、紙箱與膠膜支出合計59,083,769元。均缺材質別重量。"
+嘉里大榮物流,2025,Y,A/B,site_energy,據點與常溫分揀用電、作業量,PARTIAL,K25,9、40,,ESTIMATE_IF_ANCHORED,有倉儲使用率與公司用電總量，缺分表及常溫作業量。
+嘉里大榮物流,2025,Y,A,people,商務旅行與員工通勤之里程與運具,MISSING,K25,40–41、99,,ESTIMATE_IF_ANCHORED,組織揭露範疇三及部分類別，缺委外／人員移動之路段、運具與活動量。
+嘉里大榮物流,2025,Y,A,inventory,組織溫室氣體官方結果,AVAILABLE,K25,41,B009|B010|B011|B012|B013|B014|B015|B016|B017|B018|B019|B020,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+嘉里大榮物流,2025,Y,B,label,同服務之官方碳足跡及盤查年,PARTIAL,LABdetail,2614940001,,BENCHMARK_ONLY,服務及數值已核對，2026年生效；底層盤查期間尚未取得。
+嘉里大榮物流,2025,Y,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+嘉里大榮物流,2025,Y,A/B,factor,適用直接燃燒及用電係數,AVAILABLE,GRID,PDF 1；燃燒另見FUEL、Fguide,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+嘉里大榮物流,2025,Y,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+嘉里大榮物流,2025,Y,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,K25,PDF 3、5、9、12、32、40–42、48、66、99、101,,DESCRIPTIVE,嘉里大榮；台灣本島及離島；企業網絡、母公司與各指標範圍須分讀；缺完整服務與組織交集名單。
+台灣宅配通,2023,N,A/B,diesel,年度柴油總量,AVAILABLE,E2025,53,O019,DIRECT_ANNUAL,142018 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2023,N,A/B,gasoline,年度汽油總量,AVAILABLE,E2025,53,O022,DIRECT_ANNUAL,9379 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2023,N,A/B,electricity,年度外購電力,AVAILABLE,E2025,53,O025,DIRECT_ANNUAL,32819 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2023,N,A,natural_gas,天然氣耗用,MISSING,E2023,PDF 75、84,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A,stationary,其他固定燃燒能源及設備別用量,MISSING,E2023,PDF 75、84,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,E2023,PDF 75、84,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,E2023,PDF 75、84,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A,ref_type,冷媒種類／代號及使用量,UNVERIFIED,E2025,61,,HOLD,有跨年或設備敘述；該年度各型冷媒及公斤尚未驗證。
+台灣宅配通,2023,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,E2023,PDF 75、84,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,E2023,PDF 75、84,,DESCRIPTIVE,有營運網絡、車輛或車型資訊，未取得可連結行程之逐車額定載重與控制權。
+台灣宅配通,2023,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,E2023,PDF 75、84,,DESCRIPTIVE,可識別部分場址，但逐址控制權與常溫功能尚未對齊。
+台灣宅配通,2023,N,B,vkm,實車行駛里程 vehicle-km,MISSING,E2023,PDF 75、84,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,B,loads,載貨／空駛公里及裝載率,MISSING,E2023,PDF 75、84,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,B,mass,託運貨物實重,MISSING,E2023,PDF 75、84,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,E2023,PDF 75、84,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,E2023,PDF 75、84,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,B,shipments,逐票訂單與趟次的關聯,MISSING,E2023,PDF 75、84,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A/B,outsource,委外運輸量、距離與能源,MISSING,E2023,PDF 75、84,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A,waste,廢棄物重量與處理,MISSING,E2023,PDF 75、84,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A/B,packaging,包裝耗材材質及重量,MISSING,E2023,PDF 75、84,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,E2023,PDF 75、84,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,E2023,PDF 75、84,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2023,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,E2023,84,B031,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+台灣宅配通,2023,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+台灣宅配通,2023,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+台灣宅配通,2023,N,A/B,factor,適用直接燃燒及用電係數,PARTIAL,GRIDhist,電力PDF 14,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+台灣宅配通,2023,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+台灣宅配通,2023,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,E2023,PDF 75、84,,DESCRIPTIVE,台灣宅配通國內營運；2025盤查含83處、排除越南子公司；缺完整服務與組織交集名單。
+台灣宅配通,2024,N,A/B,diesel,年度柴油總量,AVAILABLE,E2025,53,O020,DIRECT_ANNUAL,136659 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2024,N,A/B,gasoline,年度汽油總量,AVAILABLE,E2025,53,O023,DIRECT_ANNUAL,9450 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2024,N,A/B,electricity,年度外購電力,AVAILABLE,E2025,53,O026,DIRECT_ANNUAL,34532 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2024,N,A,natural_gas,天然氣耗用,MISSING,E2024,PDF 69、77,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A,stationary,其他固定燃燒能源及設備別用量,MISSING,E2024,PDF 69、77,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,E2024,PDF 69、77,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,E2024,PDF 69、77,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A,ref_type,冷媒種類／代號及使用量,UNVERIFIED,E2025,61,,HOLD,有跨年或設備敘述；該年度各型冷媒及公斤尚未驗證。
+台灣宅配通,2024,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,E2024,PDF 69、77,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,E2024,PDF 69、77,,DESCRIPTIVE,有營運網絡、車輛或車型資訊，未取得可連結行程之逐車額定載重與控制權。
+台灣宅配通,2024,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,E2024,PDF 69、77,,DESCRIPTIVE,可識別部分場址，但逐址控制權與常溫功能尚未對齊。
+台灣宅配通,2024,N,B,vkm,實車行駛里程 vehicle-km,MISSING,E2024,PDF 69、77,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,B,loads,載貨／空駛公里及裝載率,MISSING,E2024,PDF 69、77,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,B,mass,託運貨物實重,MISSING,E2024,PDF 69、77,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,E2024,PDF 69、77,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,E2024,PDF 69、77,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,B,shipments,逐票訂單與趟次的關聯,MISSING,E2024,PDF 69、77,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A/B,outsource,委外運輸量、距離與能源,MISSING,E2024,PDF 69、77,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A,waste,廢棄物重量與處理,MISSING,E2024,PDF 69、77,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A/B,packaging,包裝耗材材質及重量,PARTIAL,E2025,74,,ESTIMATE_IF_ANCHORED,揭露採購筆數；無每筆重量，不能直接核算。
+台灣宅配通,2024,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,E2024,PDF 69、77,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,E2024,PDF 69、77,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2024,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,E2024,77,B032,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+台灣宅配通,2024,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+台灣宅配通,2024,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+台灣宅配通,2024,N,A/B,factor,適用直接燃燒及用電係數,AVAILABLE,GRIDhist,電力PDF 14,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+台灣宅配通,2024,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+台灣宅配通,2024,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,E2024,PDF 69、77,,DESCRIPTIVE,台灣宅配通國內營運；2025盤查含83處、排除越南子公司；缺完整服務與組織交集名單。
+台灣宅配通,2025,N,A/B,diesel,年度柴油總量,AVAILABLE,E2025,53,O021,DIRECT_ANNUAL,118497 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2025,N,A/B,gasoline,年度汽油總量,AVAILABLE,E2025,53,O024,DIRECT_ANNUAL,6932 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2025,N,A/B,electricity,年度外購電力,AVAILABLE,E2025,53,O027,DIRECT_ANNUAL,34962 GJ；原表以GJ列示；油品限車用。
+台灣宅配通,2025,N,A,natural_gas,天然氣耗用,MISSING,E2025,PDF 7、53、58–61、74、108,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A,stationary,其他固定燃燒能源及設備別用量,MISSING,E2025,PDF 7、53、58–61、74、108,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,E2025,PDF 7、53、58–61、74、108,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,E2025,PDF 7、53、58–61、74、108,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A,ref_type,冷媒種類／代號及使用量,PARTIAL,E2025,61,,HOLD,有HFC類別或冷媒設備敘述；未取得同年度逐型號使用公斤。
+台灣宅配通,2025,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,E2025,PDF 7、53、58–61、74、108,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,E2025,21、53,,DESCRIPTIVE,常低溫服務及燃料類型揭露，無逐車載重與控制權。
+台灣宅配通,2025,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,E2025,59,,DESCRIPTIVE,盤查83個據點，不含越南；缺逐址能源。
+台灣宅配通,2025,N,B,vkm,實車行駛里程 vehicle-km,MISSING,E2025,PDF 7、53、58–61、74、108,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,B,loads,載貨／空駛公里及裝載率,MISSING,E2025,PDF 7、53、58–61、74、108,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,B,mass,託運貨物實重,MISSING,E2025,PDF 7、53、58–61、74、108,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,E2025,PDF 7、53、58–61、74、108,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,E2025,PDF 7、53、58–61、74、108,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,B,shipments,逐票訂單與趟次的關聯,MISSING,E2025,PDF 7、53、58–61、74、108,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A/B,outsource,委外運輸量、距離與能源,MISSING,E2025,PDF 7、53、58–61、74、108,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A,waste,廢棄物重量與處理,PARTIAL,E2025,7,,DESCRIPTIVE,報告揭露年減65公噸；不能代替當年產生及處置總量。
+台灣宅配通,2025,N,A/B,packaging,包裝耗材材質及重量,PARTIAL,E2025,74,,ESTIMATE_IF_ANCHORED,揭露採購筆數；無每筆重量，不能直接核算。
+台灣宅配通,2025,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,E2025,PDF 7、53、58–61、74、108,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,E2025,PDF 7、53、58–61、74、108,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+台灣宅配通,2025,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,E2025,58,B033|B034|B035|B036,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+台灣宅配通,2025,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+台灣宅配通,2025,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+台灣宅配通,2025,N,A/B,factor,適用直接燃燒及用電係數,AVAILABLE,GRID,PDF 1；燃燒另見FUEL、Fguide,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+台灣宅配通,2025,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+台灣宅配通,2025,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,E2025,PDF 7、53、58–61、74、108,,DESCRIPTIVE,台灣宅配通國內營運；2025盤查含83處、排除越南子公司；缺完整服務與組織交集名單。
+新竹物流,2023,N,A/B,diesel,年度柴油總量,AVAILABLE,H2025,22,O010,DIRECT_ANNUAL,14019453 L；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2023,N,A/B,gasoline,年度汽油總量,AVAILABLE,H2025,22,O013,DIRECT_ANNUAL,356095 L；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2023,N,A/B,electricity,年度外購電力,AVAILABLE,H2025,22,O016,DIRECT_ANNUAL,25207831 kWh；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2023,N,A,natural_gas,天然氣耗用,MISSING,H2023,PDF 74、79,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A,stationary,其他固定燃燒能源及設備別用量,MISSING,H2023,PDF 74、79,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,H2023,PDF 74、79,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,H2023,PDF 74、79,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A,ref_type,冷媒種類／代號及使用量,UNVERIFIED,H2025,22,,HOLD,有跨年或設備敘述；該年度各型冷媒及公斤尚未驗證。
+新竹物流,2023,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,H2023,PDF 74、79,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,H2023,PDF 74、79,,DESCRIPTIVE,有營運網絡、車輛或車型資訊，未取得可連結行程之逐車額定載重與控制權。
+新竹物流,2023,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,H2023,PDF 74、79,,DESCRIPTIVE,可識別部分場址，但逐址控制權與常溫功能尚未對齊。
+新竹物流,2023,N,B,vkm,實車行駛里程 vehicle-km,MISSING,H2023,PDF 74、79,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,B,loads,載貨／空駛公里及裝載率,MISSING,H2023,PDF 74、79,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,B,mass,託運貨物實重,MISSING,H2023,PDF 74、79,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,H2023,PDF 74、79,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,H2023,PDF 74、79,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,B,shipments,逐票訂單與趟次的關聯,MISSING,H2023,PDF 74、79,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A/B,outsource,委外運輸量、距離與能源,MISSING,H2023,PDF 74、79,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A,waste,廢棄物重量與處理,AVAILABLE,H2025,27,,DIRECT_PART,年度廢棄物原量與處理見活動表；回收、焚化與掩埋需採相應邊界。
+新竹物流,2023,N,A/B,packaging,包裝耗材材質及重量,MISSING,H2023,PDF 74、79,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,H2023,PDF 74、79,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,H2023,PDF 74、79,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2023,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,H2025,21,B037|B038|B039,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+新竹物流,2023,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+新竹物流,2023,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+新竹物流,2023,N,A/B,factor,適用直接燃燒及用電係數,PARTIAL,GRIDhist,電力PDF 14,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+新竹物流,2023,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+新竹物流,2023,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,H2023,PDF 74、79,,DESCRIPTIVE,新竹物流個體台灣營運；2025汽油限行照為公司所有；缺完整服務與組織交集名單。
+新竹物流,2024,N,A/B,diesel,年度柴油總量,AVAILABLE,H2025,22,O011,DIRECT_ANNUAL,15089367 L；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2024,N,A/B,gasoline,年度汽油總量,AVAILABLE,H2025,22,O014,DIRECT_ANNUAL,398235 L；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2024,N,A/B,electricity,年度外購電力,AVAILABLE,H2025,22,O017,DIRECT_ANNUAL,26559192 kWh；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2024,N,A,natural_gas,天然氣耗用,MISSING,H2024,PDF 72–73、78,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A,stationary,其他固定燃燒能源及設備別用量,MISSING,H2024,PDF 72–73、78,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,H2024,PDF 72–73、78,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,H2024,PDF 72–73、78,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A,ref_type,冷媒種類／代號及使用量,UNVERIFIED,H2025,22,,HOLD,有跨年或設備敘述；該年度各型冷媒及公斤尚未驗證。
+新竹物流,2024,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,H2024,PDF 72–73、78,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,H2024,PDF 72–73、78,,DESCRIPTIVE,有營運網絡、車輛或車型資訊，未取得可連結行程之逐車額定載重與控制權。
+新竹物流,2024,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,H2024,PDF 72–73、78,,DESCRIPTIVE,可識別部分場址，但逐址控制權與常溫功能尚未對齊。
+新竹物流,2024,N,B,vkm,實車行駛里程 vehicle-km,MISSING,H2024,PDF 72–73、78,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,B,loads,載貨／空駛公里及裝載率,MISSING,H2024,PDF 72–73、78,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,B,mass,託運貨物實重,MISSING,H2024,PDF 72–73、78,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,H2024,PDF 72–73、78,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,H2024,PDF 72–73、78,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,B,shipments,逐票訂單與趟次的關聯,MISSING,H2024,PDF 72–73、78,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A/B,outsource,委外運輸量、距離與能源,MISSING,H2024,PDF 72–73、78,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A,waste,廢棄物重量與處理,AVAILABLE,H2025,27,,DIRECT_PART,年度廢棄物原量與處理見活動表；回收、焚化與掩埋需採相應邊界。
+新竹物流,2024,N,A/B,packaging,包裝耗材材質及重量,MISSING,H2024,PDF 72–73、78,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,H2024,PDF 72–73、78,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,H2024,PDF 72–73、78,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2024,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,H2025,21,B041|B042|B043,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+新竹物流,2024,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+新竹物流,2024,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+新竹物流,2024,N,A/B,factor,適用直接燃燒及用電係數,AVAILABLE,GRIDhist,電力PDF 14,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+新竹物流,2024,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+新竹物流,2024,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,H2024,PDF 72–73、78,,DESCRIPTIVE,新竹物流個體台灣營運；2025汽油限行照為公司所有；缺完整服務與組織交集名單。
+新竹物流,2025,N,A/B,diesel,年度柴油總量,AVAILABLE,H2025,22,O012,DIRECT_ANNUAL,15965743 L；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2025,N,A/B,gasoline,年度汽油總量,AVAILABLE,H2025,22,O015,DIRECT_ANNUAL,87500 L；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2025,N,A/B,electricity,年度外購電力,AVAILABLE,H2025,22,O018,DIRECT_ANNUAL,29814691 kWh；採最新比較表；2025汽油限車籍屬公司。
+新竹物流,2025,N,A,natural_gas,天然氣耗用,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A,stationary,其他固定燃燒能源及設備別用量,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A,ref_type,冷媒種類／代號及使用量,PARTIAL,H2025,22,,HOLD,有HFC類別或冷媒設備敘述；未取得同年度逐型號使用公斤。
+新竹物流,2025,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,H2025,22、24,,DESCRIPTIVE,年底導入30輛純電服務車，未提供可連結逐趟之全車隊主檔。
+新竹物流,2025,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,DESCRIPTIVE,可識別部分場址，但逐址控制權與常溫功能尚未對齊。
+新竹物流,2025,N,B,vkm,實車行駛里程 vehicle-km,PARTIAL,H2025,26,,DESCRIPTIVE,電動車比較情境採70 km/日，並非全公司實測年里程。
+新竹物流,2025,N,B,loads,載貨／空駛公里及裝載率,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,B,mass,託運貨物實重,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,B,shipments,逐票訂單與趟次的關聯,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A/B,outsource,委外運輸量、距離與能源,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A,waste,廢棄物重量與處理,AVAILABLE,H2025,27,,DIRECT_PART,年度廢棄物原量與處理見活動表；回收、焚化與掩埋需採相應邊界。
+新竹物流,2025,N,A/B,packaging,包裝耗材材質及重量,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+新竹物流,2025,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,H2025,21,B045|B046|B047,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+新竹物流,2025,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,H2025,20；另查LABEL,,HOLD,公司列為常溫服務足跡查證計畫，未取得有效標籤數值。
+新竹物流,2025,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+新竹物流,2025,N,A/B,factor,適用直接燃燒及用電係數,AVAILABLE,GRID,PDF 1；燃燒另見FUEL、Fguide,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+新竹物流,2025,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+新竹物流,2025,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,H2025,PDF 20–24、27，PDF頁=印刷頁+2,,DESCRIPTIVE,新竹物流個體台灣營運；2025汽油限行照為公司所有；缺完整服務與組織交集名單。
+中華郵政,2023,N,A/B,diesel,年度柴油總量,AVAILABLE,P25,85,O028,DIRECT_ANNUAL,2371336.33 L；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2023,N,A/B,gasoline,年度汽油總量,AVAILABLE,P25,85,O031,DIRECT_ANNUAL,1785678.23 L；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2023,N,A/B,electricity,年度外購電力,AVAILABLE,P25,85,O034,DIRECT_ANNUAL,33411879.87 kWh；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2023,N,A,natural_gas,天然氣耗用,AVAILABLE,P25,85,O037,DIRECT_ANNUAL,組織申報 23195.76 m³
+中華郵政,2023,N,A,stationary,其他固定燃燒能源及設備別用量,PARTIAL,P25,85,,DIRECT_PART,有逐年天然氣及LPG；用途與特定設備仍須核對。
+中華郵政,2023,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A,ref_type,冷媒種類／代號及使用量,PARTIAL,P25,85,,HOLD,有HFC類別或冷媒設備敘述；未取得同年度逐型號使用公斤。
+中華郵政,2023,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,UNVERIFIED,P25,72,,DESCRIPTIVE,郵務車種及用途；2025分類表不能填作前期車隊主檔。
+中華郵政,2023,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,P25,85,,DESCRIPTIVE,盤查點數21；郵務運輸須自多業務拆分。
+中華郵政,2023,N,B,vkm,實車行駛里程 vehicle-km,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,B,loads,載貨／空駛公里及裝載率,MISSING,P25,92,,SYNTHETIC_DEMO,SASB指標標示無相關數據；歷史年度亦未取得可用分母。
+中華郵政,2023,N,B,mass,託運貨物實重,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,P25,92,,SYNTHETIC_DEMO,SASB指標標示無相關數據；歷史年度亦未取得可用分母。
+中華郵政,2023,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,B,shipments,逐票訂單與趟次的關聯,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A/B,outsource,委外運輸量、距離與能源,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A,waste,廢棄物重量與處理,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A/B,packaging,包裝耗材材質及重量,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2023,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,P25,85,B040,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+中華郵政,2023,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+中華郵政,2023,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+中華郵政,2023,N,A/B,factor,適用直接燃燒及用電係數,PARTIAL,GRIDhist,電力PDF 14,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+中華郵政,2023,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+中華郵政,2023,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,DESCRIPTIVE,中華郵政國內營運；盤查／用能涵蓋點數依2023／24／25分別21／1297／1290；另有郵務運具口徑；缺完整服務與組織交集名單。
+中華郵政,2024,N,A/B,diesel,年度柴油總量,AVAILABLE,P25,85,O029,DIRECT_ANNUAL,3556663.9 L；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2024,N,A/B,gasoline,年度汽油總量,AVAILABLE,P25,85,O032,DIRECT_ANNUAL,5765849.13 L；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2024,N,A/B,electricity,年度外購電力,AVAILABLE,P25,85,O035,DIRECT_ANNUAL,100716062 kWh；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2024,N,A,natural_gas,天然氣耗用,AVAILABLE,P25,85,O040,DIRECT_ANNUAL,組織申報 19902.5 m³
+中華郵政,2024,N,A,stationary,其他固定燃燒能源及設備別用量,PARTIAL,P25,85,,DIRECT_PART,有逐年天然氣及LPG；用途與特定設備仍須核對。
+中華郵政,2024,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A,ref_type,冷媒種類／代號及使用量,PARTIAL,P25,85,,HOLD,有HFC類別或冷媒設備敘述；未取得同年度逐型號使用公斤。
+中華郵政,2024,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,UNVERIFIED,P25,72,,DESCRIPTIVE,郵務車種及用途；2025分類表不能填作前期車隊主檔。
+中華郵政,2024,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,P25,85,,DESCRIPTIVE,盤查點數1297；郵務運輸須自多業務拆分。
+中華郵政,2024,N,B,vkm,實車行駛里程 vehicle-km,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,B,loads,載貨／空駛公里及裝載率,MISSING,P25,92,,SYNTHETIC_DEMO,SASB指標標示無相關數據；歷史年度亦未取得可用分母。
+中華郵政,2024,N,B,mass,託運貨物實重,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,P25,92,,SYNTHETIC_DEMO,SASB指標標示無相關數據；歷史年度亦未取得可用分母。
+中華郵政,2024,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,B,shipments,逐票訂單與趟次的關聯,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A/B,outsource,委外運輸量、距離與能源,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A,waste,廢棄物重量與處理,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A/B,packaging,包裝耗材材質及重量,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,P24,PDF 75，ESG數據揭露，比較佐證,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2024,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,P25,85,B044,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+中華郵政,2024,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+中華郵政,2024,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+中華郵政,2024,N,A/B,factor,適用直接燃燒及用電係數,AVAILABLE,GRIDhist,電力PDF 14,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+中華郵政,2024,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+中華郵政,2024,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,P24,PDF 75，ESG數據揭露，比較佐證,,DESCRIPTIVE,中華郵政國內營運；盤查／用能涵蓋點數依2023／24／25分別21／1297／1290；另有郵務運具口徑；缺完整服務與組織交集名單。
+中華郵政,2025,N,A/B,diesel,年度柴油總量,AVAILABLE,P25,85,O030,DIRECT_ANNUAL,3893874.24 L；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2025,N,A/B,gasoline,年度汽油總量,AVAILABLE,P25,85,O033,DIRECT_ANNUAL,5998538.66 L；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2025,N,A/B,electricity,年度外購電力,AVAILABLE,P25,85,O036,DIRECT_ANNUAL,101980061.05 kWh；ESG能源使用統計；逐年據點邊界不同。
+中華郵政,2025,N,A,natural_gas,天然氣耗用,AVAILABLE,P25,85,O043,DIRECT_ANNUAL,組織申報 24492.23 m³
+中華郵政,2025,N,A,stationary,其他固定燃燒能源及設備別用量,PARTIAL,P25,85,,DIRECT_PART,有逐年天然氣及LPG；用途與特定設備仍須核對。
+中華郵政,2025,N,A/B,fuel_split,道路、非道路、固定及溫層燃油拆分,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A,fuel_carbon,燃料密度、碳含量與氧化率,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A,ref_type,冷媒種類／代號及使用量,PARTIAL,P25,85,,HOLD,有HFC類別或冷媒設備敘述；未取得同年度逐型號使用公斤。
+中華郵政,2025,N,A,ref_ledger,冷媒期初、期末、購入、移入出、回收與設備充填,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A/B,fleet,車隊數量、車型、自有租賃與額定載重,PARTIAL,P25,72,,DESCRIPTIVE,郵務車種及用途；2025分類表不能填作前期車隊主檔。
+中華郵政,2025,N,A/B,facilities,物流據點、倉儲及盤查場址邊界,PARTIAL,P25,85,,DESCRIPTIVE,盤查點數1290；郵務運輸須自多業務拆分。
+中華郵政,2025,N,B,vkm,實車行駛里程 vehicle-km,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,B,loads,載貨／空駛公里及裝載率,MISSING,P25,92,,SYNTHETIC_DEMO,SASB指標標示無相關數據；歷史年度亦未取得可用分母。
+中華郵政,2025,N,B,mass,託運貨物實重,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,B,tkm,年度常溫運輸活動量 tkm,MISSING,P25,92,,SYNTHETIC_DEMO,SASB指標標示無相關數據；歷史年度亦未取得可用分母。
+中華郵政,2025,N,B,trips,逐趟路段、里程及燃料紀錄,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,B,shipments,逐票訂單與趟次的關聯,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,SYNTHETIC_DEMO,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A/B,outsource,委外運輸量、距離與能源,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A,waste,廢棄物重量與處理,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,HOLD,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A/B,packaging,包裝耗材材質及重量,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A/B,site_energy,據點與常溫分揀用電、作業量,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A,people,商務旅行與員工通勤之里程與運具,MISSING,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,ESTIMATE_IF_ANCHORED,已檢索該年度報告與可取得附表，未在本次驗收取得該粒度。
+中華郵政,2025,N,A,inventory,組織溫室氣體官方結果,AVAILABLE,P25,85,B048,BENCHMARK_ONLY,已取得報告數值；公司的披露範圍及與其他版本差異見官方結果表。
+中華郵政,2025,N,B,label,同服務之官方碳足跡及盤查年,UNVERIFIED,LABEL,有效標籤資料集中依公司名稱及貨運服務篩選,,HOLD,查詢日未取得該年同範圍貨運服務標籤；現行名錄不能證明歷史上無證。
+中華郵政,2025,N,B,pcr,對應的公路貨運服務PCR,AVAILABLE,PCR3,封面、§2.1.3、§4.2,,METHOD,第3.0版；須按公路貨運服務型態套用，不能推定各公司已使用。
+中華郵政,2025,N,A/B,factor,適用直接燃燒及用電係數,AVAILABLE,GRID,PDF 1；燃燒另見FUEL、Fguide,,METHOD,已取得同年電力；2024起有公告燃燒係數與運輸適用指引。2023燃燒歷史原版另核。
+中華郵政,2025,N,A/B,upstream,燃料上游係數,PARTIAL,WTTnext,未燃燒汽柴油資料列,,ESTIMATE_IF_ANCHORED,公開燃料上游係數有歷年資料；地區相符，資料年份及系統邊界需核配。
+中華郵政,2025,N,A/B,boundary,組織控制權與常溫服務邊界對照,PARTIAL,P25,PDF 72、85、92；雙頁排版，依PDF實體頁碼,,DESCRIPTIVE,中華郵政國內營運；盤查／用能涵蓋點數依2023／24／25分別21／1297／1290；另有郵務運具口徑；缺完整服務與組織交集名單。

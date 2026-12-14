@@ -1,0 +1,8 @@
+scope,decision,domain,limitation
+temporal M3,REPLAY,"seen REP diesel, historic holdout",pre-departure actual only
+grouped_vehicle M0,REPLAY,unseen REP vehicles in original split,type and distance baseline only
+N1 temporal,RESEARCH_ONLY,qualified non-injected REP,no heavy interval approval
+N1 grouped_vehicle,BLOCKED,"unseen, validation lacks heavy",interval undercoverage
+IF and MAD,AUDIT_ONLY,temporal test after trip,"review, no causal diagnosis"
+P05 P50 P95,REPLAY,temporal actual,no annual or normal use
+editable or external,BLOCKED,all,no live inference or extrapolation

@@ -1,0 +1,2 @@
+case_id,boundary_id,scenario,baseline_factor,alternative_factor,baseline_kg,base_electricity_kg,alternative_electricity_kg,comparison_kg
+REP-TW-25,B2,ALTERNATIVE_FACTOR,F10,F11,5150373.834565056,238987.83568140276,239500.6851141957,5150886.683997848

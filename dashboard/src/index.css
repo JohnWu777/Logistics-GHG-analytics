@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-width: 1280px;
+    background: #f5f7fa;
+    color: #172b4d;
+    font-family: "Inter", "Noto Sans TC", sans-serif;
+  }
+
+  button,
+  select {
+    cursor: pointer;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"]):focus-visible {
+    outline: 2px solid #287baf;
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: #dbeaf3;
+    color: #172b4d;
+  }
+
+  @keyframes sankeyFade {
+    from {
+      opacity: 0;
+      transform: translateY(3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+@layer components {
+ .box { @apply min-w-0 rounded-[10px] border border-[#e1e5ea] bg-white p-5; }
+ .box h2 { @apply text-[14px] font-bold leading-6 text-[#172B4D]; }
+ .box h3 { @apply text-xs font-bold text-[#52647A]; }
+ .sub { @apply text-[11px] leading-5 text-[#65758b]; }
+ .tag { @apply rounded px-2 py-1 text-[10px] font-semibold text-[#287baf] bg-[#eaf3f8]; }
+ .control { @apply rounded-md border border-[#DCE2E8] bg-white px-3 py-2 text-[11px] font-medium text-[#344563] hover:border-[#287baf]; }
+ .banner { @apply rounded-lg border border-[#efdcb6] bg-[#fff9ee] px-4 py-3 text-[12px] leading-6 text-[#875912]; }
+ .panel { @apply flex items-center justify-between gap-3 flex-wrap; }
+ .stats { @apply grid grid-cols-4 gap-4; }
+ .metric { @apply text-[23px] font-bold tracking-tight text-[#172b4d]; }
+ .griddata { @apply w-full whitespace-nowrap text-left text-[11px]; }
+ .griddata td,.griddata th { @apply border-b border-[#edf0f4] px-3 py-2.5; }
+ .griddata th { @apply sticky top-0 z-10 bg-[#f5f7fa] font-semibold text-[#52647a]; }
+ .griddata td {max-width:360px;white-space:normal;overflow-wrap:anywhere}
+ .griddata tbody tr:hover {background:#f4f9fd}
+ .bar { @apply h-3 rounded-sm;transition:width .24s ease; }
+ .report { @apply underline decoration-[#bad1e0] underline-offset-4 hover:text-[#287baf]; }
+ .sectiontitle { @apply mb-3 flex items-center justify-between gap-3; }
+}
+main {font-variant-numeric:tabular-nums;font-size:12px;line-height:1.7}
+summary {cursor:pointer}

@@ -1,0 +1,15 @@
+{
+  "criterion": "Minimum validation MAE with model ID as tie breaker",
+  "xgboost_early_stopping_criterion": "validation RMSE",
+  "selection_rows": [
+    "train",
+    "validation"
+  ],
+  "test_rows_opened": false,
+  "selected_models": {
+    "temporal": "M3",
+    "grouped_vehicle": "M0"
+  },
+  "registry_sha256": "0165317a151f85b835f8b60ae836de4cf668ee8f26d7550bc47caf4e5a849d38",
+  "split_manifest_sha256": "de220ac24923fe29f41b7d683a92b4cbae19cd2c0537f3bf6490bede72ed9c6d"
+}

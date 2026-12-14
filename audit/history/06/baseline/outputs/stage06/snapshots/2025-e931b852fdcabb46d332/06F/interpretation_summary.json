@@ -1,0 +1,107 @@
+{
+  "model": "M3",
+  "permutation_rows": 8987,
+  "top_five": [
+    {
+      "feature": "planned_km",
+      "delta_mae_l": 20.159000656453,
+      "sd_l": 0.045582847621,
+      "rank": 1,
+      "model": "M3",
+      "partition": "validation"
+    },
+    {
+      "feature": "vehicle_type",
+      "delta_mae_l": 4.593681330796,
+      "sd_l": 0.057749263088,
+      "rank": 2,
+      "model": "M3",
+      "partition": "validation"
+    },
+    {
+      "feature": "age_years",
+      "delta_mae_l": 0.895441205345,
+      "sd_l": 0.006455184412,
+      "rank": 3,
+      "model": "M3",
+      "partition": "validation"
+    },
+    {
+      "feature": "planned_order_t",
+      "delta_mae_l": 0.203091113406,
+      "sd_l": 0.007310393299,
+      "rank": 4,
+      "model": "M3",
+      "partition": "validation"
+    },
+    {
+      "feature": "planned_route",
+      "delta_mae_l": 0.200182006963,
+      "sd_l": 0.002702271443,
+      "rank": 5,
+      "model": "M3",
+      "partition": "validation"
+    }
+  ],
+  "numeric_condition_number": 2.4575164317588047,
+  "vif": [
+    {
+      "feature": "planned_km",
+      "vif": 1.3948558429607705,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "planned_order_t",
+      "vif": 1.8675333632261606,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "planned_stops",
+      "vif": 1.4019318703509172,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "age_years",
+      "vif": 1.0025959763156838,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "planned_order_capacity_ratio",
+      "vif": 1.4294469853321903,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "planned_empty_return",
+      "vif": 1.4090718523648953,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "weekday_sin",
+      "vif": 1.0049577332460637,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "weekday_cos",
+      "vif": 1.0055407424029321,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "annual_sin",
+      "vif": 1.1768860041968725,
+      "linearly_dependent": false
+    },
+    {
+      "feature": "annual_cos",
+      "vif": 1.1769341808582285,
+      "linearly_dependent": false
+    }
+  ],
+  "pdp_scope": {
+    "route": "H01>H02>H01",
+    "vehicle_type": "light",
+    "rows": 789,
+    "features": [
+      "age_years"
+    ]
+  }
+}

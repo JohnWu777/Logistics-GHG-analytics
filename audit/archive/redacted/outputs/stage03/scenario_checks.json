@@ -1,0 +1,64 @@
+{
+  "high": {
+    "acceptance": "PASS",
+    "completed_months": [
+      1
+    ],
+    "environment": {
+      "architecture": "arm64",
+      "duckdb_memory_limit": "512MB",
+      "duckdb_threads": 1,
+      "interpreter": "~/Developer/domestic-logistics-carbon-analytics/.venv312/bin/python",
+      "macos": "14.6.1",
+      "os": "Darwin",
+      "packages": {
+        "duckdb": "2.0.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "pytest": "9.2.0"
+      },
+      "python": "3.12.16"
+    },
+    "gate_a": "CONDITIONAL",
+    "gate_b": "CONDITIONAL",
+    "official_company_transaction_coverage": "MISSING",
+    "quality_fail": 0,
+    "quality_pass": 156,
+    "rep_data_quality": "PASS",
+    "snapshot_sha256": "3d601ac2e68b5698fbb1d81a9e3a5c4f3852ebc2e6213a90061ec5d3101cc282",
+    "stage02_commit": "7bc80213293a9eeeb4e76df71aac2ce3af630e63",
+    "violations": 0
+  },
+  "low": {
+    "acceptance": "PASS",
+    "completed_months": [
+      1
+    ],
+    "environment": {
+      "architecture": "arm64",
+      "duckdb_memory_limit": "512MB",
+      "duckdb_threads": 1,
+      "interpreter": "~/Developer/domestic-logistics-carbon-analytics/.venv312/bin/python",
+      "macos": "14.6.1",
+      "os": "Darwin",
+      "packages": {
+        "duckdb": "2.0.1",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "pytest": "9.2.0"
+      },
+      "python": "3.12.16"
+    },
+    "gate_a": "CONDITIONAL",
+    "gate_b": "CONDITIONAL",
+    "official_company_transaction_coverage": "MISSING",
+    "quality_fail": 0,
+    "quality_pass": 156,
+    "rep_data_quality": "PASS",
+    "snapshot_sha256": "3b110c405ea673ddcd85dd3aecb70c485202d7d1d28312a2b8685a60b21dc7c2",
+    "stage02_commit": "7bc80213293a9eeeb4e76df71aac2ce3af630e63",
+    "violations": 0
+  }
+}

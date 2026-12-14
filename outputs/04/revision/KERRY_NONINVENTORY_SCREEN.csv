@@ -1,0 +1,4 @@
+pool,quantity,unit,screen_kg,reason
+incineration,1430.04,t,17811.1482,if continuous grate N2O only; technology unknown
+landfill,28.41,t,,"no DOC, CH4 capture, oxidation or lifetime evidence"
+estimated effluent,134090,m3,,"estimated water basis, no public sewer evidence"

@@ -1,0 +1,186 @@
+{
+  "levels": {
+    "fuel_efficiency": [
+      0.0,
+      0.05,
+      0.1
+    ],
+    "load_gain": [
+      0.0,
+      0.04,
+      0.08
+    ],
+    "empty_reduction": [
+      0.0,
+      0.02,
+      0.04
+    ],
+    "ev_share": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "ev_kwh_per_km": [
+      0.4,
+      0.85,
+      1.5
+    ],
+    "grid_factor": [
+      0.35,
+      0.466,
+      0.6
+    ],
+    "station_efficiency": [
+      0.0,
+      0.075,
+      0.15
+    ],
+    "leak_reduction": [
+      0.0,
+      0.125,
+      0.25
+    ],
+    "pack": [
+      0.0,
+      0.08,
+      0.16
+    ],
+    "substitution": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "life": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "transfer": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "pickups": [
+      0.0,
+      0.25,
+      0.5
+    ],
+    "water": [
+      0.0,
+      0.05,
+      0.1
+    ],
+    "prevent": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "reuse": [
+      0.0,
+      0.1,
+      0.2
+    ]
+  },
+  "active": {
+    "S0": [],
+    "S1": [
+      "fuel_efficiency"
+    ],
+    "S2": [
+      "load_gain",
+      "empty_reduction"
+    ],
+    "S3": [
+      "ev_share",
+      "ev_kwh_per_km",
+      "grid_factor"
+    ],
+    "S4": [
+      "station_efficiency"
+    ],
+    "S5": [
+      "leak_reduction"
+    ],
+    "S6": [
+      "fuel_efficiency",
+      "load_gain",
+      "empty_reduction",
+      "ev_share",
+      "ev_kwh_per_km",
+      "grid_factor",
+      "station_efficiency",
+      "leak_reduction"
+    ],
+    "S6_core": [
+      "fuel_efficiency",
+      "load_gain",
+      "empty_reduction",
+      "station_efficiency",
+      "leak_reduction"
+    ],
+    "S7": [
+      "prevent",
+      "transfer",
+      "pack",
+      "reuse"
+    ],
+    "S7a": [
+      "pack"
+    ],
+    "S7b": [
+      "substitution"
+    ],
+    "S7c": [
+      "life"
+    ],
+    "S7d": [
+      "transfer"
+    ],
+    "S7e": [
+      "pickups"
+    ],
+    "S7f": [
+      "water"
+    ],
+    "S4a": [
+      "station_efficiency"
+    ],
+    "S4b": [
+      "station_efficiency"
+    ],
+    "S4c": [
+      "station_efficiency"
+    ],
+    "S4d": [
+      "station_efficiency"
+    ],
+    "S4e": [
+      "station_efficiency"
+    ],
+    "S7-A": [
+      "prevent"
+    ],
+    "S7-B": [
+      "transfer"
+    ],
+    "S7-C": [
+      "transfer"
+    ],
+    "S7-D": [
+      "pack"
+    ],
+    "S7-E": [
+      "reuse"
+    ],
+    "S7-F": [
+      "prevent",
+      "transfer",
+      "pack",
+      "reuse"
+    ]
+  },
+  "version": "T05-2025-v1",
+  "source": "Stage07 PARAMETERS, WasteParameters, T05 exploratory ranges",
+  "units": "fractions, load/empty absolute fractions, grid kgCO2e/kWh and meter kWh/km",
+  "default": "index 1; zero unchanged; grid and consumption default middle"
+}

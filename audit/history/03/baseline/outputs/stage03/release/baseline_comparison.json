@@ -1,0 +1,11 @@
+{
+  "baseline_evidence_reused": true,
+  "baseline_release_hashes": 71,
+  "confirmed_source": "7bc80213293a9eeeb4e76df71aac2ce3af630e63",
+  "historical_hash_ledger_changed": false,
+  "remote_source_confirmed": "7bc80213293a9eeeb4e76df71aac2ce3af630e63",
+  "stage02_formula_cases": 57,
+  "stage02_model_cases": 8,
+  "stage02_regression_release_hashes": 71,
+  "stage03_stage02_data_input_sha_check": "PASS"
+}

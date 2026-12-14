@@ -1,0 +1,2 @@
+﻿case_id,scenario_id,seed,n,mean_kg,median_kg,std_kg,p05_kg,p95_kg,min_kg,max_kg,half_run_mean_change_kg,status,interpretation
+REP-TW-25,S6,260807,1000,5088589.597980225,5115242.099459275,168640.3004351138,4785136.493102255,5315029.5909246905,4571040.5846618535,5434688.999884832,-3505.790512215346,EXPLORATORY DESIGN QUANTILES,假設空間分位數；未驗證各輸入統計分布或機率，不作信賴區間

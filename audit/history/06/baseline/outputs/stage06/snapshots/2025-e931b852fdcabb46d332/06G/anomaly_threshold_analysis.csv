@@ -1,0 +1,9 @@
+method,target_audit_fraction,threshold,validation_rows,validation_flagged,selected,threshold_partition,case_id,activity_year,data_classification,source_version
+isolation_forest,0.005,0.6524461735,8987,45,False,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+isolation_forest,0.01,0.633888565467,8987,90,False,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+isolation_forest,0.02,0.613283162498,8987,180,True,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+isolation_forest,0.05,0.580251789108,8987,450,False,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+residual_mad,0.005,32.4545242206,8987,45,False,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+residual_mad,0.01,25.5343347483,8987,90,False,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+residual_mad,0.02,19.6881353744,8987,180,True,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc
+residual_mad,0.05,11.1792894646,8987,450,False,validation,REP-TW-25,2025,SYNTHETIC,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc

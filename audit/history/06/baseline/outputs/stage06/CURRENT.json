@@ -1,0 +1,26 @@
+{
+  "release_id": "2025-e931b852fdcabb46d332",
+  "path": "outputs/stage06/snapshots/2025-e931b852fdcabb46d332",
+  "data_path": "data/processed/stage06/snapshots/2025-e931b852fdcabb46d332",
+  "year": 2025,
+  "stage06": "PASS",
+  "input_versions": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "input_sha256": {
+    "03": "a94490335dedb713fe21b791fe8440c107fc54298c9a754247198075c048a31a",
+    "04": "77067d963f5ab0ceea6a78166bcc48bbd75d8f846ad716d9ad62d2668b2af452",
+    "05": "a1350c7646c9f71ac17f507fcb1098c3762c86e986e3ed653642d3ca08d15991"
+  },
+  "git_base": "abde615dcf67f879dad01d04bcab82ed01b93709",
+  "git_at_execution": "abde615dcf67f879dad01d04bcab82ed01b93709",
+  "file_manifest_sha256": "943b27afb1338a183b32fb4a061d3db6c7b92e0f8fd4a3343bda7b7844f67941",
+  "files": 173,
+  "gate_a": "CONDITIONAL",
+  "gate_b": "CONDITIONAL",
+  "gate_c": "CONDITIONAL",
+  "gate_d_analysis": "PASS",
+  "gate_d_full": "CONDITIONAL"
+}

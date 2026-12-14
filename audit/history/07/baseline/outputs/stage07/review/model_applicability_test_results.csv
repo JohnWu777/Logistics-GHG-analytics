@@ -1,0 +1,15 @@
+﻿test,model,status,evidence
+SHA-256 checked on load,temporal,PASS,8b925ce5eda41a635a99aabaca6738f96d6ffadabc9554fe7f81cf0f4393add0
+SHA-256 checked on load,grouped_vehicle,PASS,e73feb794aba5ff6f749e687c0c81f0f2fa166b2566c203fdb32efc03fefa9f5
+SHA-256 checked on load,p05,PASS,f85a19986ef7367736499c85b24851778e2e0004618586734ed7a92bcb6d09eb
+SHA-256 checked on load,p50,PASS,80f923a88a28ca6d1361542eabe6d8960a1e60443cc94646a03dfafd23ae1e3a
+SHA-256 checked on load,p95,PASS,d32c007893d44f76f3c96e3c07248865ac21db040149b2cfaebc3d4b3164622c
+SHA-256 checked on load,audit,PASS,36475eb24cadf8a35c33e67fe0581ee7b66ac455f87d2d3bf82f7f404295817e
+Reject planned_km,temporal,PASS,planned_km 超出同路線／據點／車型訓練範圍
+Reject planned_route,temporal,PASS,未見路線、據點及車型組合，拒算；不自動切換後備模型
+Reject planned_order_t,temporal,PASS,planned_order_t 超出同路線／據點／車型訓練範圍
+Reject planned_stops,temporal,PASS,planned_stops 超出同路線／據點／車型訓練範圍
+Reject age_years,temporal,PASS,age_years 超出同路線／據點／車型訓練範圍
+Reject planned_order_capacity_ratio,temporal,PASS,planned_order_capacity_ratio 超出同路線／據點／車型訓練範圍
+Reject observed_litres,temporal,PASS,Pre-departure input must match the approved feature contract exactly
+Temporal test reload numerical agreement,temporal,PASS,20251107-H01-001-1 | 7.694387527230 L

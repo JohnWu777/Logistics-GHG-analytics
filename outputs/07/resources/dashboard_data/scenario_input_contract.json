@@ -1,0 +1,13 @@
+{
+  "case_id": "REP-TW-25",
+  "year": 2025,
+  "version": "T05-2025-v1",
+  "api": "local CLI only",
+  "keys": [
+    "scenario",
+    "parameters"
+  ],
+  "range": "inclusive scenario_parameters.json; outside or inactive key rejected",
+  "reset": "S0",
+  "mode": "fixed unless Python invoked"
+}

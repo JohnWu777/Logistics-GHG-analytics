@@ -1,0 +1,198 @@
+{
+  "version": "T03-2025-v1",
+  "mode": "baseline_only",
+  "factors": "emission_factor_registry.csv",
+  "parameters": [
+    {
+      "setting": "seed",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "261213",
+      "unit": "integer",
+      "scope": "MD5 lower64 modulo 1000000 divided by 1000000",
+      "limitation": "stable keyed phase"
+    },
+    {
+      "setting": "power",
+      "seed": "261213",
+      "source_id": "GRID",
+      "value": "low voltage power",
+      "unit": "tariff",
+      "scope": "six controlled public utility meters",
+      "limitation": "synthetic supply contract"
+    },
+    {
+      "setting": "base",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "35/40/15/10",
+      "unit": "percent",
+      "scope": "lighting/hvac/operational storage/other",
+      "limitation": "no independent warehouse"
+    },
+    {
+      "setting": "handling",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "45/55",
+      "unit": "percent",
+      "scope": "loading/sorting",
+      "limitation": "not measured"
+    },
+    {
+      "setting": "pack",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "42-48",
+      "unit": "percent",
+      "scope": "remaining mass B flute board per station-day",
+      "limitation": "kraft balances combined 65 percent"
+    },
+    {
+      "setting": "other_pack",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "14/6/7/5/3",
+      "unit": "percent",
+      "scope": "PE/PP/wood/cushion/tape",
+      "limitation": "single issue to service"
+    },
+    {
+      "setting": "pallet",
+      "seed": "261213",
+      "source_id": "EPAL03",
+      "value": "25",
+      "unit": "kg",
+      "scope": "one board unit",
+      "limitation": "asset"
+    },
+    {
+      "setting": "turns",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "100/300",
+      "unit": "turns",
+      "scope": "pooled repair/retire at throughput thresholds",
+      "limitation": "station-local no transfers"
+    },
+    {
+      "setting": "legacy_light",
+      "seed": "261212",
+      "source_id": "T02",
+      "value": "13",
+      "unit": "L",
+      "scope": "original 16000 km events retained",
+      "limitation": "original phase"
+    },
+    {
+      "setting": "medium",
+      "seed": "261213",
+      "source_id": "B67",
+      "value": "15.15",
+      "unit": "L",
+      "scope": "15000 mi mileage proxy",
+      "limitation": "oil pan plus filter no calendar"
+    },
+    {
+      "setting": "heavy",
+      "seed": "261213",
+      "source_id": "ISX",
+      "value": "43.5",
+      "unit": "L",
+      "scope": "30000 mi mileage proxy",
+      "limitation": "normal duty assumption"
+    },
+    {
+      "setting": "oil_density",
+      "seed": "261213",
+      "source_id": "RIMULA",
+      "value": "0.881",
+      "unit": "kg/L",
+      "scope": "engine oil only",
+      "limitation": "physical proxy"
+    },
+    {
+      "setting": "wheels",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "4/6/10",
+      "unit": "items",
+      "scope": "light medium heavy",
+      "limitation": "full set replacement"
+    },
+    {
+      "setting": "tyre_life",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "65000/85000/100000",
+      "unit": "km",
+      "scope": "light medium heavy",
+      "limitation": "design wear limits"
+    },
+    {
+      "setting": "tyre_mass",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "15/35/50",
+      "unit": "kg/item",
+      "scope": "worn light medium heavy",
+      "limitation": "proxy only"
+    },
+    {
+      "setting": "hydraulic",
+      "seed": "261213",
+      "source_id": "FORK",
+      "value": "4/2000/40",
+      "unit": "L_per_h/h/L",
+      "scope": "diesel proxy hours and maintenance",
+      "limitation": "not actual meter"
+    },
+    {
+      "setting": "disposal",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "90/0.86/0.6",
+      "unit": "percent/kg_per_L/kg",
+      "scope": "used oil recovery/hydraulic density/filter dry mass",
+      "limitation": "no recycling credit"
+    },
+    {
+      "setting": "waste",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "30/12/8/5/42/3",
+      "unit": "percent",
+      "scope": "paper recycle/plastic recycle/plastic burn/wood reuse/general burn/inert landfill",
+      "limitation": "replace T02 unsorted treatment only"
+    },
+    {
+      "setting": "haul",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "10-40",
+      "unit": "km",
+      "scope": "one-way independent six-ton pickups with empty return",
+      "limitation": "synthetic route per facility material and treatment"
+    },
+    {
+      "setting": "water",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "30/80",
+      "unit": "L",
+      "scope": "per active vehicle plus 8 staff daily and per site daily cleaning",
+      "limitation": "simulated headcount and washing"
+    },
+    {
+      "setting": "discharge",
+      "seed": "261213",
+      "source_id": "DESIGN03",
+      "value": "90/80/85",
+      "unit": "percent",
+      "scope": "domestic/wash/floor",
+      "limitation": "no measured pollution data"
+    }
+  ],
+  "uncertainty": null,
+  "limitation": "Design ranges only; no response model or savings."
+}

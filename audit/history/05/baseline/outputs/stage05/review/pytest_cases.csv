@@ -1,0 +1,75 @@
+suite,case,status
+tests.test_stage04,test_dimensional[1-MWh-kWh-1000],PASS
+tests.test_stage04,test_dimensional[2-t-kg-2000],PASS
+tests.test_stage04,test_dimensional[750-kg-t-0.75],PASS
+tests.test_stage04,test_dimensional[100-m-km-0.1],PASS
+tests.test_stage04,test_dimensional[123-kWh-kWh-123],PASS
+tests.test_stage04,test_dimensional[417-L-L-417],PASS
+tests.test_stage04,test_area_requires_physical_bridge[kg],PASS
+tests.test_stage04,test_area_requires_physical_bridge[t],PASS
+tests.test_stage04,test_area_requires_physical_bridge[L],PASS
+tests.test_stage04,test_fuel_heat,PASS
+tests.test_stage04,test_per_tj_and_gwp[road-gases0],PASS
+tests.test_stage04,test_per_tj_and_gwp[stationary-gases1],PASS
+tests.test_stage04,test_per_tj_and_gwp[offroad-gases2],PASS
+tests.test_stage04,test_carbon_method_replaces_only_co2,PASS
+tests.test_stage04,test_integrated_units[electricity-kWh-0.466],PASS
+tests.test_stage04,test_integrated_units[purchased_electricity_wtt-kWh-0.1108],PASS
+tests.test_stage04,test_integrated_units[diesel_wtt-L-0.677],PASS
+tests.test_stage04,test_gwp_double_conversion,PASS
+tests.test_stage04,test_incompatible_factor,PASS
+tests.test_stage04,test_wrong_edition,PASS
+tests.test_stage04,test_boundary_refusals[KERRY-TW-25-2025-road-L-BASELINE],PASS
+tests.test_stage04,test_boundary_refusals[REP-TW-25-2024-road-L-BASELINE],PASS
+tests.test_stage04,test_boundary_refusals[KERRY-TW-25-2025-diesel-L-MASS_BALANCE],PASS
+tests.test_stage04,test_boundary_refusals[REP-TW-25-2025-electricity-kWh-MASS_BALANCE],PASS
+tests.test_stage04,test_boundary_refusals[REP-TW-25-2025-contracted_road-tkm-BASELINE],PASS
+tests.test_stage04,test_boundary_refusals[REP-TW-25-2025-packaging-t-BASELINE],PASS
+tests.test_stage04,test_boundary_refusals[REP-TW-25-2025-road-L-AS_REPORTED],PASS
+tests.test_stage04,test_missing_input,PASS
+tests.test_stage04,test_zero_disclosed_only,PASS
+tests.test_stage04,test_related_pools_and_kg_t,PASS
+tests.test_stage04,test_close_ignores_leakage_truth,PASS
+tests.test_stage04,test_retired_equipment_and_transfer,PASS
+tests.test_stage04,test_bad_balance_and_continuity,PASS
+tests.test_stage04,test_keyed_reconciliation[trip/segment L],PASS
+tests.test_stage04,test_keyed_reconciliation[meter split],PASS
+tests.test_stage04,test_keyed_reconciliation[diesel_wtt],PASS
+tests.test_stage04,test_keyed_reconciliation[contracted_road],PASS
+tests.test_stage04,test_official_comparison_gate,PASS
+tests.test_stage04,test_historical_manifest_anchor,PASS
+tests.test_stage04,test_ar6_fossil_and_hfc,PASS
+tests.test_stage05,test_production_hand_calculation[select sum(actual_tkm) from segment-70],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(road_kg) from segment where empty-7],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(actual_tkm) from segment where empty-0],PASS
+tests.test_stage05,test_production_hand_calculation[select count(*) from link-3],PASS
+tests.test_stage05,test_production_hand_calculation[select actual_tkm from ticket where shipment_id='a'-60],PASS
+tests.test_stage05,test_production_hand_calculation[select actual_tkm from ticket where shipment_id='b'-10],PASS
+tests.test_stage05,test_production_hand_calculation[select road_kg from ticket where shipment_id='a'-18],PASS
+tests.test_stage05,test_production_hand_calculation[select road_kg from ticket where shipment_id='b'-4],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(alt_cycle_mass_road_kg) from ticket-33],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(alt_volume_road_kg) from ticket-33],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(hub_kg) from ticket-80],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(hub_wtt_kg) from ticket-8],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(unallocated_kg) from bridge where boundary_id='B2'-22],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(b2_kg) from ticket-121],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(b1_kg) from ticket-102],PASS
+tests.test_stage05,test_production_hand_calculation[select sum(kg_a-excluded_kg-unallocated_kg-allocated_kg) from bridge-0],PASS
+tests.test_stage05,test_segment[4-weights0-4-12],PASS
+tests.test_stage05,test_segment[0-weights1-4-0],PASS
+tests.test_stage05,test_segment[3-weights2-4-0],PASS
+tests.test_stage05,test_segment[-1-weights3-2-None],PASS
+tests.test_stage05,test_segment[1-weights4-3-None],PASS
+tests.test_stage05,test_segment[1-weights5-3-None],PASS
+tests.test_stage05,test_waste[2-3-True-6],PASS
+tests.test_stage05,test_waste[None-1-True-None],PASS
+tests.test_stage05,test_waste[2-None-True-None],PASS
+tests.test_stage05,test_waste[2-3-False-None],PASS
+tests.test_stage05,test_waste_overlap[extra0],PASS
+tests.test_stage05,test_waste_overlap[extra1],PASS
+tests.test_stage05,test_benchmark,PASS
+tests.test_stage05,test_denominator,PASS
+tests.test_stage05,test_lifecycle,PASS
+tests.test_stage05,test_inheritance,PASS
+tests.test_stage05,test_stage06_contract,PASS
+tests.test_stage05,test_resume_and_invalidation,PASS

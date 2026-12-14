@@ -1,0 +1,21 @@
+case_id,pool_name,n,volume,unit,keys_included,key_coverage,limitation
+KERRY-TW-25,diesel,1,14161910.0,L,1,1.0,per known pool; not organizational completeness
+KERRY-TW-25,electricity,1,45558823.0,kWh,0,0.0,per known pool; not organizational completeness
+KERRY-TW-25,gasoline,1,42905.0,L,1,1.0,per known pool; not organizational completeness
+KERRY-TW-25,natural_gas,1,0.0,m3,1,1.0,per known pool; not organizational completeness
+KERRY-TW-25,waste_incinerated,1,1430.04,t,0,0.0,per known pool; not organizational completeness
+KERRY-TW-25,waste_landfilled,1,28.41,t,0,0.0,per known pool; not organizational completeness
+KERRY-TW-25,wastewater_discharge_proxy,1,134090.0,m3,0,0.0,per known pool; not organizational completeness
+REP-TW-25,box,2190,771.5606213699864,kg,0,0.0,per known pool; not organizational completeness
+REP-TW-25,contract_combustion,16132,172737.1901310021,L,16132,1.0,per known pool; not organizational completeness
+REP-TW-25,electricity,2190,615348.3531220006,kWh,0,0.0,per known pool; not organizational completeness
+REP-TW-25,film,2190,7310.320000000015,kg,0,0.0,per known pool; not organizational completeness
+REP-TW-25,offroad,2190,172623.42420000018,L,2190,1.0,per known pool; not organizational completeness
+REP-TW-25,oil,150,1950.0,L,0,0.0,per known pool; not organizational completeness
+REP-TW-25,other_unspecified,2190,599460.9609786305,kg,0,0.0,per known pool; not organizational completeness
+REP-TW-25,pallet,2190,99325.0,cycle,0,0.0,per known pool; not organizational completeness
+REP-TW-25,refrigerant,72,2.0664029999999887,kg,72,1.0,per known pool; not organizational completeness
+REP-TW-25,road,56874,1264853.634429995,L,56874,1.0,per known pool; not organizational completeness
+REP-TW-25,stationary,2170,870.7934279999992,L,2170,1.0,per known pool; not organizational completeness
+REP-TW-25,unsorted_waste,2190,208842.85179999954,kg,0,0.0,per known pool; not organizational completeness
+REP-TW-25,wash_water_in,1361,136.09999999999656,m3,0,0.0,per known pool; not organizational completeness

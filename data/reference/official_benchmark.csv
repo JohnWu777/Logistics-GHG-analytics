@@ -1,0 +1,49 @@
+﻿benchmark_id,company,inventory_period_or_event,metric,reported_value,unit,source_id,locator,boundary,data_class,comparability_to_selected_study,restriction
+B001,嘉里大榮物流,2023,Scope 1,46936.27,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,NOT COMPARABLE,跨年選案參考
+B002,嘉里大榮物流,2023,Scope 2,23490.27,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,NOT COMPARABLE,跨年選案參考
+B003,嘉里大榮物流,2023,Scope 3 已揭露項目,14912.6,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,NOT COMPARABLE,跨年選案參考
+B004,嘉里大榮物流,2023,總計,85339.14,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,NOT COMPARABLE,跨年選案參考
+B005,嘉里大榮物流,2024,Scope 1,54970.06,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,NOT COMPARABLE,跨年選案參考
+B006,嘉里大榮物流,2024,Scope 2,23511.96,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,NOT COMPARABLE,跨年選案參考
+B007,嘉里大榮物流,2024,Scope 3 已揭露項目,15415.15,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,NOT COMPARABLE,跨年選案參考
+B008,嘉里大榮物流,2024,總計,93897.17,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,NOT COMPARABLE,跨年選案參考
+B009,嘉里大榮物流,2025,Scope 1,51619.78,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,CONDITIONAL,僅同年同範圍可重現；2025須調節其他版本與邊界
+B010,嘉里大榮物流,2025,Scope 2,21594.88,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,CONDITIONAL,僅同年同範圍可重現；2025須調節其他版本與邊界
+B011,嘉里大榮物流,2025,Scope 3 已揭露項目,15392.11,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,CONDITIONAL,僅同年同範圍可重現；2025須調節其他版本與邊界
+B012,嘉里大榮物流,2025,總計,88606.77,tCO2e,K25,41,報告揭露；營運控制,BENCHMARK,CONDITIONAL,僅同年同範圍可重現；2025須調節其他版本與邊界
+B013,嘉里大榮物流,2025,Scope 1,51598.3400,tCO2e,TWSE,114／2608／1151207,母公司,BENCHMARK,CONDITIONAL,三欄取得驗證均否；獨立保留申報值
+B014,嘉里大榮物流,2025,Scope 2,21594.8800,tCO2e,TWSE,114／2608／1151207,母公司,BENCHMARK,CONDITIONAL,三欄取得驗證均否；獨立保留申報值
+B015,嘉里大榮物流,2025,Scope 3,15392.3600,tCO2e,TWSE,114／2608／1151207,母公司,BENCHMARK,CONDITIONAL,三欄取得驗證均否；獨立保留申報值
+B016,嘉里大榮物流,2025,Scope 1,51619.78,tCO2e,KA25,PDF 29／印刷55–56,表稱全組織,BENCHMARK,CONDITIONAL,同公司年報交叉核對；待2025簽署附件
+B017,嘉里大榮物流,2025,Scope 2,21594.88,tCO2e,KA25,PDF 29／印刷55–56,表稱全組織,BENCHMARK,CONDITIONAL,同公司年報交叉核對；待2025簽署附件
+B018,嘉里大榮物流,2025,Scope 3,15392.11,tCO2e,KA25,PDF 29／印刷55–56,表稱全組織,BENCHMARK,CONDITIONAL,同公司年報交叉核對；待2025簽署附件
+B019,嘉里大榮物流,2025,總計,88606.77,tCO2e,KA25,PDF 29／印刷55–56,表稱全組織,BENCHMARK,CONDITIONAL,同公司年報交叉核對；待2025簽署附件
+B020,嘉里大榮物流,2025,HFCs,12839.11,tCO2e,K25,41,Scope 1溫室氣體種類,BENCHMARK,NOT COMPARABLE,結果量，無法重建按氣體公斤之物料流
+B021,嘉里大榮物流,2024,類別1,54970.0636,tCO2e,SGS24,PDF 1–2,意見書列定之場址與類別,BENCHMARK,NOT COMPARABLE,經修改之查驗意見，對2025僅為歷史佐證
+B022,嘉里大榮物流,2024,類別2,23511.9601,tCO2e,SGS24,PDF 1–2,意見書列定之場址與類別,BENCHMARK,NOT COMPARABLE,經修改之查驗意見，對2025僅為歷史佐證
+B023,嘉里大榮物流,2024,類別4,15415.1458,tCO2e,SGS24,PDF 1–2,意見書列定之場址與類別,BENCHMARK,NOT COMPARABLE,經修改之查驗意見，對2025僅為歷史佐證
+B024,嘉里大榮物流,2024,總計,93897.169,tCO2e,SGS24,PDF 1–2,意見書列定之場址與類別,BENCHMARK,NOT COMPARABLE,經修改之查驗意見，對2025僅為歷史佐證
+B025,嘉里大榮物流,2024,固定燃燒,51.9174,tCO2e,SGS24,PDF 1–2,意見書列定之場址與類別,BENCHMARK,NOT COMPARABLE,經修改之查驗意見，對2025僅為歷史佐證
+B026,嘉里大榮物流,2024,移動燃燒,39835.6388,tCO2e,SGS24,PDF 1–2,意見書列定之場址與類別,BENCHMARK,NOT COMPARABLE,經修改之查驗意見，對2025僅為歷史佐證
+B027,嘉里大榮物流,2024,直接逸散,15082.5074,tCO2e,SGS24,PDF 1–2,意見書列定之場址與類別,BENCHMARK,NOT COMPARABLE,經修改之查驗意見，對2025僅為歷史佐證
+B028,嘉里大榮物流,盤查期未知；2026-04-15生效,常溫貨運服務,765.00,mgCO2e/(kg·km),LABdetail,2614940001；與LABEL資料列互證,核准產品與3處轉運中心,BENCHMARK,NOT COMPARABLE,原料取得21.26%、服務73.92%、廢棄處理4.82%；盤查期間、各段權重與分配未明。純單位換算=0.765 kgCO2e/tkm
+B029,嘉里大榮物流,盤查期未知；2025-12-17查證,常溫貨運服務,764.60,mgCO2e/(kg·km),K25,12、66,公司轉述SGS之服務邊界,BENCHMARK,NOT COMPARABLE,另列公司公布精度；換算0.76460 kgCO2e/tkm；無盤查區間
+B030,嘉里大榮物流,盤查期未知；2025-12-17查證,常溫倉儲服務,0.5,kgCO2e/(板·日),K25,12、40、66,倉儲服務單位,BENCHMARK,NOT COMPARABLE,服務及功能單位皆不同，禁止直接折入貨運標籤
+B031,台灣宅配通,2023,類別總計,21321.1659,tCO2e,E2023,84,企業組織盤查,BENCHMARK,NOT COMPARABLE,不同企業
+B032,台灣宅配通,2024,類別總計,21712.9640,tCO2e,E2024,77,企業組織盤查,BENCHMARK,NOT COMPARABLE,不同企業
+B033,台灣宅配通,2025,類別總計,19403.8968,tCO2e,E2025,58,企業組織盤查,BENCHMARK,NOT COMPARABLE,不同企業
+B034,台灣宅配通,2025,類別1,11299.7528,tCO2e,E2025,58,共83處,BENCHMARK,NOT COMPARABLE,不同企業
+B035,台灣宅配通,2025,類別2,4603.3187,tCO2e,E2025,58,共83處,BENCHMARK,NOT COMPARABLE,不同企業
+B036,台灣宅配通,2025,類別4,3500.8253,tCO2e,E2025,58,共83處,BENCHMARK,NOT COMPARABLE,不同企業
+B037,新竹物流,2023,直接排放,39261,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B038,新竹物流,2023,外購電力,12688,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B039,新竹物流,2023,兩項合計,51949,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B040,中華郵政,2023,ISO類別總計,40845.5731,tCO2e,P25,85,中華郵政國內營運；盤查／用能涵蓋點數依2023／24／25分別21／1297／1290；另有郵務運具口徑,BENCHMARK,NOT COMPARABLE,年度擴界且業務涵蓋金融
+B041,新竹物流,2024,直接排放,43020,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B042,新竹物流,2024,外購電力,12589,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B043,新竹物流,2024,兩項合計,55609,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B044,中華郵政,2024,ISO類別總計,95234.9991,tCO2e,P25,85,中華郵政國內營運；盤查／用能涵蓋點數依2023／24／25分別21／1297／1290；另有郵務運具口徑,BENCHMARK,NOT COMPARABLE,年度擴界且業務涵蓋金融
+B045,新竹物流,2025,直接排放,46365,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B046,新竹物流,2025,外購電力,14132,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B047,新竹物流,2025,兩項合計,60497,tCO2e,H2025,21,台灣個體,BENCHMARK,NOT COMPARABLE,不同公司與類別組合
+B048,中華郵政,2025,ISO類別總計,98306.7205,tCO2e,P25,85,中華郵政國內營運；盤查／用能涵蓋點數依2023／24／25分別21／1297／1290；另有郵務運具口徑,BENCHMARK,NOT COMPARABLE,年度擴界且業務涵蓋金融

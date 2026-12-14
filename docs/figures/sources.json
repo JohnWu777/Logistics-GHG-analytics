@@ -1,0 +1,39 @@
+{
+  "01-coverage": [
+    "data/reference/data_availability_matrix.csv"
+  ],
+  "02-gwp": [
+    "dashboard/public/data/gwpFactors.json"
+  ],
+  "03-trips": [
+    "dashboard/public/data/inherit.json"
+  ],
+  "04-hotspots": [
+    "dashboard/public/data/hot.json"
+  ],
+  "05-chain": [
+    "dashboard/public/data/cat.json"
+  ],
+  "06-clusters": [
+    "dashboard/public/data/points.json",
+    "dashboard/public/data/pca.json",
+    "dashboard/public/data/clusters.json"
+  ],
+  "06-replay": [
+    "dashboard/public/data/model.json",
+    "dashboard/public/data/intervals.json"
+  ],
+  "06-audit": [
+    "dashboard/public/data/iforest.json"
+  ],
+  "07-scenarios": [
+    "dashboard/public/data/sim.json"
+  ],
+  "07-tornado": [
+    "dashboard/public/data/oat.json"
+  ],
+  "07-risk": [
+    "dashboard/public/data/mc.json",
+    "dashboard/public/data/jointSummary.json"
+  ]
+}

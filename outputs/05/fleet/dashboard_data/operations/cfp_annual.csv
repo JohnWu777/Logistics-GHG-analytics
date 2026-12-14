@@ -1,0 +1,2 @@
+case_id,accounting_framework,period,service,formula_id,known_kg,n22_tkm,partial_kg_per_tkm,status,limitation
+REP-TW-25,ISO14067,2025,LTL,N22/N23,6169010.461603774,20829835.502796702,0.2961622265704161,PARTIAL,PCR 22-009 v3.0 research only

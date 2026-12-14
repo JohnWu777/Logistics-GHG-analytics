@@ -1,0 +1,8 @@
+Mac arm64 Python 3.12.16
+Input 364 hashes before and after PASS
+January smoke and FK checks PASS
+12 monthly batches, two independent calculations PASS
+Replay 39 files byte-identical (inventory, registers, summaries, charts) PASS
+Unique keys, raw units, FK, site balances, trip fuel, meter and WTT tie-outs PASS
+Annual result rows across cases/scenarios: 435290
+Detailed pytest evidence: outputs/stage04/validation/

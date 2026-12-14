@@ -1,0 +1,37 @@
+stage,artifact,disposition,legacy_evidence,upstream,affected_output,release_condition
+01,來源台帳、官方觀測及 BENCHMARK,REUSE,Stage01-Gate-A／6b795eb,原始來源及現有雜湊,來源索引、歷史比較,公司、年度、母體及來源鍵保持可追溯
+01,營運控制、企業實績與查驗範圍,SUPPLEMENT,Gate A CONDITIONAL,G01/G02/G14,Track A 母體與比較,查驗聲明、營運控制場址及組織界線對帳
+02,量綱、逐氣體與拒算測試,REUSE,Stage02-Gate-B／7bc8021,Stage 01,兩軌計算基本元件,保留公式測例、GWP 去重、未知拒算
+02,ISO／GLEC／PCR 口徑與係數契約,UPDATE,methodology_reference_matrix.csv／Gate B CONDITIONAL,G05–G13/G16,B2/B3 對照、分母及分配決策,鎖定標準版本、能源階段、距離、係數和 GWP
+02,整車／零擔 PCR 適用及聲明,BLOCKED,Stage05-Methodology,G11/G12/G13,企業對外產品碳足跡,授權條文、適用 PCR 版本及原始票趟資料
+03,全年 REP、企業年度活動、資料工程程式,REUSE,Stage03 CURRENT／364 檔,Stage 01/02 固定基線,既有 12 月分區與公開原量,封存版本及主鍵、量綱守恆不變；依 TASK02_DATA_REQUIREMENTS.csv 以 case_id、原始鍵、受影響月份增量連結
+03,承運人、趟段、貨類、站月與廢物流擴充,UPDATE,Stage03-Data-Quality-Report,G02–G11/G13,新增分區及欄位，保留 source_version,缺值狀態可追溯，實績、估計及模擬分流；依 TASK02_DATA_REQUIREMENTS.csv 以 case_id、原始鍵、受影響月份增量連結
+03,企業細粒度活動,SUPPLEMENT,企業目前以公開年量為主,G02–G11,企業服務分配、模型適用性,取得佐證後增量建置受影響月份；依 TASK02_DATA_REQUIREMENTS.csv 以 case_id、原始鍵、受影響月份增量連結
+04,既有清冊引擎、質量平衡、既有輸出,REUSE,Stage04 CURRENT／Track A CONDITIONAL,Stage 03,歷史清冊與橋接基線,基線熱值、密度、GWP、自然氣量拒算不變；依 ISO14064_1 控制權、能源用途、因子與 GWP 差異挑選池；跨期規則才擴全年
+04,控制權、間接排放顯著性及受影響排放池,RECALCULATE,Stage04-Validation-Report,G01–G10/G13/G14,Scope 1/2/3 分類對應 ISO 14064-1 的直接／間接類別及新清冊,場址、期間、非自營歸屬與顯著性準則經確認；依 ISO14064_1 控制權、能源用途、因子與 GWP 差異挑選池；跨期規則才擴全年
+05,TCE/TOC/HOC、守恆與歷史對帳,REUSE,Stage05 CURRENT／Gate C CONDITIONAL,Stage 03/04,歷史 B1/B2/B3,可追溯已分配、未分配、排除、未知；ISO14083 按 TOC/HOC、趟段、運單；ISO14067 依服務類型、PCR 年度分母及生命週期另算
+05,ISO 14083 自營＋委外運輸鏈與場站,RECALCULATE,B2 僅已核算自營限縮部分,G03/G04/G05/G06/G11/G13,運輸鏈 TCE、TOC、HOC 總量與強度,WTW、電力、站所、空返、委外及分母守恆；ISO14083 按 TOC/HOC、趟段、運單；ISO14067 依服務類型、PCR 年度分母及生命週期另算
+05,ISO 14067／PCR 生命週期擴充,RECALCULATE,既有 B3 已核算值等於 B2,G07–G13/G16,服務 CFP、分配及不確定性,證成生命週期過程、納入／排除和功能單位；ISO14083 按 TOC/HOC、趟段、運單；ISO14067 依服務類型、PCR 年度分母及生命週期另算
+05,KERRY-TW-25 強度與完整 CFP,BLOCKED,Stage05-Track-A-B-Reconciliation,G02–G13,企業票趟段 tkm 與同界排放,證據不足保持拒算及空值；ISO14083 按 TOC/HOC、趟段、運單；ISO14067 依服務類型、PCR 年度分母及生命週期另算
+06,模型檔、血緣與唯讀推論,REUSE,Stage06 CURRENT／14 Joblib,Stage 03–05 歷史版本,REP 自營柴油歷史分析,維持 10 個發車前欄位、既有資料域及物理單位；EDA／KPI 更新碳欄；PCA/K-means 檢查輸入矩陣；柴油 L、切分與用途固定可保留模型；異常與區間需檢查殘差及校準母體
+06,排放相關 KPI、聚類解讀與情境參數,RECALCULATE,Stage06 06C/06D/06H,更新後的 Stage 04/05,B2/B3 KPI、碳強度分層及管理圖,新舊邊界分開，檢查聚類特徵實際用到何欄位；EDA／KPI 更新碳欄；PCA/K-means 檢查輸入矩陣；柴油 L、切分與用途固定可保留模型；異常與區間需檢查殘差及校準母體
+06,監督模型、分位數／異常／聚類,RETRAIN,Stage06 分析 PASS，車組留出選 M0,G15；視各模型訓練資料契約,條件式重訓及新版本適用聲明,發車前特徵、柴油 L 標籤／樣本／切分或目標用途有變才重訓相應模型；獨立留出驗收；EDA／KPI 更新碳欄；PCA/K-means 檢查輸入矩陣；柴油 L、切分與用途固定可保留模型；異常與區間需檢查殘差及校準母體
+06,企業油耗模型與真實異常,BLOCKED,KERRY-TW-25 發車前模型拒算,G02/G15,企業推論或真實告警,具同口徑實績標籤及足夠車組、路線、時間覆蓋；EDA／KPI 更新碳欄；PCA/K-means 檢查輸入矩陣；柴油 L、切分與用途固定可保留模型；異常與區間需檢查殘差及校準母體
+07,八頁 Dashboard、追溯和 2D 框架,REUSE,Stage07 CURRENT＋review,Stage 03–06 歷史基線,可檢視的歷史模組,舊版見報告，版本、案例及資料分類明顯標示
+07,S0–S7、成本、不確定性及資料契約,UPDATE,Stage07-Gate-D CONDITIONAL,G10/G13/G15/G17＋Stage 04–06,基準、情境、MACC／Dashboard／Digital Twin,同界 S0、分母、上下游與圖表下載一致
+07,新版減量估計與年度情境,RECALCULATE,Stage07-Sensitivity-Uncertainty-Report,Stage 04–06 完成受影響項目,受影響情境、敏感度及結果輸出,變更旗標選擇 S1–S7；缺因子之 S7 碳值空白
+07,工程落地、企業細粒度及完整成本,BLOCKED,Gate D；Gate E 未執行,G02/G10/G17,實施可行性、淨效益、MACC,完成路線、充電、CAPEX／OPEX 與因子補件
+03,Task02 活動側表,SUPPLEMENT,2025-v1/S03,S03與T01,車趟票段不變,僅承攬及場站物料增量
+04,Task02 清冊,RECALCULATE,2025-v1/S04,G03及G06,組織部分小計,委外增算與購電等範圍橋接
+05,Task03 服務輸入,UPDATE,2025-v1/TASK03_READINESS_MATRIX,G11及G12,分母與受益方,另行授權
+06,Task02 模型影響,REUSE,2025-v1/MODEL_IMPACT,G15,自營柴油及原有特徵,不含承攬且碳側寫待更新
+03,Task03 七張側表,SUPPLEMENT,T03-2025-v1,T02,活動量與服務鍵,按站月及保養里程局部更新
+04,Task03 組織局部核算,RECALCULATE,T03-2025-v1,F10及T33-T36,條件式排放小計,電力與新增採購處理池
+05,Task03 運輸鏈與服務,RECALCULATE,T03-2025-v1,N18-N23,實際模擬里程與零擔分母,空返與全年類別分配
+06,Task04 繼承,REUSE,T03-2025-v1,原特徵標籤及用途,碳側寫另更新,禁止串入承攬母體
+06,Task04 營運與群組,UPDATE,T04-2025-v1,T03 + Stage06,三體系熱點及分群碳排,工程分母與年度 PCR 隔離
+06,封存模型,REUSE,2025-e931b852fdcabb46d332,原母體與用途,14 個重播,僅合成歷史
+06,正常油耗研究,SUPPLEMENT,normal-v1,合格自營柴油,兩切分獨立估計,未見車區間拒用
+07,T05 活動情境,UPDATE,T05-2025-v1,T03/04 + 舊班次配對,S0–S7／MC,僅同界已知池
+07,Make 資料層,UPDATE,T05-2025-v1,React 副本,本機預驗,雲端與完整 UI 待核
+08,核心研究,SUPPLEMENT,T05-2025-v1,三體系與情境,研究報告,最終 Gate 待驗

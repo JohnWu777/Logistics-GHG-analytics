@@ -1,0 +1,15 @@
+﻿case_id,source,scope,iso_category,scope3_category,stage
+KERRY-TW-25,diesel,1,1,,combustion
+KERRY-TW-25,gasoline,1,1,,combustion
+KERRY-TW-25,natural_gas,1,1,,combustion
+KERRY-TW-25,electricity,2,2,,generation
+KERRY-TW-25,diesel_wtt,3,4,3,fuel_upstream
+KERRY-TW-25,gasoline_wtt,3,4,3,fuel_upstream
+KERRY-TW-25,purchased_electricity_wtt,3,4,3,electricity_upstream_including_losses
+REP-TW-25,road,1,1,,combustion
+REP-TW-25,stationary,1,1,,combustion
+REP-TW-25,offroad,1,1,,combustion
+REP-TW-25,refrigerant,1,1,,fugitive
+REP-TW-25,electricity,2,2,,generation
+REP-TW-25,diesel_wtt,3,4,3,fuel_upstream
+REP-TW-25,purchased_electricity_wtt,3,4,3,electricity_upstream_including_losses

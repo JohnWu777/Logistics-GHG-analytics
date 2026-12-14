@@ -1,0 +1,9 @@
+{
+  "version": "T05.1-2025-v1",
+  "base": "50e53968a68807ccf0390441f8494f65fdcdd258",
+  "hashes": {
+    "evidence.json": "53592ca7e17627461d14d584bbcac0699f9148a472fcd39d99223623694cf208",
+    "snapshot.json": "fffd4dd166a4b60426c3394ca28cd1ff7db68969de651b15ffe508e10d5a3830",
+    "sensitivity.json": "9bc9d3e8abed58fd5d94ef9d50df97e9629ab6ba80a891f2af4333cf7eb78352"
+  }
+}

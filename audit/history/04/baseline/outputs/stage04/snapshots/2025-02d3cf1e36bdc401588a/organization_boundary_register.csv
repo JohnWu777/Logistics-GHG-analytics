@@ -1,0 +1,22 @@
+﻿case_id,entity,decision,evidence
+KERRY-TW-25,台灣母公司／總部與物流據點,條件納入,"K25 p3,40–41,101；待逐址及受控期間"
+KERRY-TW-25,常溫、低溫、倉儲及機具,條件納入,兩種服務均屬組織範圍；冷鏈設備及控制待證
+KERRY-TW-25,自有及租入車輛、租入站所,逐項待核,派車、操作權、租約、油單及電表
+KERRY-TW-25,受托承攬,間接候選,付款與承運契約區分第4及9類
+KERRY-TW-25,租出資產與轉售電,待核,K25 p40 已扣轉售；租出責任另核
+KERRY-TW-25,子公司、財務合併、海外,排除,K25 p3 母公司境內工作口徑；財務合併範圍另列
+REP-TW-25,H01,納入,operational；ambient_road；有效 2025-01-01～2025-12-31
+REP-TW-25,H02,納入,operational；ambient_road；有效 2025-01-01～2025-12-31
+REP-TW-25,H03,納入,operational；ambient_road；有效 2025-01-01～2025-12-31
+REP-TW-25,H04,納入,operational；ambient_road；有效 2025-01-01～2025-12-31
+REP-TW-25,H05,納入,operational；ambient_road；有效 2025-01-01～2025-12-31
+REP-TW-25,H06,納入,operational；ambient_road；有效 2025-01-01～2025-12-31
+REP-TW-25,contractor/heavy,委外間接,車籍 8 輛；參見 vehicles.parquet
+REP-TW-25,contractor/light,委外間接,車籍 12 輛；參見 vehicles.parquet
+REP-TW-25,contractor/medium,委外間接,車籍 16 輛；參見 vehicles.parquet
+REP-TW-25,operational/heavy,直接,車籍 23 輛；參見 vehicles.parquet
+REP-TW-25,operational/light,直接,車籍 55 輛；參見 vehicles.parquet
+REP-TW-25,operational/medium,直接,車籍 46 輛；參見 vehicles.parquet
+REP-TW-25,forklift,納入,受控站所設備 6 部；equipment.parquet
+REP-TW-25,generator,納入,受控站所設備 6 部；equipment.parquet
+REP-TW-25,hvac,納入,受控站所設備 6 部；equipment.parquet

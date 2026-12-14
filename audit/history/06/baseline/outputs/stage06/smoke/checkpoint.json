@@ -1,0 +1,16 @@
+{
+  "phase": "06B-smoke",
+  "status": "PASS",
+  "program": {
+    "src/analytics/common.py": "f0a579b56cc18bac92d6f9cc8e734245b67d57b84a8ac341c2483023648f9702",
+    "src/analytics/dataset_builder.py": "1cfaebd959c97e8bd12b739268ae9234accf377a4d8bdb997797a5211cd0a119",
+    "src/analytics/feature_engineering.py": "228943c827d8f5de7353bc7dae4fa3849d6890260574ae72e0a767b4d169a1a9"
+  },
+  "inputs": {
+    "03": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+    "04": "2025-d5dfa11c0905e0714bb6",
+    "05": "2025-c4241a1e1a20a333b9a8"
+  },
+  "output_sha256": "4a76ed653cef8b09903dee2654a5d1e3b531e22649fd3aa7d5597e9e9f6b96db",
+  "duckdb_temp_bytes": 0
+}

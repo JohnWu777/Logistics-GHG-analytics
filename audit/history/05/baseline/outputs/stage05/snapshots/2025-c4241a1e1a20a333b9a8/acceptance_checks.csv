@@ -1,0 +1,25 @@
+check,expected,actual,unit,absolute_tolerance,relative_tolerance,status
+s unchanged population,134260,134260,rows,0,0,PASS
+s orphan derived keys,0,0,rows,0,0,PASS
+t unchanged population,64637,64637,rows,0,0,PASS
+t orphan derived keys,0,0,rows,0,0,PASS
+h unchanged population,607522,607522,rows,0,0,PASS
+h orphan derived keys,0,0,rows,0,0,PASS
+l unchanged population,617833,617833,rows,0,0,PASS
+l orphan derived keys,0,0,rows,0,0,PASS
+ticket actual tkm vs segment tkm,12492587.624365127,12492587.624365356,tkm,1e-08,1e-09,PASS
+b1 trip vs ticket,4133867.357877553,4133867.357877407,kgCO2e,1e-08,1e-09,PASS
+b2 trip vs ticket,5150373.834565041,5150373.834565016,kgCO2e,1e-08,1e-09,PASS
+b3 trip vs ticket,5150373.834565041,5150373.834565016,kgCO2e,1e-08,1e-09,PASS
+contractor emission null,0,0,,0,0,PASS
+no invented service tkm,0,0,,0,0,PASS
+same source case and activity class,0,0,,0,0,PASS
+monthly partitions,12,12,,0,0,PASS
+waste withheld kgCO2e,0,0,,0,0,PASS
+unchanged waste weight,208.84285179999952,208.84285179999998,t,1e-08,1e-09,PASS
+unchanged packaging weight,607.5428415999999,607.5428415999999,t,1e-08,1e-09,PASS
+no benchmark difference,0,0,,0,0,PASS
+KERRY unavailable intensity,3,3,,0,0,PASS
+stable release payloads,408,408,,0,0,PASS
+B3 has no released incremental factors,0,0.0,kgCO2e,1e-08,0,PASS
+isolated alternative factor bridge,512.8494327925146,512.849432792922,kgCO2e,1e-08,0,PASS

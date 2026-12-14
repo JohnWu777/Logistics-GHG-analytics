@@ -1,0 +1,9 @@
+component,source,change,version
+Executive Overview,registry/results/actions,九主案與中案連結，區分查核項目及減量排序,T05.2-2025-v1
+Simulator,annual,僅企業年度電力、雙係數、下載與基準重設,T05.2-2025-v1
+Scenario Comparison,results/priority,REP 三體系及程度，組合服務強度與排序,T05.2-2025-v1
+Sensitivity,oat/twoWay/ev/TORNADO.png,P1 與電動化雙因子,T05.2-2025-v1
+Monte Carlo,mc,S6、S7 保留三分位數與樣本數,T05.2-2025-v1
+Cost-Benefit,cost/annual,能源費區間，MACC 未核,T05.2-2025-v1
+Circular Economy,combined/circular,S8 與兩套子案，試驗獨立,T05.2-2025-v1
+Data Quality & Audit,registry/gaps,版本、組織適用性、係數證據,T05.2-2025-v1

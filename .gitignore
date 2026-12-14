@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.make
+.env*
+.DS_Store
+.local/
+/data/annual/processed/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/audit/case_id=REP-TW-25/year_month=2025-07/unserved_demand.parquet
+/data/annual/processed/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/audit/case_id=REP-TW-25/year_month=2025-08/unserved_demand.parquet
+/data/annual/synthetic/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/case_id=REP-TW-25/year_month=2025-07/unserved_demand.csv
+/data/annual/synthetic/stage03/99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc/case_id=REP-TW-25/year_month=2025-08/unserved_demand.csv
+/audit/history/05/baseline/outputs/stage05/snapshots/2025-030c4bf416c084aa4e53/track_a_track_b_reconciliation.csv
+/audit/history/05/baseline/outputs/stage05/snapshots/2025-c4241a1e1a20a333b9a8/track_a_track_b_reconciliation.csv

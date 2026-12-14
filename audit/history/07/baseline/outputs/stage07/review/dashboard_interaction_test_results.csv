@@ -1,0 +1,18 @@
+﻿test,status,evidence
+Page 00,PASS,sidebar navigation and Chinese heading: 國內物流碳排與減碳決策
+Page 01,PASS,sidebar navigation and Chinese heading: 排放與減碳總覽
+Page 02,PASS,sidebar navigation and Chinese heading: 組織溫室氣體清冊
+Page 03,PASS,sidebar navigation and Chinese heading: 物流服務碳足跡
+Page 04,PASS,sidebar navigation and Chinese heading: 車隊分析與油耗模型
+Page 05,PASS,sidebar navigation and Chinese heading: 減碳情境模擬
+Page 06,PASS,sidebar navigation and Chinese heading: 資料品質與核算追溯
+Page 07,PASS,sidebar navigation and Chinese heading: 物流碳排數位孿生
+Scope CSV actual download,PASS,Scope CSV downloaded and parsed
+Month filter,PASS,Local Chrome/CDP
+KERRY / REP isolation,PASS,Local Chrome/CDP
+Q03 live update and reset,PASS,Local Chrome/CDP
+Live fuel plus refusal,PASS,REP live estimate followed by refusal of negative km
+Scenario slider recomputation,PASS,Local Chrome/CDP
+Source lookup and link,PASS,Local Chrome/CDP
+Cached overview redraw,PASS,Local Chrome/CDP
+Cached scope redraw,PASS,Local Chrome/CDP

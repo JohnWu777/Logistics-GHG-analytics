@@ -1,0 +1,212 @@
+{
+  "Legacy-01": {
+    "EXCLUDED": {
+      "files": 24,
+      "bytes": 58224717
+    },
+    "EXISTING": {
+      "files": 2,
+      "bytes": 13198
+    }
+  },
+  "Legacy-02": {
+    "EXCLUDED": {
+      "files": 19,
+      "bytes": 43315282
+    },
+    "EXISTING": {
+      "files": 23,
+      "bytes": 135416
+    }
+  },
+  "Legacy-03": {
+    "ADD": {
+      "files": 339,
+      "bytes": 296255486
+    },
+    "DUPLICATE": {
+      "files": 4,
+      "bytes": 810
+    },
+    "EXCLUDED": {
+      "files": 33,
+      "bytes": 31571
+    },
+    "EXISTING": {
+      "files": 114,
+      "bytes": 1416636
+    }
+  },
+  "Legacy-04": {
+    "ADD": {
+      "files": 27,
+      "bytes": 28560810
+    },
+    "EXCLUDED": {
+      "files": 29,
+      "bytes": 5334717
+    },
+    "EXISTING": {
+      "files": 78,
+      "bytes": 319723
+    }
+  },
+  "Legacy-05": {
+    "ADD": {
+      "files": 29,
+      "bytes": 519215430
+    },
+    "EXCLUDED": {
+      "files": 415,
+      "bytes": 950064703
+    },
+    "EXISTING": {
+      "files": 135,
+      "bytes": 578735
+    }
+  },
+  "Legacy-053": {
+    "EXISTING": {
+      "files": 1,
+      "bytes": 2530
+    }
+  },
+  "Legacy-06": {
+    "ADD": {
+      "files": 38,
+      "bytes": 37743277
+    },
+    "EXCLUDED": {
+      "files": 3,
+      "bytes": 12865
+    },
+    "EXISTING": {
+      "files": 169,
+      "bytes": 4594939
+    }
+  },
+  "Legacy-07": {
+    "ADD": {
+      "files": 5,
+      "bytes": 9254979
+    },
+    "EXCLUDED": {
+      "files": 45,
+      "bytes": 385982
+    },
+    "EXISTING": {
+      "files": 98,
+      "bytes": 3998903
+    }
+  },
+  "Task-01": {
+    "EXISTING": {
+      "files": 34,
+      "bytes": 177311
+    }
+  },
+  "Task-02": {
+    "ADD": {
+      "files": 24,
+      "bytes": 22506270
+    },
+    "EXISTING": {
+      "files": 56,
+      "bytes": 352482
+    }
+  },
+  "Task-03": {
+    "ADD": {
+      "files": 24,
+      "bytes": 86279913
+    },
+    "EXCLUDED": {
+      "files": 9,
+      "bytes": 22826
+    },
+    "EXISTING": {
+      "files": 128,
+      "bytes": 4694546
+    }
+  },
+  "Task-04": {
+    "ADD": {
+      "files": 15,
+      "bytes": 20914616
+    },
+    "EXCLUDED": {
+      "files": 13,
+      "bytes": 11479
+    },
+    "EXISTING": {
+      "files": 142,
+      "bytes": 5903160
+    }
+  },
+  "Task-05": {
+    "ADD": {
+      "files": 10,
+      "bytes": 4566705
+    },
+    "EXCLUDED": {
+      "files": 39,
+      "bytes": 2722715
+    },
+    "EXISTING": {
+      "files": 207,
+      "bytes": 7050091
+    }
+  },
+  "Task-051": {
+    "ADD": {
+      "files": 12,
+      "bytes": 87276240
+    },
+    "EXCLUDED": {
+      "files": 67,
+      "bytes": 19033451
+    },
+    "EXISTING": {
+      "files": 86,
+      "bytes": 2014337
+    }
+  },
+  "Task-052": {
+    "ADD": {
+      "files": 1,
+      "bytes": 311585
+    },
+    "EXCLUDED": {
+      "files": 50,
+      "bytes": 4815646
+    },
+    "EXISTING": {
+      "files": 66,
+      "bytes": 2240308
+    }
+  },
+  "Task-053": {
+    "ADD": {
+      "files": 3,
+      "bytes": 3543033
+    },
+    "EXCLUDED": {
+      "files": 59,
+      "bytes": 7137875
+    },
+    "EXISTING": {
+      "files": 61,
+      "bytes": 2211493
+    }
+  },
+  "shared": {
+    "EXCLUDED": {
+      "files": 21,
+      "bytes": 317736
+    },
+    "EXISTING": {
+      "files": 59,
+      "bytes": 384242
+    }
+  }
+}

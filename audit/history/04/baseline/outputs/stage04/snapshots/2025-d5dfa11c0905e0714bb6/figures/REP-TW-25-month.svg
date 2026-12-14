@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#153745">
+<text x="24.00" y="35.00" text-anchor="start" font-size="23" font-weight="700">各月已核算排放</text>
+<text x="24.00" y="62.00" text-anchor="start" font-size="15" font-weight="400">REP-TW-25　2025　模擬案例；車輛依車籍站歸屬</text>
+<text x="85.00" y="91.00" text-anchor="start" font-size="13" font-weight="400">tCO₂e</text>
+<path d="M85 340.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="344.00" text-anchor="end" font-size="12" font-weight="400">0</text>
+<path d="M85 280.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="284.50" text-anchor="end" font-size="12" font-weight="400">140</text>
+<path d="M85 221.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="225.00" text-anchor="end" font-size="12" font-weight="400">279</text>
+<path d="M85 161.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="165.50" text-anchor="end" font-size="12" font-weight="400">419</text>
+<path d="M85 102.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="106.00" text-anchor="end" font-size="12" font-weight="400">558</text>
+<text x="117.08" y="364.00" text-anchor="middle" font-size="12" font-weight="400">01</text>
+<text x="181.25" y="364.00" text-anchor="middle" font-size="12" font-weight="400">02</text>
+<text x="245.42" y="364.00" text-anchor="middle" font-size="12" font-weight="400">03</text>
+<text x="309.58" y="364.00" text-anchor="middle" font-size="12" font-weight="400">04</text>
+<text x="373.75" y="364.00" text-anchor="middle" font-size="12" font-weight="400">05</text>
+<text x="437.92" y="364.00" text-anchor="middle" font-size="12" font-weight="400">06</text>
+<text x="502.08" y="364.00" text-anchor="middle" font-size="12" font-weight="400">07</text>
+<text x="566.25" y="364.00" text-anchor="middle" font-size="12" font-weight="400">08</text>
+<text x="630.42" y="364.00" text-anchor="middle" font-size="12" font-weight="400">09</text>
+<text x="694.58" y="364.00" text-anchor="middle" font-size="12" font-weight="400">10</text>
+<text x="758.75" y="364.00" text-anchor="middle" font-size="12" font-weight="400">11</text>
+<text x="822.92" y="364.00" text-anchor="middle" font-size="12" font-weight="400">12</text>
+<polyline points="117.08,154.64 181.25,172.22 245.42,157.05 309.58,158.30 373.75,154.78 437.92,155.44 502.08,152.01 566.25,157.98 630.42,158.46 694.58,129.66 758.75,148.77 822.92,127.50" fill="none" stroke="#287775" stroke-width="3"/>
+<circle cx="117.08" cy="154.64" r="3.5" fill="#287775"/>
+<circle cx="181.25" cy="172.22" r="3.5" fill="#287775"/>
+<circle cx="245.42" cy="157.05" r="3.5" fill="#287775"/>
+<circle cx="309.58" cy="158.30" r="3.5" fill="#287775"/>
+<circle cx="373.75" cy="154.78" r="3.5" fill="#287775"/>
+<circle cx="437.92" cy="155.44" r="3.5" fill="#287775"/>
+<circle cx="502.08" cy="152.01" r="3.5" fill="#287775"/>
+<circle cx="566.25" cy="157.98" r="3.5" fill="#287775"/>
+<circle cx="630.42" cy="158.46" r="3.5" fill="#287775"/>
+<circle cx="694.58" cy="129.66" r="3.5" fill="#287775"/>
+<circle cx="758.75" cy="148.77" r="3.5" fill="#287775"/>
+<circle cx="822.92" cy="127.50" r="3.5" fill="#287775"/>
+</g></svg>

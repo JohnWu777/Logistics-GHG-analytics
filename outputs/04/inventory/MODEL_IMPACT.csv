@@ -1,0 +1,10 @@
+temporal,grouped_vehicle,trips,vehicles
+test,test,1297,18
+test,train,6409,81
+test,validation,1495,18
+train,test,5372,18
+train,train,27103,80
+train,validation,6211,18
+validation,test,1262,18
+validation,train,6254,81
+validation,validation,1471,18

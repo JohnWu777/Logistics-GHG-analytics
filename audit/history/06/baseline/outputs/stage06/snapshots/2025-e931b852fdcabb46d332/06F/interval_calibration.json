@@ -1,0 +1,9 @@
+{
+  "nominal_coverage": 0.9,
+  "calibration_partition": "validation",
+  "validation_rows": 8987,
+  "lower_bound_l": 0.0,
+  "widening_l": 0.0,
+  "test_participated": false,
+  "method": "Nonnegative widening after nonnegative rearrangement of three raw quantiles"
+}

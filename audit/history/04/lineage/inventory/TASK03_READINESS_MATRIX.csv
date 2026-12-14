@@ -1,0 +1,9 @@
+case_id,framework,component,status,input,condition
+REP-TW-25,ISO14083,TOC and carrier,CONDITIONAL,legs + TRANSPORT_CHAIN_INPUT_REGISTER,只可研究實際里程並標明承攬合成與F15限制
+REP-TW-25,ISO14083,HOC,CONDITIONAL,ALLOCATION_INPUTS + refrigerant + fuel_records,按出站重量分攤且車充分列與電力待證
+REP-TW-25,ISO14083,standard chain,BLOCKED,transport_chain_elements,需SFD或適用距離依據及端點涵蓋
+REP-TW-25,ISO14067,LTL,CONDITIONAL,FUNCTIONAL_UNIT_INPUTS + SERVICE_CFP_INPUT_REGISTER,合成契約研究版且須另審共用因子
+REP-TW-25,ISO14067,FTL,BLOCKED,CONTRACT_REGISTRY,本版無整車客戶契約
+REP-TW-25,ISO14067,full CFP,BLOCKED,UNCALCULATED_SOURCES,需PCR資格與全階段因子及截斷證據
+KERRY-TW-25,ISO14083,all,BLOCKED,kerry,年度活動不能拆趟拆票或計算強度
+KERRY-TW-25,ISO14067,all,BLOCKED,kerry,缺服務母體與功能單位證據

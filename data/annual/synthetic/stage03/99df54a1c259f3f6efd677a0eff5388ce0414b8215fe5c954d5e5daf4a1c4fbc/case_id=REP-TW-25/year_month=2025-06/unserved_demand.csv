@@ -1,0 +1,1 @@
+case_id,demand_id,shipment_id,record_date,origin_id,destination_id,raw_weight_kg,volume_m3,carrier,reason

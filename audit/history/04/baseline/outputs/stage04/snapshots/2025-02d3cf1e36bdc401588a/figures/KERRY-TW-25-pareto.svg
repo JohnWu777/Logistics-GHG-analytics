@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#153745">
+<text x="24.00" y="35.00" text-anchor="start" font-size="23" font-weight="700">嘉里大榮｜條件式年度重建 · 排放源與 Pareto</text>
+<text x="24.00" y="62.00" text-anchor="start" font-size="15" font-weight="400">KERRY-TW-25　2025　BASELINE 已核算來源</text>
+<text x="85.00" y="91.00" text-anchor="start" font-size="13" font-weight="400">tCO₂e</text>
+<path d="M85 340.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="344.00" text-anchor="end" font-size="12" font-weight="400">0</text>
+<text x="864.00" y="344.00" text-anchor="start" font-size="12" font-weight="400">0%</text>
+<path d="M85 280.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="284.50" text-anchor="end" font-size="12" font-weight="400">10,624</text>
+<text x="864.00" y="284.50" text-anchor="start" font-size="12" font-weight="400">25%</text>
+<path d="M85 221.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="225.00" text-anchor="end" font-size="12" font-weight="400">21,248</text>
+<text x="864.00" y="225.00" text-anchor="start" font-size="12" font-weight="400">50%</text>
+<path d="M85 161.5 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="165.50" text-anchor="end" font-size="12" font-weight="400">31,872</text>
+<text x="864.00" y="165.50" text-anchor="start" font-size="12" font-weight="400">75%</text>
+<path d="M85 102.0 H855" stroke="#d5dfe1"/>
+<text x="77.00" y="106.00" text-anchor="end" font-size="12" font-weight="400">42,496</text>
+<text x="864.00" y="106.00" text-anchor="start" font-size="12" font-weight="400">100%</text>
+<rect x="108.10" y="127.50" width="63.80" height="212.50" fill="#287775"/>
+<text x="140.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">柴油燃燒 CO₂</text>
+<rect x="218.10" y="221.10" width="63.80" height="118.90" fill="#287775"/>
+<text x="250.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">外購電力</text>
+<rect x="328.10" y="286.30" width="63.80" height="53.70" fill="#287775"/>
+<text x="360.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">柴油上游</text>
+<rect x="438.10" y="311.73" width="63.80" height="28.27" fill="#287775"/>
+<text x="470.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">電力上游</text>
+<rect x="548.10" y="339.47" width="63.80" height="0.53" fill="#287775"/>
+<text x="580.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">汽油燃燒 CO₂</text>
+<rect x="658.10" y="339.85" width="63.80" height="0.15" fill="#287775"/>
+<text x="690.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">汽油上游</text>
+<rect x="768.10" y="340.00" width="63.80" height="0.00" fill="#287775"/>
+<text x="800.00" y="364.00" text-anchor="middle" font-size="12" font-weight="400">天然氣（披露零）</text>
+<polyline points="140.00,217.85 250.00,149.50 360.00,118.64 470.00,102.39 580.00,102.08 690.00,102.00 800.00,102.00" fill="none" stroke="#a54a20" stroke-width="3"/>
+<circle cx="140.00" cy="217.85" r="3.5" fill="#a54a20"/>
+<circle cx="250.00" cy="149.50" r="3.5" fill="#a54a20"/>
+<circle cx="360.00" cy="118.64" r="3.5" fill="#a54a20"/>
+<circle cx="470.00" cy="102.39" r="3.5" fill="#a54a20"/>
+<circle cx="580.00" cy="102.08" r="3.5" fill="#a54a20"/>
+<circle cx="690.00" cy="102.00" r="3.5" fill="#a54a20"/>
+<circle cx="800.00" cy="102.00" r="3.5" fill="#a54a20"/>
+<text x="25.00" y="410.00" text-anchor="start" font-size="14" font-weight="400">綠柱為來源排放量，橘線為已核算小計的累積占比（右軸）。</text>
+</g></svg>

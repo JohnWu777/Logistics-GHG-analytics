@@ -1,0 +1,34 @@
+﻿factor_id,source_id,technology,gas,value,numerator,denominator,lifecycle,edition,gwp_basis,geography,status
+F01,Fguide,道路柴油,CO2,74100,kg CO2,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F02,Fguide,道路柴油,CH4,3.9,kg CH4,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F03,Fguide,道路柴油,N2O,3.9,kg N2O,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F04,Fguide,道路汽油,CO2,69300,kg CO2,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F05,Fguide,道路汽油,CH4,25,kg CH4,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F06,Fguide,道路汽油,N2O,8,kg N2O,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F07,Fguide,固定柴油,CO2,74100,kg CO2,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F08,Fguide,固定柴油,CH4,3,kg CH4,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F09,Fguide,固定柴油,N2O,0.6,kg N2O,TJ,燃燒直接排放；道路為TTW,114.07版；參照FUEL,原氣體質量；非CO2以指定版本GWP轉換一次,台灣,CONDITIONAL
+F10,GRID,產業適用電價,CO2e,0.466,kgCO2e,kWh,公用售電業／購電,2025,已含，勿再乘,台灣,CONDITIONAL
+F11,GRID,公用售電業平均,CO2e,0.467,kgCO2e,kWh,公用售電業／購電,2025,已含，勿再乘,台灣,REFERENCE
+F12,GRID,表燈非營業及包燈,CO2e,0.471,kgCO2e,kWh,公用售電業／購電,2025,已含，勿再乘,台灣,CONDITIONAL
+F13,GRIDhist,歷史電力,CO2e,0.494,kgCO2e,kWh,購電,2023,已含,台灣,REFERENCE
+F14,GRIDhist,歷史電力,CO2e,0.474,kgCO2e,kWh,購電,2024,已含,台灣,REFERENCE
+F15,WTTnext,柴油未燃燒,CO2e,0.677,kgCO2e,L,燃料上游 WTT 候選,2022資料／2025公告,已含；版本待資料庫明細核定,台灣,CONDITIONAL
+F16,WTTnext,車用汽油未燃燒,CO2e,0.6078,kgCO2e,L,燃料上游 WTT 候選,2022資料／2025公告,已含；版本待資料庫明細核定,台灣,CONDITIONAL
+F17,K25,柴油低位熱值,不適用,8636,kcal,L,物理轉換參數,2025,不適用,台灣,APPROVED_CONVERSION
+F18,K25,汽油低位熱值,不適用,7586,kcal,L,物理轉換參數,2025,不適用,台灣,APPROVED_CONVERSION
+F19,OFFROAD,工業非道路柴油,CO2,74100,kg CO2,TJ,直接燃燒,2006,逐氣體一次,全球預設,CONDITIONAL
+F20,OFFROAD,工業非道路柴油,CH4,4.15,kg CH4,TJ,直接燃燒,2006,逐氣體一次,全球預設,CONDITIONAL
+F21,OFFROAD,工業非道路柴油,N2O,28.6,kg N2O,TJ,直接燃燒,2006,逐氣體一次,全球預設,CONDITIONAL
+F22,DESIGN,柴油密度,物理參數,0.84,kg fuel,L,碳質量平衡,v1,不適用,虛構案例,SYNTHETIC ONLY
+F23,DESIGN,柴油含碳量,物理參數,0.86,kg C,kg fuel,碳質量平衡,v1,不適用,虛構案例,SYNTHETIC ONLY
+F24,DESIGN,柴油氧化率,物理參數,1,kg oxidized C,kg fuel C,碳質量平衡,v1,不適用,虛構案例,SYNTHETIC ONLY
+F25,DESIGN,汽油密度,物理參數,0.74,kg fuel,L,碳質量平衡,v1,不適用,虛構案例,SYNTHETIC ONLY
+F26,DESIGN,汽油含碳量,物理參數,0.85,kg C,kg fuel,碳質量平衡,v1,不適用,虛構案例,SYNTHETIC ONLY
+F27,DESIGN,汽油氧化率,物理參數,1,kg oxidized C,kg fuel C,碳質量平衡,v1,不適用,虛構案例,SYNTHETIC ONLY
+F28,CFPDB,用電上游,CO2e,0.0973,kgCO2e,kWh,購電上游候選,2021／2023,已含，勿再乘,台灣,CONDITIONAL
+F29,CFPDB,委外柴油營業大貨車,CO2e,0.131,kgCO2e,tkm,承運服務候選,2022公告,已含，勿再乘,台灣,CONDITIONAL
+F30,CFPDB,苗栗縣垃圾焚化廠之處理服務,CO2e,340,kgCO2e,t,特定廠處理,2018公告,已含，勿再乘,台灣,CONDITIONAL
+F31,CFPDB,單層瓦楞紙箱,CO2e,1.1,kgCO2e,m2,包材生產候選,2023公告,已含，勿再乘,台灣,CONDITIONAL
+F32,CFPDB,一般廢棄物掩埋,CO2e,,kgCO2e,t,處置,待核,已含，勿再乘,台灣,BLOCKED
+F28b,WTTnext,電力間接碳足跡(2022),CO2e,0.1108,kgCO2e,kWh,Upstream electricity including losses,2022 background / 2025 publication,已含，勿再乘,台灣,CONDITIONAL

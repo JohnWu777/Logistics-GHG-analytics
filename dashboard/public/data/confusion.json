@@ -1,0 +1,1 @@
+[{"method":"isolation_forest","tn":8921,"fp":147,"fn":101,"tp":32},{"method":"residual_mad","tn":8933,"fp":135,"fn":98,"tp":35}]

@@ -1,0 +1,16 @@
+month,carrier,unserved,unserved_t
+2025-01,contractor,48,20.086
+2025-01,operational,35,11.703
+2025-02,contractor,27,7.795
+2025-02,operational,12,3.498
+2025-03,operational,14,4.3
+2025-04,operational,63,19.085
+2025-05,contractor,13,3.689
+2025-05,operational,47,14.7
+2025-09,operational,32,9.195
+2025-10,contractor,47,20.585
+2025-10,operational,93,29.504
+2025-11,contractor,10,3.551
+2025-11,operational,39,14.361
+2025-12,contractor,8,6.09
+2025-12,operational,24,7.918

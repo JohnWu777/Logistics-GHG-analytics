@@ -1,0 +1,14 @@
+id,version,review_date,locator,scope,limit,redistribute
+S03,99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc,2026-12-12,outputs/stage03/CURRENT.json,26 tables and parameter_snapshot.json,simulation apart from evidence tables,hashes and summaries
+S04,2025-d5dfa11c0905e0714bb6,2026-12-12,outputs/stage04/CURRENT.json,BASELINE plus Q04 fixture comparison,AR5 and embedded GWP separate,summaries
+S06,2025-e931b852fdcabb46d332,2026-12-12,outputs/stage06/CURRENT.json,model impact only,own diesel domain,hashes
+T01,f0d9822fc8759da1e7398337b4d701b25e3caf3a,2026-12-12,methodology/task01/SOURCE_REGISTRY.csv,all inherited IDs and SHA256 including GRID WTTnext GWP-GHG Fguide PCR3,original restrictions apply,metadata only
+K25,2025,2026-12-12,https://www.kerrytj.com/upload/20260828/20260828134346287alrcz.pdf,PDF pp39-42 numeric recheck and T01 extraction,control and site completeness unverified,link and facts
+TWSE,114年度,2026-12-12,https://openapi.twse.com.tw/v1/opendata/t187ap46_L_1,2608 出表1151212,母公司三範疇驗證欄均否且不得跨母體,link and facts
+ISUZU,2007 N series,2026-12-12,https://www.isuzucv.com/app/site/pdf?file=manuals%2F2007_N_Series_Diesel_NPR.pdf#page=173,4HK1-TC manual 5-8 and 6-3 16000 km/12 months and 13 L including filter,normal service US analogue only,web facts only
+BOX,S-4125,2026-12-12,https://www.uline.com/Product/Detail/S-4125/Corrugated-Boxes-200-Test/12-x-12-x-12-Corrugated-Boxes,27 lb/25 carton bundle,protective carton mass proxy including bundle uncertainty,web facts only
+FILM,20 micron 500 mm,2026-12-12,https://zenithplastik.com/en/hand-stretch-film/hand-stretch-film-20-micron-500mm-300m,2.76 kg net/300 m,reference proxy only,web facts only
+EPAL,EPAL 1,2026-12-12,https://www.epal-pallets.org/eu-en/load-carriers/epal-euro-pallet,1200 x 800 mm safe working load 1500 kg,site handling only no truck payload added,web facts only
+HD,HD 6/15-4 M Classic,2026-12-12,https://www.kaercher.com/tw/professional/high-pressure-cleaners/cold-water-high-pressure-cleaners/special-class/hd-6-15-4-m-classic-13679050.html,600 L/h nominal flow,not a wastewater measurement,web facts only
+SUB02,2025-v1,2026-12-12,src/task02/activity.sql,S03 FUELLOAD on assigned carrier fleet,synthetic only,method
+LTL02,2025-v1,2026-12-12,src/task02/activity.sql,synthetic ambient network by dispatch hub,no proof of actual contract,method

@@ -1,0 +1,11 @@
+{
+  "KERRY-TW-25": "CONDITIONAL",
+  "REP-TW-25": "CONDITIONAL",
+  "base_commit": "3afdc877ae6fab3e2e8409bd079b3bc4afbf9228",
+  "file_manifest_sha256": "7cf2b68583de19f9a69811cd61b82c08fd14a89c8573dfeca2b4956c2f7180a8",
+  "input_sha256": "99df54a1c259f3f6efd677a0eff5388ce0414b8215fe5c954d5e5daf4a1c4fbc",
+  "inventory_sha256": "1ed84e2cb177328288f6720fcf1dd6c09d11e5505888919a1d2f6451332d6684",
+  "path": "outputs/stage04/snapshots/2025-d5dfa11c0905e0714bb6",
+  "run_id": "2025-d5dfa11c0905e0714bb6",
+  "stage04": "CONDITIONAL"
+}

@@ -1,0 +1,54 @@
+factor_id,grade,uncertainty,reason_limit,design
+F01,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用,fixed or discrete scenario only
+F02,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用; KERRY hypothetical road only,fixed or discrete scenario only
+F03,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用; KERRY hypothetical road only,fixed or discrete scenario only
+F04,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用,fixed or discrete scenario only
+F05,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用; KERRY hypothetical road only,fixed or discrete scenario only
+F06,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用; KERRY hypothetical road only,fixed or discrete scenario only
+F07,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用,fixed or discrete scenario only
+F08,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用,fixed or discrete scenario only
+F09,L2,no fitted distribution / technical and temporal mismatch,指引所列示例，依車型、引擎／設備對照公告；分用途後才可套用,fixed or discrete scenario only
+F10,L2,no fitted distribution / technical and temporal mismatch,"P0 REP low voltage; P2 industry sensitivity, KERRY tariff unverified",fixed or discrete scenario only
+F11,L2,no fitted distribution / technical and temporal mismatch,依電價及契約核對；全體平均只供參考,fixed or discrete scenario only
+F12,L2,no fitted distribution / technical and temporal mismatch,依電價及契約核對；全體平均只供參考,fixed or discrete scenario only
+F13,L2,no fitted distribution / technical and temporal mismatch,歷史年度對照,fixed or discrete scenario only
+F14,L2,no fitted distribution / technical and temporal mismatch,P1 only 2024 study,fixed or discrete scenario only
+F15,L2,no fitted distribution / technical and temporal mismatch,階段與資料年度需查核；與TTW配對前排除重疊,fixed or discrete scenario only
+F16,L2,no fitted distribution / technical and temporal mismatch,vehicle gasoline unconfirmed; separate sensitivity only,fixed or discrete scenario only
+F17,L1,no fitted distribution / technical and temporal mismatch,公司引用年度公告；與歷年示例區分,fixed or discrete scenario only
+F18,L1,no fitted distribution / technical and temporal mismatch,公司引用年度公告；與歷年示例區分,fixed or discrete scenario only
+F19,L4,no fitted distribution / technical and temporal mismatch,機具引擎與用途吻合才可用；台灣法定方法另核,fixed or discrete scenario only
+F20,L4,no fitted distribution / technical and temporal mismatch,機具引擎與用途吻合才可用；台灣法定方法另核,fixed or discrete scenario only
+F21,L4,no fitted distribution / technical and temporal mismatch,機具引擎與用途吻合才可用；台灣法定方法另核,fixed or discrete scenario only
+F22,L7,unknown,僅測試；企業須同批油品化驗、溫度及氧化依據,fixed or discrete scenario only
+F23,L7,unknown,僅測試；企業須同批油品化驗、溫度及氧化依據,fixed or discrete scenario only
+F24,L7,unknown,僅測試；企業須同批油品化驗、溫度及氧化依據,fixed or discrete scenario only
+F25,L7,unknown,僅測試；企業須同批油品化驗、溫度及氧化依據,fixed or discrete scenario only
+F26,L7,unknown,僅測試；企業須同批油品化驗、溫度及氧化依據,fixed or discrete scenario only
+F27,L7,unknown,僅測試；企業須同批油品化驗、溫度及氧化依據,fixed or discrete scenario only
+F28,L2,no fitted distribution / technical and temporal mismatch,older; never stack with F28b,fixed or discrete scenario only
+F29,L2,no fitted distribution / technical and temporal mismatch,fuel and upstream boundary unverified; no substitution,fixed or discrete scenario only
+F30,L2,no fitted distribution / technical and temporal mismatch,Miaoli facility not evidenced,fixed or discrete scenario only
+F31,L2,no fitted distribution / technical and temporal mismatch,"area, flute and grammage missing",fixed or discrete scenario only
+F32,L7,unknown,no compatible landfill rate,fixed or discrete scenario only
+T33,L2,no fitted distribution / technical and temporal mismatch,"T03 service material only; different year, no end-of-life",fixed or discrete scenario only
+T34,L2,no fitted distribution / technical and temporal mismatch,"T03 service material only; different year, no end-of-life",fixed or discrete scenario only
+T35,L2,no fitted distribution / technical and temporal mismatch,"T03 service material only; different year, no end-of-life",fixed or discrete scenario only
+T36,L2,no fitted distribution / technical and temporal mismatch,"T03 service material only; different year, no end-of-life",fixed or discrete scenario only
+F28b,L2,no fitted distribution / technical and temporal mismatch,TPEX p23 購電上游含線損一次；跨年且未能再拆分,fixed or discrete scenario only
+G134,L4,no fitted distribution / technical and temporal mismatch,leak only,fixed or discrete scenario only
+U37,L4,no fitted distribution / technical and temporal mismatch,PE as LDPE/LLDPE formed film design,fixed or discrete scenario only
+U38,L4,no fitted distribution / technical and temporal mismatch,formed PP,fixed or discrete scenario only
+U39,L4,no fitted distribution / technical and temporal mismatch,sawn dunnage; no pallet assembly,fixed or discrete scenario only
+U40,L4,no fitted distribution / technical and temporal mismatch,legacy film average only,fixed or discrete scenario only
+U41,L4,no fitted distribution / technical and temporal mismatch,"virgin mineral hydraulic fluid, excludes additives",fixed or discrete scenario only
+U42,L4,no fitted distribution / technical and temporal mismatch,"discarded tyre mass only, no new tyre weight",fixed or discrete scenario only
+U43,L4,no fitted distribution / technical and temporal mismatch,public sewer return; no direct COD or extra sludge,fixed or discrete scenario only
+U44,L4,no fitted distribution / technical and temporal mismatch,closed loop film functional trial required,fixed or discrete scenario only
+U45,L4,no fitted distribution / technical and temporal mismatch,closed loop PP trial required,fixed or discrete scenario only
+U46,L4,no fitted distribution / technical and temporal mismatch,formed HDPE alternate,fixed or discrete scenario only
+U47,L4,no fitted distribution / technical and temporal mismatch,"board only, excludes converting",fixed or discrete scenario only
+U48,L4,no fitted distribution / technical and temporal mismatch,PS not verified EPS or EPE,fixed or discrete scenario only
+I49,L4,no fitted distribution / technical and temporal mismatch,"dry 1, carbon .75, fossil 1, oxidation 1; no credit",fixed or discrete scenario only
+I50,L4,no fitted distribution / technical and temporal mismatch,"wet grate proxy only, no haul or energy",fixed or discrete scenario only
+L51,L5,no fitted distribution / technical and temporal mismatch,"gate to gate, different repair mix",fixed or discrete scenario only

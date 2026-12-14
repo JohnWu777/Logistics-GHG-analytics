@@ -1,0 +1,1278 @@
+{
+  "eda": {
+    "kerry_scope": [
+      {
+        "scope": 1,
+        "tco2e": 38037.717143,
+        "share_pct": 51.451173367644
+      },
+      {
+        "scope": 2,
+        "tco2e": 21230.411518,
+        "share_pct": 28.717012105971
+      },
+      {
+        "scope": 3,
+        "tco2e": 14661.6083174,
+        "share_pct": 19.831814526384
+      }
+    ],
+    "kerry_activity": [
+      {
+        "metric": "diesel",
+        "quantity": 14161910.0,
+        "unit": "L",
+        "share_of_known_energy_pct": 75.575700487285,
+        "share_of_known_waste_pct": null
+      },
+      {
+        "metric": "gasoline",
+        "quantity": 42905.0,
+        "unit": "L",
+        "share_of_known_energy_pct": 0.201126113789,
+        "share_of_known_waste_pct": null
+      },
+      {
+        "metric": "electricity",
+        "quantity": 45558823.0,
+        "unit": "kWh",
+        "share_of_known_energy_pct": 24.223173398926,
+        "share_of_known_waste_pct": null
+      },
+      {
+        "metric": "waste_incinerated",
+        "quantity": 1430.04,
+        "unit": "t",
+        "share_of_known_energy_pct": null,
+        "share_of_known_waste_pct": 98.052041550962
+      },
+      {
+        "metric": "waste_landfilled",
+        "quantity": 28.41,
+        "unit": "t",
+        "share_of_known_energy_pct": null,
+        "share_of_known_waste_pct": 1.947958449038
+      },
+      {
+        "metric": "natural_gas",
+        "quantity": 0.0,
+        "unit": "m3",
+        "share_of_known_energy_pct": null,
+        "share_of_known_waste_pct": null
+      }
+    ],
+    "kerry_hotspots": [
+      {
+        "emission_source": "diesel",
+        "tco2e": 37943.281445,
+        "share_pct": 51.3234362731
+      },
+      {
+        "emission_source": "electricity",
+        "tco2e": 21230.411518,
+        "share_pct": 28.717012106
+      },
+      {
+        "emission_source": "diesel_wtt",
+        "tco2e": 9587.61307,
+        "share_pct": 12.968547518
+      },
+      {
+        "emission_source": "purchased_electricity_wtt",
+        "tco2e": 5047.9175884,
+        "share_pct": 6.82799343635
+      },
+      {
+        "emission_source": "gasoline",
+        "tco2e": 94.4356980274,
+        "share_pct": 0.127737094554
+      },
+      {
+        "emission_source": "gasoline_wtt",
+        "tco2e": 26.077659,
+        "share_pct": 0.035273571997
+      },
+      {
+        "emission_source": "natural_gas",
+        "tco2e": 0.0,
+        "share_pct": 0.0
+      }
+    ],
+    "rep_scope": [
+      {
+        "scope": 1,
+        "tco2e": 3956.67580322,
+        "share_pct": 74.860901539154
+      },
+      {
+        "scope": 2,
+        "tco2e": 286.752332555,
+        "share_pct": 5.425397278203
+      },
+      {
+        "scope": 3,
+        "tco2e": 1041.94209337,
+        "share_pct": 19.713701182643
+      }
+    ],
+    "rep_by_contract": [
+      {
+        "contract": "contractor",
+        "actual_km": 839944.005,
+        "loaded_km": 745739.827,
+        "empty_km": 94204.178,
+        "actual_tkm": 1477768.043741,
+        "capacity_km": 4034548.278,
+        "actual_fuel_litres": null,
+        "delivered_t": 22757.547,
+        "shipments": 72796,
+        "b1_kg": null,
+        "b2_kg": null,
+        "b3_kg": null,
+        "trips": 7763,
+        "vehicles_active": 35,
+        "load_rate": 0.366278438605,
+        "empty_rate": 0.112155307305,
+        "litres_per_100km": null,
+        "km_per_litre": null,
+        "b1_kg_per_tkm": null,
+        "b2_kg_per_tkm": null,
+        "b3_kg_per_tkm": null,
+        "case_id": "REP-TW-25",
+        "activity_year": 2025,
+        "data_classification": "SYNTHETIC"
+      },
+      {
+        "contract": "operational",
+        "actual_km": 6251588.563,
+        "loaded_km": 5565409.03,
+        "empty_km": 686179.533,
+        "actual_tkm": 11014819.580624,
+        "capacity_km": 29419552.886,
+        "actual_fuel_litres": 1264853.63443,
+        "delivered_t": 167099.59100000001,
+        "shipments": 534726,
+        "b1_kg": 4133867.35787754,
+        "b2_kg": 5150373.834565048,
+        "b3_kg": 5150373.834565048,
+        "trips": 56874,
+        "vehicles_active": 120,
+        "load_rate": 0.374404724073,
+        "empty_rate": 0.109760827362,
+        "litres_per_100km": 20.232515650758,
+        "km_per_litre": 4.942539115063,
+        "b1_kg_per_tkm": 0.375300505616,
+        "b2_kg_per_tkm": 0.467585855299,
+        "b3_kg_per_tkm": 0.467585855299,
+        "case_id": "REP-TW-25",
+        "activity_year": 2025,
+        "data_classification": "SYNTHETIC"
+      }
+    ],
+    "fleet": [
+      {
+        "control": "contractor",
+        "vehicle_type": "heavy",
+        "vehicles": 8
+      },
+      {
+        "control": "contractor",
+        "vehicle_type": "light",
+        "vehicles": 12
+      },
+      {
+        "control": "contractor",
+        "vehicle_type": "medium",
+        "vehicles": 16
+      },
+      {
+        "control": "operational",
+        "vehicle_type": "heavy",
+        "vehicles": 23
+      },
+      {
+        "control": "operational",
+        "vehicle_type": "light",
+        "vehicles": 55
+      },
+      {
+        "control": "operational",
+        "vehicle_type": "medium",
+        "vehicles": 46
+      }
+    ],
+    "unserved": 512,
+    "delivered": 607522,
+    "fulfilment_rate": 0.9991579418256216,
+    "load_fuel_pearson": -0.09914003515526176,
+    "load_fuel_spearman": -0.012623289280979555
+  },
+  "clustering": {
+    "vehicles": 120,
+    "features": [
+      "mean_trip_km",
+      "load_rate",
+      "empty_rate",
+      "litres_per_100km",
+      "mean_stops",
+      "active_days"
+    ],
+    "explained_variance": [
+      0.7336681381875229,
+      0.14336082712606255,
+      0.07038575018938945,
+      0.028018618823708794,
+      0.01761767533772419,
+      0.006948990335592083
+    ],
+    "pca_components": 2,
+    "paired_month_vehicles": 117,
+    "choice": {
+      "space": "pca",
+      "k": 3,
+      "inertia": 91.007147985935,
+      "native_silhouette": 0.746711130273,
+      "standardized_silhouette": 0.637943107908,
+      "refit_ari": 1.0,
+      "temporal_ari": 1.0,
+      "smallest_group": 19,
+      "selection_score": 0.845177243163,
+      "eligible": true
+    },
+    "profiles": [
+      {
+        "cluster": 1,
+        "vehicles": 55,
+        "trips": 34071,
+        "active_days": 339.6,
+        "mean_stops": 2.01702823407,
+        "vehicle_km": 2351031.091,
+        "empty_km": 346587.313,
+        "tkm": 2367188.086138,
+        "litres": 342295.984096,
+        "b1_kg": 1178169.4862602,
+        "b2_kg": 1467007.531118042,
+        "b3_kg": 1467007.531118042,
+        "trip_km": 69.003876933462,
+        "empty_rate": 0.147419280981,
+        "load_rate": 0.503436150887,
+        "l_100km": 14.559398444638,
+        "b2_share": 0.284835155319,
+        "b1_kg_per_tkm": 0.497708438615,
+        "b2_kg_per_tkm": 0.61972580029,
+        "b3_kg_per_tkm": 0.61972580029,
+        "vehicle_type_count_heavy": 0,
+        "vehicle_type_count_light": 55,
+        "vehicle_type_count_medium": 0
+      },
+      {
+        "cluster": 2,
+        "vehicles": 46,
+        "trips": 22007,
+        "active_days": 319.195652173913,
+        "mean_stops": 2.161989408394,
+        "vehicle_km": 3681533.16,
+        "empty_km": 317989.13300000003,
+        "tkm": 8142898.304788,
+        "litres": 848317.988565,
+        "b1_kg": 2736087.3192949644,
+        "b2_kg": 3409417.2450410477,
+        "b3_kg": 3409417.2450410477,
+        "trip_km": 167.289187985641,
+        "empty_rate": 0.086374105347,
+        "load_rate": 0.368637102664,
+        "l_100km": 23.042519290116,
+        "b2_share": 0.661974713789,
+        "b1_kg_per_tkm": 0.336009024905,
+        "b2_kg_per_tkm": 0.418698246917,
+        "b3_kg_per_tkm": 0.418698246917,
+        "vehicle_type_count_heavy": 0,
+        "vehicle_type_count_light": 0,
+        "vehicle_type_count_medium": 46
+      },
+      {
+        "cluster": 3,
+        "vehicles": 19,
+        "trips": 796,
+        "active_days": 39.368421052632,
+        "mean_stops": 2.408540254473,
+        "vehicle_km": 219024.312,
+        "empty_km": 21603.087,
+        "tkm": 504733.189698,
+        "litres": 74239.661769,
+        "b1_kg": 219610.55232237562,
+        "b2_kg": 273949.0584059579,
+        "b3_kg": 273949.0584059579,
+        "trip_km": 275.156170854271,
+        "empty_rate": 0.098633283231,
+        "load_rate": 0.192038494528,
+        "l_100km": 33.8956260568,
+        "b2_share": 0.053190130893,
+        "b1_kg_per_tkm": 0.435102261561,
+        "b2_kg_per_tkm": 0.542760143374,
+        "b3_kg_per_tkm": 0.542760143374,
+        "vehicle_type_count_heavy": 19,
+        "vehicle_type_count_light": 0,
+        "vehicle_type_count_medium": 0
+      }
+    ],
+    "candidate_actions": [
+      {
+        "cluster": 1,
+        "vehicles": 55,
+        "mean_trip_km": 69.00387693346248,
+        "load_rate": 0.5034361508871258,
+        "empty_rate": 0.147419280981342,
+        "action": "檢視時窗與回程配對後安排回程集貨",
+        "electrification_screen": "可先核對短程回站、逐日排班、充電時間、實際車型負載、配電與續航",
+        "decision": "candidate for testing"
+      },
+      {
+        "cluster": 2,
+        "vehicles": 46,
+        "mean_trip_km": 167.28918798564095,
+        "load_rate": 0.36863710266422445,
+        "empty_rate": 0.08637410534691477,
+        "action": "先核對載重與容積瓶頸，再試行跨訂單整併",
+        "electrification_screen": "先取得車輛日行程、補能計畫與續航餘裕",
+        "decision": "candidate for testing"
+      },
+      {
+        "cluster": 3,
+        "vehicles": 19,
+        "mean_trip_km": 275.15617085427135,
+        "load_rate": 0.19203849452794994,
+        "empty_rate": 0.0986332832311328,
+        "action": "先核對載重與容積瓶頸，再試行跨訂單整併",
+        "electrification_screen": "先取得車輛日行程、補能計畫與續航餘裕",
+        "decision": "candidate for testing"
+      }
+    ]
+  },
+  "fuel": {
+    "selections": {
+      "temporal": "M3",
+      "grouped_vehicle": "M0"
+    },
+    "partitions": [
+      {
+        "scheme": "temporal",
+        "partition": "train",
+        "rows": 38686,
+        "earliest": "2025-01-01",
+        "latest": "2025-09-12",
+        "vehicles": 116
+      },
+      {
+        "scheme": "temporal",
+        "partition": "validation",
+        "rows": 8987,
+        "earliest": "2025-09-13",
+        "latest": "2025-11-06",
+        "vehicles": 117
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "rows": 9201,
+        "earliest": "2025-11-07",
+        "latest": "2025-12-31",
+        "vehicles": 117
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "train",
+        "rows": 39766,
+        "earliest": "2025-01-01",
+        "latest": "2025-12-31",
+        "vehicles": 84
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "rows": 7931,
+        "earliest": "2025-01-01",
+        "latest": "2025-12-31",
+        "vehicles": 18
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "validation",
+        "rows": 9177,
+        "earliest": "2025-01-01",
+        "latest": "2025-12-31",
+        "vehicles": 18
+      }
+    ],
+    "test_metrics": [
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M0",
+        "policy": "all_valid",
+        "rows": 9201,
+        "mae_l": 1.778649487424,
+        "rmse_l": 3.461237965022,
+        "r2": 0.982458233814,
+        "mean_bias_l": -0.022090881289,
+        "floor_count_all": 0,
+        "injections": 133,
+        "selected": false,
+        "baseline_mae_l": 1.778649487424,
+        "mae_improvement_vs_baseline_pct": 0.0
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M1",
+        "policy": "all_valid",
+        "rows": 9201,
+        "mae_l": 3.16795959737,
+        "rmse_l": 5.201651226846,
+        "r2": 0.960381971596,
+        "mean_bias_l": 0.063155633764,
+        "floor_count_all": 139,
+        "injections": 133,
+        "selected": false,
+        "baseline_mae_l": 1.778649487424,
+        "mae_improvement_vs_baseline_pct": -78.110393293891
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M2",
+        "policy": "all_valid",
+        "rows": 9201,
+        "mae_l": 3.16791811396,
+        "rmse_l": 5.201679891137,
+        "r2": 0.960381534955,
+        "mean_bias_l": 0.063045334264,
+        "floor_count_all": 139,
+        "injections": 133,
+        "selected": false,
+        "baseline_mae_l": 1.778649487424,
+        "mae_improvement_vs_baseline_pct": -78.108060995672
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M3",
+        "policy": "all_valid",
+        "rows": 9201,
+        "mae_l": 0.955343092458,
+        "rmse_l": 2.429070678731,
+        "r2": 0.991360458323,
+        "mean_bias_l": -0.010805913978,
+        "floor_count_all": 0,
+        "injections": 133,
+        "selected": true,
+        "baseline_mae_l": 1.778649487424,
+        "mae_improvement_vs_baseline_pct": 46.28828787159
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M4",
+        "policy": "all_valid",
+        "rows": 9201,
+        "mae_l": 0.98809747058,
+        "rmse_l": 2.337810673286,
+        "r2": 0.991997437498,
+        "mean_bias_l": -0.00755531398,
+        "floor_count_all": 0,
+        "injections": 133,
+        "selected": false,
+        "baseline_mae_l": 1.778649487424,
+        "mae_improvement_vs_baseline_pct": 44.446757072349
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M0",
+        "policy": "all_valid",
+        "rows": 7931,
+        "mae_l": 1.822570129871,
+        "rmse_l": 3.062867846904,
+        "r2": 0.986779484757,
+        "mean_bias_l": -0.092198109339,
+        "floor_count_all": 0,
+        "injections": 111,
+        "selected": true,
+        "baseline_mae_l": 1.822570129871,
+        "mae_improvement_vs_baseline_pct": 0.0
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M1",
+        "policy": "all_valid",
+        "rows": 7931,
+        "mae_l": 3.507835410135,
+        "rmse_l": 5.089346697853,
+        "r2": 0.963498060774,
+        "mean_bias_l": -0.209910094147,
+        "floor_count_all": 39,
+        "injections": 111,
+        "selected": false,
+        "baseline_mae_l": 1.822570129871,
+        "mae_improvement_vs_baseline_pct": -92.466416114424
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M2",
+        "policy": "all_valid",
+        "rows": 7931,
+        "mae_l": 3.488833255082,
+        "rmse_l": 5.071583298776,
+        "r2": 0.963752422284,
+        "mean_bias_l": -0.201221551223,
+        "floor_count_all": 45,
+        "injections": 111,
+        "selected": false,
+        "baseline_mae_l": 1.822570129871,
+        "mae_improvement_vs_baseline_pct": -91.423813981237
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M3",
+        "policy": "all_valid",
+        "rows": 7931,
+        "mae_l": 2.180860815698,
+        "rmse_l": 3.850074013441,
+        "r2": 0.979110404981,
+        "mean_bias_l": -0.058535824414,
+        "floor_count_all": 0,
+        "injections": 111,
+        "selected": false,
+        "baseline_mae_l": 1.822570129871,
+        "mae_improvement_vs_baseline_pct": -19.658540428937
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M4",
+        "policy": "all_valid",
+        "rows": 7931,
+        "mae_l": 1.99205155018,
+        "rmse_l": 3.479534265061,
+        "r2": 0.982937836516,
+        "mean_bias_l": -0.134805985492,
+        "floor_count_all": 0,
+        "injections": 111,
+        "selected": false,
+        "baseline_mae_l": 1.822570129871,
+        "mae_improvement_vs_baseline_pct": -9.299034233648
+      }
+    ],
+    "validation_metrics": [
+      {
+        "scheme": "temporal",
+        "partition": "validation",
+        "model_id": "M0",
+        "policy": "all_valid",
+        "rows": 8987,
+        "mae_l": 1.812725025543,
+        "rmse_l": 3.442229429604,
+        "r2": 0.98225384355,
+        "mean_bias_l": -0.037522280026,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.001962333103,
+        "injections": 144,
+        "selected": false,
+        "baseline_mae_l": 1.812725025543,
+        "mae_improvement_vs_baseline_pct": 0.0
+      },
+      {
+        "scheme": "temporal",
+        "partition": "validation",
+        "model_id": "M1",
+        "policy": "all_valid",
+        "rows": 8987,
+        "mae_l": 3.162493240946,
+        "rmse_l": 5.057753572939,
+        "r2": 0.961687542472,
+        "mean_bias_l": -0.00967471825,
+        "floor_count_all": 140,
+        "prediction_seconds_all": 0.011474916013,
+        "injections": 144,
+        "selected": false,
+        "baseline_mae_l": 1.812725025543,
+        "mae_improvement_vs_baseline_pct": -74.460726055133
+      },
+      {
+        "scheme": "temporal",
+        "partition": "validation",
+        "model_id": "M2",
+        "policy": "all_valid",
+        "rows": 8987,
+        "mae_l": 3.16248325725,
+        "rmse_l": 5.057860028855,
+        "r2": 0.961685929649,
+        "mean_bias_l": -0.009763885155,
+        "floor_count_all": 140,
+        "prediction_seconds_all": 0.010994915967,
+        "injections": 144,
+        "selected": false,
+        "baseline_mae_l": 1.812725025543,
+        "mae_improvement_vs_baseline_pct": -74.460175298923
+      },
+      {
+        "scheme": "temporal",
+        "partition": "validation",
+        "model_id": "M3",
+        "policy": "all_valid",
+        "rows": 8987,
+        "mae_l": 0.955216678999,
+        "rmse_l": 2.361208156758,
+        "r2": 0.991649870153,
+        "mean_bias_l": -0.033877600559,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.046051500016,
+        "injections": 144,
+        "selected": true,
+        "baseline_mae_l": 1.812725025543,
+        "mae_improvement_vs_baseline_pct": 47.304932323523
+      },
+      {
+        "scheme": "temporal",
+        "partition": "validation",
+        "model_id": "M4",
+        "policy": "all_valid",
+        "rows": 8987,
+        "mae_l": 1.040355606631,
+        "rmse_l": 2.332409646208,
+        "r2": 0.991852312997,
+        "mean_bias_l": 0.07295403731,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.03090449993,
+        "injections": 144,
+        "selected": false,
+        "baseline_mae_l": 1.812725025543,
+        "mae_improvement_vs_baseline_pct": 42.60819528772
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "validation",
+        "model_id": "M0",
+        "policy": "all_valid",
+        "rows": 9177,
+        "mae_l": 1.770585840771,
+        "rmse_l": 3.050659566673,
+        "r2": 0.982525237779,
+        "mean_bias_l": 0.163511125662,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.002108791959,
+        "injections": 136,
+        "selected": true,
+        "baseline_mae_l": 1.770585840771,
+        "mae_improvement_vs_baseline_pct": 0.0
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "validation",
+        "model_id": "M1",
+        "policy": "all_valid",
+        "rows": 9177,
+        "mae_l": 3.030883059045,
+        "rmse_l": 4.856604816918,
+        "r2": 0.955711668862,
+        "mean_bias_l": -0.38483758722,
+        "floor_count_all": 79,
+        "prediction_seconds_all": 0.011476957938,
+        "injections": 136,
+        "selected": false,
+        "baseline_mae_l": 1.770585840771,
+        "mae_improvement_vs_baseline_pct": -71.179673374355
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "validation",
+        "model_id": "M2",
+        "policy": "all_valid",
+        "rows": 9177,
+        "mae_l": 3.025405624963,
+        "rmse_l": 4.852996000121,
+        "r2": 0.955777463423,
+        "mean_bias_l": -0.367939607694,
+        "floor_count_all": 85,
+        "prediction_seconds_all": 0.012552083004,
+        "injections": 136,
+        "selected": false,
+        "baseline_mae_l": 1.770585840771,
+        "mae_improvement_vs_baseline_pct": -70.870316213806
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "validation",
+        "model_id": "M3",
+        "policy": "all_valid",
+        "rows": 9177,
+        "mae_l": 2.211024586749,
+        "rmse_l": 3.776409447909,
+        "r2": 0.973221765891,
+        "mean_bias_l": 0.225227091772,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.028052208014,
+        "injections": 136,
+        "selected": false,
+        "baseline_mae_l": 1.770585840771,
+        "mae_improvement_vs_baseline_pct": -24.875311653111
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "validation",
+        "model_id": "M4",
+        "policy": "all_valid",
+        "rows": 9177,
+        "mae_l": 1.943392237116,
+        "rmse_l": 3.536846008,
+        "r2": 0.976511456594,
+        "mean_bias_l": 0.307755576374,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.015336833079,
+        "injections": 136,
+        "selected": false,
+        "baseline_mae_l": 1.770585840771,
+        "mae_improvement_vs_baseline_pct": -9.759842892999
+      }
+    ],
+    "normal_stratum_test": [
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M0",
+        "policy": "not_injected_evaluation_only",
+        "rows": 9068,
+        "mae_l": 1.709636217171,
+        "rmse_l": 3.17359976253,
+        "r2": 0.985064527342,
+        "mean_bias_l": 0.072629667126,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.002049291972,
+        "injections": 0,
+        "selected": false,
+        "baseline_mae_l": 1.709636217171,
+        "mae_improvement_vs_baseline_pct": 0.0
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M1",
+        "policy": "not_injected_evaluation_only",
+        "rows": 9068,
+        "mae_l": 3.114220612173,
+        "rmse_l": 4.99967837093,
+        "r2": 0.962932030638,
+        "mean_bias_l": 0.153526084793,
+        "floor_count_all": 139,
+        "prediction_seconds_all": 0.01124475,
+        "injections": 0,
+        "selected": false,
+        "baseline_mae_l": 1.709636217171,
+        "mae_improvement_vs_baseline_pct": -82.156916243065
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M2",
+        "policy": "not_injected_evaluation_only",
+        "rows": 9068,
+        "mae_l": 3.114175547948,
+        "rmse_l": 4.999664910695,
+        "r2": 0.962932230228,
+        "mean_bias_l": 0.153418490303,
+        "floor_count_all": 139,
+        "prediction_seconds_all": 0.011083291029,
+        "injections": 0,
+        "selected": false,
+        "baseline_mae_l": 1.709636217171,
+        "mae_improvement_vs_baseline_pct": -82.15428034751
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M3",
+        "policy": "not_injected_evaluation_only",
+        "rows": 9068,
+        "mae_l": 0.874400015616,
+        "rmse_l": 1.997467861431,
+        "r2": 0.994083372034,
+        "mean_bias_l": 0.08399065258,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.044212374953,
+        "injections": 0,
+        "selected": true,
+        "baseline_mae_l": 1.709636217171,
+        "mae_improvement_vs_baseline_pct": 48.854615570609
+      },
+      {
+        "scheme": "temporal",
+        "partition": "test",
+        "model_id": "M4",
+        "policy": "not_injected_evaluation_only",
+        "rows": 9068,
+        "mae_l": 0.907942064833,
+        "rmse_l": 1.904910786791,
+        "r2": 0.994618988214,
+        "mean_bias_l": 0.086981665083,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.05303900002,
+        "injections": 0,
+        "selected": false,
+        "baseline_mae_l": 1.709636217171,
+        "mae_improvement_vs_baseline_pct": 46.89267484429
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M0",
+        "policy": "not_injected_evaluation_only",
+        "rows": 7820,
+        "mae_l": 1.752494078193,
+        "rmse_l": 2.80966306398,
+        "r2": 0.988815513164,
+        "mean_bias_l": 0.002162445824,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.001949125086,
+        "injections": 0,
+        "selected": true,
+        "baseline_mae_l": 1.752494078193,
+        "mae_improvement_vs_baseline_pct": 0.0
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M1",
+        "policy": "not_injected_evaluation_only",
+        "rows": 7820,
+        "mae_l": 3.444740831135,
+        "rmse_l": 4.918982217495,
+        "r2": 0.9657186368,
+        "mean_bias_l": -0.111531867865,
+        "floor_count_all": 39,
+        "prediction_seconds_all": 0.010630541015,
+        "injections": 0,
+        "selected": false,
+        "baseline_mae_l": 1.752494078193,
+        "mae_improvement_vs_baseline_pct": -96.562195216516
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M2",
+        "policy": "not_injected_evaluation_only",
+        "rows": 7820,
+        "mae_l": 3.425559993772,
+        "rmse_l": 4.900726017494,
+        "r2": 0.965972626759,
+        "mean_bias_l": -0.102762196213,
+        "floor_count_all": 45,
+        "prediction_seconds_all": 0.011842000065,
+        "injections": 0,
+        "selected": false,
+        "baseline_mae_l": 1.752494078193,
+        "mae_improvement_vs_baseline_pct": -95.467707217851
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M3",
+        "policy": "not_injected_evaluation_only",
+        "rows": 7820,
+        "mae_l": 2.117972101289,
+        "rmse_l": 3.681993762748,
+        "r2": 0.980792374691,
+        "mean_bias_l": 0.032596651692,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.026509582996,
+        "injections": 0,
+        "selected": false,
+        "baseline_mae_l": 1.752494078193,
+        "mae_improvement_vs_baseline_pct": -20.854736552006
+      },
+      {
+        "scheme": "grouped_vehicle",
+        "partition": "test",
+        "model_id": "M4",
+        "policy": "not_injected_evaluation_only",
+        "rows": 7820,
+        "mae_l": 1.924413381956,
+        "rmse_l": 3.273035855437,
+        "r2": 0.984822190273,
+        "mean_bias_l": -0.042922320902,
+        "floor_count_all": 0,
+        "prediction_seconds_all": 0.013945124927,
+        "injections": 0,
+        "selected": false,
+        "baseline_mae_l": 1.752494078193,
+        "mae_improvement_vs_baseline_pct": -9.809979155013
+      }
+    ]
+  },
+  "quantile": {
+    "widening_l": 0.0,
+    "overall": [
+      {
+        "partition": "test",
+        "dimension": "overall",
+        "group": "all_valid",
+        "rows": 9201,
+        "pinball_raw_p05_l": 0.277732078498,
+        "pinball_p05_l": 0.277686781015,
+        "pinball_raw_p50_l": 0.598893628876,
+        "pinball_p50_l": 0.594339138003,
+        "pinball_raw_p95_l": 0.226473121649,
+        "pinball_p95_l": 0.226393992729,
+        "raw_crossing_rate": 0.04303880013,
+        "raw_coverage": 0.912292142158,
+        "raw_signed_width_l": 8.170294880228,
+        "rearranged_coverage": 0.91892185632,
+        "rearranged_width_l": 8.180692474172,
+        "calibrated_coverage": 0.91892185632,
+        "calibrated_width_l": 8.180692474172,
+        "calibrated_below_rate": 0.036517769808,
+        "calibrated_above_rate": 0.044560373872
+      },
+      {
+        "partition": "validation",
+        "dimension": "overall",
+        "group": "all_valid",
+        "rows": 8987,
+        "pinball_raw_p05_l": 0.271745374375,
+        "pinball_p05_l": 0.271738313413,
+        "pinball_raw_p50_l": 0.612720634838,
+        "pinball_p50_l": 0.609641253459,
+        "pinball_raw_p95_l": 0.228689516518,
+        "pinball_p95_l": 0.228475842492,
+        "raw_crossing_rate": 0.045843996884,
+        "raw_coverage": 0.910537442973,
+        "raw_signed_width_l": 8.06474195952,
+        "rearranged_coverage": 0.917436296873,
+        "rearranged_width_l": 8.072075551446,
+        "calibrated_coverage": 0.917436296873,
+        "calibrated_width_l": 8.072075551446,
+        "calibrated_below_rate": 0.036830978079,
+        "calibrated_above_rate": 0.045732725047
+      }
+    ],
+    "test_vehicle": [
+      {
+        "partition": "test",
+        "dimension": "vehicle_type",
+        "group": "heavy",
+        "rows": 172,
+        "pinball_raw_p05_l": 2.513191183146,
+        "pinball_p05_l": 2.513191183146,
+        "pinball_raw_p50_l": 6.335713421704,
+        "pinball_p50_l": 6.23830704362,
+        "pinball_raw_p95_l": 2.399272173199,
+        "pinball_p95_l": 2.389502977181,
+        "raw_crossing_rate": 0.104651162791,
+        "raw_coverage": 0.831395348837,
+        "raw_signed_width_l": 56.657675658833,
+        "rearranged_coverage": 0.843023255814,
+        "rearranged_width_l": 56.895843601284,
+        "calibrated_coverage": 0.843023255814,
+        "calibrated_width_l": 56.895843601284,
+        "calibrated_below_rate": 0.0,
+        "calibrated_above_rate": 0.156976744186
+      },
+      {
+        "partition": "test",
+        "dimension": "vehicle_type",
+        "group": "light",
+        "rows": 5431,
+        "pinball_raw_p05_l": 0.068763558184,
+        "pinball_p05_l": 0.068772486298,
+        "pinball_raw_p50_l": 0.303946608953,
+        "pinball_p50_l": 0.303101477046,
+        "pinball_raw_p95_l": 0.128768228719,
+        "pinball_p95_l": 0.128829283183,
+        "raw_crossing_rate": 0.030749401584,
+        "raw_coverage": 0.912907383539,
+        "raw_signed_width_l": 3.182090824967,
+        "rearranged_coverage": 0.916958202909,
+        "rearranged_width_l": 3.18381337903,
+        "calibrated_coverage": 0.916958202909,
+        "calibrated_width_l": 3.18381337903,
+        "calibrated_below_rate": 0.045295525686,
+        "calibrated_above_rate": 0.037746271405
+      },
+      {
+        "partition": "test",
+        "dimension": "vehicle_type",
+        "group": "medium",
+        "rows": 3598,
+        "pinball_raw_p05_l": 0.486294910022,
+        "pinball_p05_l": 0.486165596313,
+        "pinball_raw_p50_l": 0.769856458458,
+        "pinball_p50_l": 0.764141599618,
+        "pinball_raw_p95_l": 0.27008452705,
+        "pinball_p95_l": 0.270257025587,
+        "raw_crossing_rate": 0.058643690939,
+        "raw_coverage": 0.915230683713,
+        "raw_signed_width_l": 13.381830936427,
+        "rearranged_coverage": 0.925514174541,
+        "rearranged_width_l": 13.394434656453,
+        "calibrated_coverage": 0.925514174541,
+        "calibrated_width_l": 13.394434656453,
+        "calibrated_below_rate": 0.025013896609,
+        "calibrated_above_rate": 0.049471928849
+      }
+    ]
+  },
+  "interpretation": {
+    "model": "M3",
+    "permutation_rows": 8987,
+    "top_five": [
+      {
+        "feature": "planned_km",
+        "delta_mae_l": 20.159000656453,
+        "sd_l": 0.045582847621,
+        "rank": 1,
+        "model": "M3",
+        "partition": "validation"
+      },
+      {
+        "feature": "vehicle_type",
+        "delta_mae_l": 4.593681330796,
+        "sd_l": 0.057749263088,
+        "rank": 2,
+        "model": "M3",
+        "partition": "validation"
+      },
+      {
+        "feature": "age_years",
+        "delta_mae_l": 0.895441205345,
+        "sd_l": 0.006455184412,
+        "rank": 3,
+        "model": "M3",
+        "partition": "validation"
+      },
+      {
+        "feature": "planned_order_t",
+        "delta_mae_l": 0.203091113406,
+        "sd_l": 0.007310393299,
+        "rank": 4,
+        "model": "M3",
+        "partition": "validation"
+      },
+      {
+        "feature": "planned_route",
+        "delta_mae_l": 0.200182006963,
+        "sd_l": 0.002702271443,
+        "rank": 5,
+        "model": "M3",
+        "partition": "validation"
+      }
+    ],
+    "numeric_condition_number": 2.4575164317588047,
+    "vif": [
+      {
+        "feature": "planned_km",
+        "vif": 1.3948558429607705,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "planned_order_t",
+        "vif": 1.8675333632261606,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "planned_stops",
+        "vif": 1.4019318703509172,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "age_years",
+        "vif": 1.0025959763156838,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "planned_order_capacity_ratio",
+        "vif": 1.4294469853321903,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "planned_empty_return",
+        "vif": 1.4090718523648953,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "weekday_sin",
+        "vif": 1.0049577332460637,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "weekday_cos",
+        "vif": 1.0055407424029321,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "annual_sin",
+        "vif": 1.1768860041968725,
+        "linearly_dependent": false
+      },
+      {
+        "feature": "annual_cos",
+        "vif": 1.1769341808582285,
+        "linearly_dependent": false
+      }
+    ],
+    "pdp_scope": {
+      "route": "H01>H02>H01",
+      "vehicle_type": "light",
+      "rows": 789,
+      "features": [
+        "age_years"
+      ]
+    }
+  },
+  "anomaly": {
+    "metrics": [
+      {
+        "method": "isolation_forest",
+        "rows": 9201,
+        "positives": 133,
+        "flagged": 179,
+        "audit_fraction": 0.01945440713,
+        "threshold": 0.613283162498,
+        "precision": 0.178770949721,
+        "recall": 0.240601503759,
+        "f1": 0.205128205128,
+        "roc_auc": 0.802089310174,
+        "average_precision": 0.136535574869,
+        "baseline_prevalence": 0.014454950549,
+        "label_metric_status": "PASS"
+      },
+      {
+        "method": "residual_mad",
+        "rows": 9201,
+        "positives": 133,
+        "flagged": 170,
+        "audit_fraction": 0.018476252581,
+        "threshold": 19.688135374368,
+        "precision": 0.205882352941,
+        "recall": 0.263157894737,
+        "f1": 0.23102310231,
+        "roc_auc": 0.889415311548,
+        "average_precision": 0.194775734279,
+        "baseline_prevalence": 0.014454950549,
+        "label_metric_status": "PASS"
+      }
+    ],
+    "precision_at_k": [
+      {
+        "method": "isolation_forest",
+        "k": 25,
+        "audited": 25,
+        "injected_found": 8,
+        "precision_at_k": 0.32,
+        "fraction_reviewed": 0.002717095968
+      },
+      {
+        "method": "isolation_forest",
+        "k": 50,
+        "audited": 50,
+        "injected_found": 13,
+        "precision_at_k": 0.26,
+        "fraction_reviewed": 0.005434191936
+      },
+      {
+        "method": "isolation_forest",
+        "k": 100,
+        "audited": 100,
+        "injected_found": 19,
+        "precision_at_k": 0.19,
+        "fraction_reviewed": 0.010868383871
+      },
+      {
+        "method": "isolation_forest",
+        "k": 200,
+        "audited": 200,
+        "injected_found": 35,
+        "precision_at_k": 0.175,
+        "fraction_reviewed": 0.021736767743
+      },
+      {
+        "method": "isolation_forest",
+        "k": 185,
+        "audited": 185,
+        "injected_found": 32,
+        "precision_at_k": 0.172972972973,
+        "fraction_reviewed": 0.020106510162
+      },
+      {
+        "method": "residual_mad",
+        "k": 25,
+        "audited": 25,
+        "injected_found": 16,
+        "precision_at_k": 0.64,
+        "fraction_reviewed": 0.002717095968
+      },
+      {
+        "method": "residual_mad",
+        "k": 50,
+        "audited": 50,
+        "injected_found": 24,
+        "precision_at_k": 0.48,
+        "fraction_reviewed": 0.005434191936
+      },
+      {
+        "method": "residual_mad",
+        "k": 100,
+        "audited": 100,
+        "injected_found": 29,
+        "precision_at_k": 0.29,
+        "fraction_reviewed": 0.010868383871
+      },
+      {
+        "method": "residual_mad",
+        "k": 200,
+        "audited": 200,
+        "injected_found": 37,
+        "precision_at_k": 0.185,
+        "fraction_reviewed": 0.021736767743
+      },
+      {
+        "method": "residual_mad",
+        "k": 185,
+        "audited": 185,
+        "injected_found": 36,
+        "precision_at_k": 0.194594594595,
+        "fraction_reviewed": 0.020106510162
+      }
+    ],
+    "split_truth": [
+      {
+        "index": 0,
+        "temporal": "test",
+        "count": 9201,
+        "sum": 133
+      },
+      {
+        "index": 1,
+        "temporal": "train",
+        "count": 38686,
+        "sum": 555
+      },
+      {
+        "index": 2,
+        "temporal": "validation",
+        "count": 8987,
+        "sum": 144
+      }
+    ],
+    "residual_center_l": -0.033625789542568896,
+    "scaled_mad_l": 0.37931634474725245,
+    "threshold_audit_fraction": 0.02
+  },
+  "recommendations": 14,
+  "scenario_candidates": 18,
+  "gate_a": "CONDITIONAL",
+  "gate_b": "CONDITIONAL",
+  "gate_c": "CONDITIONAL",
+  "gate_d_scope": "analysis and ML only"
+}

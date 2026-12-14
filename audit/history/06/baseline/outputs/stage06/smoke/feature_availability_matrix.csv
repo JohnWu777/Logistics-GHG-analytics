@@ -1,0 +1,17 @@
+column,availability,purpose,source
+record_date,pre_departure,predictor,dispatch_plan
+planned_km,pre_departure,predictor,dispatch_plan
+planned_order_t,pre_departure,predictor,dispatch_plan
+planned_stops,pre_departure,predictor,dispatch_plan
+planned_route,pre_departure,predictor,dispatch_plan
+planned_empty_return,pre_departure,predictor,dispatch_plan
+home_id,pre_departure,predictor,dispatch_plan
+vehicle_type,pre_departure,predictor,dispatch_plan
+age_years,pre_departure,predictor,dispatch_plan
+planned_order_capacity_ratio,pre_departure,predictor,dispatch_plan + verified vehicle capacity
+vehicle_id,grouping_only,split,trips
+target_fuel_litres,post_trip,label,fuel_records
+actual_*,post_trip,audit_only,trips and segment_operations
+"road_kg, road_wtt_kg, b*_kg",post_trip,EDA_only,Stage 05
+"injected, normal_litres, extra_litres",evaluation_only,audit_label,Stage 03 audit
+planned_empty_rate,unavailable,excluded,plan only supplies empty-return indicator

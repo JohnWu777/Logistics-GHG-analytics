@@ -1,0 +1,19 @@
+{
+  "executed_at": "2026-12-09T20:47:21+08:00",
+  "overall": "PASS",
+  "checks_total": 73,
+  "status_counts": {
+    "PASS": 70,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT APPLICABLE": 3
+  },
+  "local_analysis_ready": true,
+  "github_delivery_verified": true,
+  "blockers": [],
+  "seed": 20261209,
+  "base_commit": "918f0385cd23d717dcee76f9c8378212c43de484",
+  "smoke_checks": 21,
+  "smoke_peak_process_rss_mib": 248.97,
+  "stage06_formal_run_executed": false
+}

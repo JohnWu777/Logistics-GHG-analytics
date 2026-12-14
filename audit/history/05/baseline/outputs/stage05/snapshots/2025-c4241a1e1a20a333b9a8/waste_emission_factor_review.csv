@@ -1,0 +1,6 @@
+factor_id,source_id,technology,gas,value,numerator,denominator,lifecycle,edition,gwp_basis,geography,status,decision,reason,gap,candidate,kgCO2e_per_unit,unit,announcement_year,limitation
+F30,CFPDB,苗栗縣垃圾焚化廠之處理服務,CO2e,340.0,kgCO2e,t,特定廠處理,2018公告,已含，勿再乘,台灣,CONDITIONAL,HOLD,特定廠或無可用係數，案例缺相容技術及物料證據,,,,,,
+F32,CFPDB,一般廢棄物掩埋,CO2e,,kgCO2e,t,處置,待核,已含，勿再乘,台灣,BLOCKED,HOLD,特定廠或無可用係數，案例缺相容技術及物料證據,,,,,,
+,CFPDB,,,,,,,,,,,HOLD,,F30,永康垃圾資源回收廠,327.0,t,2017.0,處理廠、回收抵減未知
+,CFPDB,,,,,,,,,,,HOLD,,F30,岡山垃圾焚化廠,360.0,t,2020.0,處理廠未知
+,CFPDB,,,,,,,,,,,HOLD,,F32,南科台南園區掩埋清理,7.07,t,2014.0,特定服務；垃圾成分與甲烷處理未知

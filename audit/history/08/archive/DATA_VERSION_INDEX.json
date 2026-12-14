@@ -1,0 +1,27 @@
+{
+  "version": "T05.4-2025-v1",
+  "branch": "task-05-4-full-data-sync",
+  "base": "f251ac9bb447127a0b559d6bfd6679fe70b54788",
+  "year": 2025,
+  "releases": [
+    "releases/task02/RELEASE.json",
+    "releases/task03/RELEASE.json",
+    "releases/task04/RELEASE.json",
+    "releases/task05/RELEASE.json",
+    "releases/task051/RELEASE.json",
+    "releases/task052/RELEASE.json",
+    "releases/task053/RELEASE.json",
+    "methodology/task01/TASK01_RELEASE_MANIFEST.csv"
+  ],
+  "indexes": {
+    "DATA_CATALOG.csv": "7afe5f1ba72f4d2c547fa8f798efefc296eb8427729a6b84e60f654ea607cb3a",
+    "EXCLUDED_FILES_REGISTER.csv": "0c1974e626e4bda6399a936f09d84aa9eb6db40df464a4fc3f1c6bf536190d0f",
+    "FULL_DATA_SYNC_MANIFEST.csv": "81ef0e7a778ba878d297ef2eb7ac16893fe93a0ecc23a48f74248b37e6603ac6",
+    "LOCAL_REMOTE_DATA_INVENTORY.csv": "ece750276dd31b8563d7317e817d9f902dff1b8f8221a37c0565551e7ae5b213",
+    "PARENT_RELEASE_AUDIT.csv": "4a87a204b5e7345d6c4a93e56032dff8d5f5f7914ec64269e3a3c644a544ceed",
+    "PARTS.csv": "3c3da5d589f6883a24c8592d87f2f970b3921c8054be10ee5a2375b2ab238778",
+    "REMOTE_BASELINE.json": "d313a041a2fee3320a9094621b7ba3dcf35923833246fbe263e4d21da5efe37f",
+    "TASK_COUNTS.json": "60ae9259f494e8653ee359428151869430a4abb0358d2bab16246c9b1f14c8e5",
+    "ZIP_MEMBERS.csv": "24b49cb03b07b40f0997f582c4a489a3381342e8521ef1488b016e18cfa6de16"
+  }
+}

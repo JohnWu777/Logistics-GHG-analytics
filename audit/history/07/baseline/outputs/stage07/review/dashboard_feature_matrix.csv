@@ -1,0 +1,29 @@
+page,feature,status,qualification
+00,Research timeline Stage 01–08 and gates,PASS,Stage 08 remains pending
+00,Project links and two boundaries,PASS,GitHub remains private
+01,Annual case-and-scenario greenhouse footprint and scope plot,PASS,annual stage07 files and active scenario
+01,Emission Pareto and trace navigation,PASS,annual pool population
+01,Subannual KPI and trends,PASS,REP local filter population and core metrics
+01,Annual and subannual scenario crossover,CONDITIONAL,scenario calculations annual; selected period shows S0 historical data
+02,Boundary and scope ledger plus alternatives,PASS,partial method variants indicated
+02,Electricity and fuel/refrigerant calculators,PASS,Q02–Q05 reuse core methods
+02,Official comparison,CONDITIONAL,association year and reporting boundary restrictions
+03,Service boundaries and period/vehicle/route/contract filters,PASS,track B partial
+03,Trip/leg/ticket query and allocation,PASS,local archives
+03,KERRY and contractor carbon intensity,CONDITIONAL,missing denominator or WTW numerator remains NULL
+03,Calculators and cross-track reconciliation,PASS,Q13 and Q16
+04,Model and validation metrics and PCA clustering,PASS,Stage 06 files reused
+04,Inference and applicability refusal,PASS,REP only and temporal prediction quantiles
+04,Feature importance and PDP; anomaly review,PASS,test archives and rank data
+05,S0–S6 shared engine and controls,PASS,annual trace and parameter export
+05,S2 time window and S3 charging feasibility,CONDITIONAL,physically constrained exploratory activity
+05,S7 material flow and extension baseline,CONDITIONAL,F30–F32 and reuse processing not cleared
+05,Sensitivity tornado and uncertainty design,PASS,design quantiles and fixed seed
+05,MACC and payback,CONDITIONAL,energy-only evidence and qualitative decision ranking
+06,Standards / formulas / registry searching,PASS,18 references and 24 formulas
+06,Calculation trace and separate provenance,PASS,linked cases and activities
+06,ISO conformance and official comparability,CONDITIONAL,licensed definitions not reproduced
+07,Play, pause, speed, timeline and track switch,PASS,REP local only
+07,Arrival events, allocations and terminal conservation,PASS,no intermediate Track A segment claims
+07,Facility lookup and vehicle query,CONDITIONAL,sidebar and inputs select data; map nodes annotated
+07,ML rows by trip and annual scenario mode,PASS,stage06 output coverage and 07 verified scenario pools
