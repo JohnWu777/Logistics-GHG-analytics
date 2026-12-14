@@ -1,7 +1,7 @@
 const { chromium } = require("playwright");
 const fs = require("node:fs"),
   assert = require("node:assert/strict");
-const url = "http://127.0.0.1:" + (process.argv[2] || 8055);
+const url = "http://127.0.0.1:" + (process.argv[2] || 8068);
 const read = (k) =>
   JSON.parse(fs.readFileSync(__dirname + "/../dashboard/public/data/" + k + ".json"));
 const cases = ["REP", "KERRY"],
@@ -46,7 +46,7 @@ async function run() {
     const has = async (s) => chk(s, (await body()).includes(s));
     const select = async (i, s) => header.nth(i).selectOption(s);
     await g.goto(url);
-    await main.locator("h1").waitFor();
+    await main.locator("h1").waitFor({timeout: 30000});
     chk("nine nav items", (await nav.count()) === 9);
     await shot("overview");
     const [dl] = await Promise.all([

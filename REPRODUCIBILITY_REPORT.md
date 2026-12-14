@@ -12,7 +12,7 @@ npm install --prefix .local/browser --no-save playwright@1.62.1
 export NODE_PATH="$PWD/.local/browser/node_modules"
 sh tests/run.sh 18741
 .venv/bin/python src/results.py annual --profile P1
-.venv/bin/python src/serve.py 8055
+.venv/bin/python src/serve.py 8068
 ```
 
 可從任意工作目錄用絕對路徑呼叫 tests/run.sh。測試埠若占用可改最後一個參數。套件安裝需可信索引與相符的 macOS ARM64 套件。XGBoost 重播採鎖定 sklearn 內含的 OpenMP，由 tests/replay.sh 在單次程序載入。只允許對可信提交的原始權重執行反序列化。

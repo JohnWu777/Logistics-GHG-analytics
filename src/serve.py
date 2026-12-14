@@ -1,11 +1,13 @@
 """Loopback only. Run from repository root after the production build."""
 from pathlib import Path
-from http.server import HTTPServer,SimpleHTTPRequestHandler
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from threading import Lock
+query_lock=Lock()
 from urllib.parse import urlsplit,parse_qs
 import json,duckdb,re,sys
 dist=Path(__file__).resolve().parents[1]/'dashboard/dist'
 assert (dist/'index.html').is_file()
-port=int(sys.argv[1]) if len(sys.argv)>1 else 8055
+port=int(sys.argv[1]) if len(sys.argv)>1 else 8068
 db=duckdb.connect()
 db.execute("set threads=2; set memory_limit='1GB'")
 from catalog import resolve,ROOT
@@ -48,11 +50,12 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             q={k:v[0] for k,v in parse_qs(url.query).items()}
             if q['case']!='REP':raise ValueError
-            body=json.dumps(query(q['mode'],q['profile'],q),default=str,allow_nan=False).encode()
+            with query_lock:
+                body=json.dumps(query(q['mode'],q['profile'],q),default=str,allow_nan=False).encode()
         except (AssertionError,KeyError,ValueError,duckdb.Error):return self.send_error(400)
         self.send_response(200)
         self.send_header('Content-Type','application/json')
         self.send_header('Cache-Control','no-store')
         self.end_headers();self.wfile.write(body)
     def log_message(self,*args):pass
-if __name__=='__main__':HTTPServer(('127.0.0.1',port),Handler).serve_forever()
+if __name__=='__main__':ThreadingHTTPServer(('127.0.0.1',port),Handler).serve_forever()

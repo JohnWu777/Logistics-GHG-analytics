@@ -72,7 +72,7 @@ REP P1 參考價下，含電動化的 S6 與不含電動化的 S7 平均減碳 3
 
 ![本機桌面總覽](docs/figures/overview.png)
 
-啟動後開啟 [本機預覽](http://127.0.0.1:8055/)。選 REP、P1，在服務頁查詢運單 `20250101-H01-000-1-S001`。再切至 KERRY 確認拒算。九項導覽保留原介面。雲端接入 BLOCKED。[V2 套件](dashboard/package/V2-Data-Package.zip) · [接入指南](dashboard/CONNECT.md)
+啟動後開啟 [本機預覽](http://127.0.0.1:8068/)。選 REP、P1，在服務頁查詢運單 `20250101-H01-000-1-S001`。再切至 KERRY 確認拒算。九項導覽保留原介面。雲端接入 BLOCKED。[V2 套件](dashboard/package/V2-Data-Package.zip) · [接入指南](dashboard/CONNECT.md)
 
 ## 資料工程與重現
 
@@ -83,7 +83,7 @@ Python 3.12.16、DuckDB、PyArrow 讀取 CSV／Parquet。年度母體及樣本�
 .venv/bin/python src/results.py annual --profile P1
 .venv/bin/python src/prepare.py
 (cd dashboard && node node_modules/vite/bin/vite.js build)
-.venv/bin/python src/serve.py 8055
+.venv/bin/python src/serve.py 8068
 ```
 
 ## 限制與文件

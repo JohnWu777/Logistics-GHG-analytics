@@ -16,3 +16,5 @@
 儀表板資料準備改以領域識別碼選檔。meta 的 sources 只含庫內路徑，dataVersion 只列本包所需的 risk.json 指紋，原完整版本另存於研究封存。風險介面核對原始來源識別，未重寫抽樣值。API 限制 REP，前端拒算無法替代存取控制。本機可信環境以外禁止開放服務。
 
 [預覽](docs/figures/overview.png) · [運輸鏈](docs/figures/service.png) · [聯合風險](docs/figures/risk.png) · [節電熱圖](docs/figures/heat.png) · [套件清單](dashboard/package/manifest.json) · [安全接入](dashboard/CONNECT.md)
+
+第二個獨立目錄初次啟動時，首頁未在 5 秒內出現。調整為靜態檔並行供應、DuckDB 查詢互斥，首次載入等待上限 30 秒。原預覽埠已有其他程序，保留原服務。新埠 8068 重測 487 項，斷言順序及讀取表集合與首次成功結果一致。截圖有動態繪圖時間差，不以像素相同作為整體判準。

@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.request import urlopen,HTTPError
 import sys
 D=Path(__file__).resolve().parents[1]
-port=str(int(sys.argv[1])) if len(sys.argv)>1 else '8055'
+port=str(int(sys.argv[1])) if len(sys.argv)>1 else '8068'
 U=D/'dashboard'
 read=lambda p:json.loads(p.read_text())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
