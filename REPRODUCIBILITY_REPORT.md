@@ -27,3 +27,18 @@ sh tests/run.sh 18741
 ## 驗證範圍
 
 已在本機獨立工作樹通過資料、模型與 Dashboard 回歸。遠端重取證據以[遷移驗收](MIGRATION_VALIDATION_REPORT.md)及交付提交為準。
+
+## GitHub 獨立取回實測 ｜ PASS
+
+2026-12-14 從私人 GitHub main 以 HTTPS clone 至空白目錄。驗證版本為 `b23dcf230d76a3d44caf9cf845aadbdfbc671819`，初始樹 2,040 個追蹤檔，最大檔 44,712,816 bytes。Git fsck 無錯誤。以獨立 Python 3.12.16 虛擬環境及前端相依套件副本執行。pnpm 版本查詢停滯，版本由本機相依清冊辨識為 11.25.0。未測試從網路全新下載相依套件。
+
+完整重跑 tests/run.sh 通過。六個邏輯路徑復原，1,787 份物件、91 項資料驗證、14 個模型、107 張表及風險包通過，P1 讀回六列。正式建置後 487 項斷言與附加控制測試通過，git status 無變更。首次等待首頁逾時，原因未確定。獨立重試及完整重跑均成功。
+
+新增證據與補測工具不改變上述執行內容。啟動預覽後，在設定好 Playwright 的終端機由專案根目錄複核。
+
+```sh
+.venv/bin/python tests/publication.py
+node tests/controls.cjs 8068
+```
+
+[獨立取回斷言](audit/validation/CLONE_BROWSER_TESTS.json) · [介面控制測試](audit/validation/CONTROLS.json)
