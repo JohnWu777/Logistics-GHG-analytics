@@ -72,7 +72,7 @@ REP P1 參考價下，含電動化的 S6 與不含電動化的 S7 平均減碳 3
 
 ![本機桌面總覽](docs/figures/overview.png)
 
-![Dashboard](https://www.figma.com/make/UmTb7rxMqF31uiUWt1jIOf/%E7%89%A9%E6%B5%81%E7%94%A2%E6%A5%AD%E7%A2%B3%E7%9B%A4%E6%9F%A5%E8%88%87%E4%BD%8E%E7%A2%B3%E8%BD%89%E5%9E%8B%E6%B1%BA%E7%AD%96%E5%88%86%E6%9E%90_%E5%90%B3%E6%B2%9B%E9%9C%91?t=ZloGErLtSCP5t5WB-1)
+[Dashboard](https://www.figma.com/make/UmTb7rxMqF31uiUWt1jIOf/%E7%89%A9%E6%B5%81%E7%94%A2%E6%A5%AD%E7%A2%B3%E7%9B%A4%E6%9F%A5%E8%88%87%E4%BD%8E%E7%A2%B3%E8%BD%89%E5%9E%8B%E6%B1%BA%E7%AD%96%E5%88%86%E6%9E%90_%E5%90%B3%E6%B2%9B%E9%9C%91?t=ZloGErLtSCP5t5WB-1)
 
 
 ## 資料工程與重現
